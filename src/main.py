@@ -13,18 +13,30 @@ if not HF_TOKEN:
 BASE_DIR = Path(__file__).resolve().parents[1]  # Sube 2 niveles desde src/main.py hasta la raíz del proyecto
 PERSIST_DIR = str(BASE_DIR / "chroma_db")  # Ruta donde se guardará Chroma en disco (convertida a str por compatibilidad)
 COLLECTION_NAME = "cancer_rag"  # Nombre de la colección dentro de Chroma
-PROMPT_PATH = BASE_DIR / "prompts" / "rag_prompt.txt"
+RAG_PROMPT_PATH = BASE_DIR / "prompts" / "rag_prompt.txt" # Ruta al archivo de prompt que se usa para el RAG
+LLM_PROMPT_PATH = BASE_DIR / "prompts" / "no_rag_prompt.txt"
+LOG_PATH = BASE_DIR / "conversation_log.txt"
 
-with open(PROMPT_PATH, "r", encoding="utf-8") as f:
-    PROMPT_TEMPLATE = f.read()
+# Abre el archivo de prompt, lo lee (r->read) en formato UTF-8 y guarda el texto en PROMPT_TEMPLATE
+# f es el archivo abierto
+with open(RAG_PROMPT_PATH, "r", encoding="utf-8") as f:
+    RAG_PROMPT_TEMPLATE = f.read()
+
+with open(LLM_PROMPT_PATH, "r", encoding="utf-8") as f:
+    LLM_PROMPT_TEMPLATE = f.read()
+
+def save_to_log(text: str):
+    """Guarda texto en el archivo de log."""
+    with open(LOG_PATH, "a", encoding="utf-8") as f:
+        f.write(text + "\n")
 
 llm = HuggingFaceEndpoint(
-    repo_id="Qwen/Qwen2.5-7B-Instruct",
-    temperature=0,
-    huggingfacehub_api_token=HF_TOKEN,
-)# Inicializa el modelo LLM que generará las respuestas
+    repo_id="Qwen/Qwen2.5-7B-Instruct", # Nombre del modelo que se va a usar
+    temperature=0, # Controla la aleatoriedad de las respuestas (0 = más preciso, menos creativo)
+    huggingfacehub_api_token=HF_TOKEN, # token de la API de Hugging Face
+)# Crea una conexión mediante la API de Hugging Face con un modelo LLM
 
-chat_model = ChatHuggingFace(llm=llm)
+chat_model = ChatHuggingFace(llm=llm) # Crea un modelo de chat compatible con LangChain usando el LLM conectado a Hugging Face mediante la API
 
 embeddings = HuggingFaceEndpointEmbeddings(
     repo_id="sentence-transformers/all-mpnet-base-v2",
@@ -42,7 +54,7 @@ def answer_with_rag(question: str, k: int = 6) -> str:
     )
 
     #retrieved_docs = vector_store.similarity_search(question, k=k)  # Busca los k chunks más similares a la pregunta
-    retrieved_docs = vector_store.max_marginal_relevance_search(question, k=k, fetch_k=20)
+    retrieved_docs = vector_store.max_marginal_relevance_search(question, k=k, fetch_k=20) # Recupera k chunks relevantes usando MMR; primero busca fetch_k candidatos y luego elige los mejores k
     # Filtrar chunks con muy poco texto (suelen ser portadas o títulos)
     filtered_docs = []
 
@@ -67,7 +79,7 @@ def answer_with_rag(question: str, k: int = 6) -> str:
         print(d.page_content)
 
     if not retrieved_docs:  # Si no recupera nada
-        return "I don't know based on the available documents."  
+        return "No lo sé basándome en los documentos disponibles."  
 
     context_parts = []
     for d in retrieved_docs:
@@ -78,15 +90,15 @@ def answer_with_rag(question: str, k: int = 6) -> str:
             f"[Source: {source}, Page: {page}]\n{d.page_content}"
         )
 
-    context = "\n\n".join(context_parts)
+    context = "\n\n".join(context_parts) #Une todos los chunks en un solo string separado por líneas.
 
-    prompt = PROMPT_TEMPLATE.format(
+    prompt = RAG_PROMPT_TEMPLATE.format(
         context=context,
         question=question
     )
 
     response = chat_model.invoke(prompt)
-    return response.content  # Llama al LLM con el prompt y devuelve solo el texto de respuesta
+    return response.content, retrieved_docs  # Llama al LLM con el prompt y devuelve el texto de respuesta y los chunks
 
 def answer_with_llm(question: str) -> str:
     """
@@ -102,8 +114,7 @@ def answer_with_llm_and_prompt(question: str) -> str:
     Responde usando el modelo LLM con el prompt del sistema pero sin RAG.
     """
 
-    prompt = PROMPT_TEMPLATE.format(
-        context="",
+    prompt = LLM_PROMPT_TEMPLATE.format(
         question=question
     )
 
@@ -127,7 +138,7 @@ def chat_loop():
             break  
 
         try:
-            rag_answer = answer_with_rag(question, k=6)
+            rag_answer, retrieved_docs = answer_with_rag(question, k=6)
             # Llama a la función RAG que:
             # 1. Busca los 5 chunks más relevantes en Chroma
             # 2. Construye el contexto
@@ -144,6 +155,35 @@ def chat_loop():
 
             print("\nLLM only answer:")
             print(llm_answer)
+
+            save_to_log("\n" + "=" * 60)
+            save_to_log(f"USER: {question}")
+            save_to_log("=" * 60)
+
+            save_to_log("\nCHUNKS RETRIEVED:")
+
+            for i, d in enumerate(retrieved_docs, 1):
+                source = Path(d.metadata.get("source", "")).name
+                page = d.metadata.get("page", "unknown")
+
+                save_to_log(f"\n--- RETRIEVED #{i} ---")
+                save_to_log(f"Source: {source} | Page: {page}")
+                save_to_log(d.page_content)
+
+            save_to_log("\nRAG ANSWER:")
+            save_to_log(rag_answer)
+
+            save_to_log("\n" + "-" * 40)
+
+            save_to_log("LLM + PROMPT ANSWER:")
+            save_to_log(llm_prompt_answer)
+
+            save_to_log("\n" + "-" * 40)
+
+            save_to_log("LLM ONLY ANSWER:")
+            save_to_log(llm_answer)
+
+            save_to_log("\n" + "=" * 60)
 
         except Exception as e:
             # Si ocurre algún error (API caída, error de red, etc.)
