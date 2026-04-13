@@ -15,7 +15,7 @@ PERSIST_DIR = str(BASE_DIR / "chroma_db")  # Ruta donde se guardará Chroma en d
 COLLECTION_NAME = "cancer_rag"  # Nombre de la colección dentro de Chroma
 RAG_PROMPT_PATH = BASE_DIR / "prompts" / "rag_prompt.txt" # Ruta al archivo de prompt que se usa para el RAG
 LLM_PROMPT_PATH = BASE_DIR / "prompts" / "no_rag_prompt.txt"
-LOG_PATH = BASE_DIR / "conversation_log.txt"
+LOG_PATH = BASE_DIR / "ragPruebaMejora3.txt"
 
 # Abre el archivo de prompt, lo lee (r->read) en formato UTF-8 y guarda el texto en PROMPT_TEMPLATE
 # f es el archivo abierto
@@ -43,7 +43,7 @@ embeddings = HuggingFaceEndpointEmbeddings(
     huggingfacehub_api_token=HF_TOKEN,
 ) # Inicializa el modelo que crea vectores (embeddings)
 
-def answer_with_rag(question: str, k: int = 6) -> str:
+def answer_with_rag(question: str, k: int = 8) -> str:
     """
     Responde una pregunta usando RAG clásico: retrieve top-k + prompt + LLM.
     """
@@ -54,14 +54,26 @@ def answer_with_rag(question: str, k: int = 6) -> str:
     )
 
     #retrieved_docs = vector_store.similarity_search(question, k=k)  # Busca los k chunks más similares a la pregunta
-    retrieved_docs = vector_store.max_marginal_relevance_search(question, k=k, fetch_k=20) # Recupera k chunks relevantes usando MMR; primero busca fetch_k candidatos y luego elige los mejores k
-    # Filtrar chunks con muy poco texto (suelen ser portadas o títulos)
-    filtered_docs = []
+    #retrieved_docs = vector_store.max_marginal_relevance_search(question, k=k, fetch_k=40) # Recupera k chunks relevantes usando MMR; primero busca fetch_k candidatos y luego elige los mejores k
+    retriever = vector_store.as_retriever(
+        search_type="similarity_score_threshold",
+        search_kwargs={
+            "k": k, 
+            "score_threshold": 0.35  # Filtro de confianza
+        }
+    )
 
+    # 3. Importante: Invoke puede fallar o devolver vacío si nada llega al 0.35
+    try:
+        retrieved_docs = retriever.invoke(question)
+    except Exception:
+        retrieved_docs = []
+
+    """
     for d in retrieved_docs:
         text = d.page_content.strip()  # quitar espacios al inicio y final
 
-        if len(text) < 80:  # si el chunk es muy corto
+        if len(text) < 50:  # si el chunk es muy corto
             continue        # lo ignoramos
 
         # eliminar texto con muy pocas palabras únicas (portadas repetitivas)
@@ -72,18 +84,22 @@ def answer_with_rag(question: str, k: int = 6) -> str:
         filtered_docs.append(d)  # guardar chunk válido
 
     retrieved_docs = filtered_docs  # reemplazar lista original por la filtrada
+    """
+    # Validación de seguridad: solo nos quedamos con fragmentos que tengan algo de texto real
+    retrieved_docs = [d for d in retrieved_docs if len(d.page_content.strip()) > 10]
     # DEBUG: ver qué chunks se han recuperado
+    
     for i, d in enumerate(retrieved_docs, 1):
         print(f"\n--- RETRIEVED #{i} ---")
         print("source:", Path(d.metadata.get("source","")).name, "page:", d.metadata.get("page"))
         print(d.page_content)
 
     if not retrieved_docs:  # Si no recupera nada
-        return "No lo sé basándome en los documentos disponibles."  
+        return "No lo sé basándome en los documentos disponibles.", []
 
     context_parts = []
     for d in retrieved_docs:
-        source = Path(d.metadata.get("source", "unknown")).name
+        source = d.metadata.get("source", "unknown")
         page = d.metadata.get("page", "unknown")
 
         context_parts.append(
@@ -138,7 +154,7 @@ def chat_loop():
             break  
 
         try:
-            rag_answer, retrieved_docs = answer_with_rag(question, k=6)
+            rag_answer, retrieved_docs = answer_with_rag(question, k=8)
             # Llama a la función RAG que:
             # 1. Busca los 5 chunks más relevantes en Chroma
             # 2. Construye el contexto

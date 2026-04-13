@@ -5,7 +5,7 @@ from langchain_huggingface import HuggingFaceEndpointEmbeddings
 from langchain_community.vectorstores import Chroma  # Base de datos vectorial (persistente)
 from langchain_community.document_loaders import DirectoryLoader, PyPDFLoader  # Para cargar PDFs desde carpetas
 from langchain_text_splitters import RecursiveCharacterTextSplitter  # Para dividir texto en chunks
-
+import re
 load_dotenv()
 
 HF_TOKEN = os.getenv("HUGGINGFACEHUB_API_TOKEN")
@@ -22,7 +22,12 @@ embeddings = HuggingFaceEndpointEmbeddings(
     huggingfacehub_api_token=HF_TOKEN,
 ) # Inicializa el modelo que crea vectores (embeddings)
 
-
+def clean_text(text):
+    text = text.replace('-\n', '')  # Une palabras cortadas
+    text = re.sub(r'(?<!\n)\n(?!\n)', ' ', text)  # Une líneas del mismo párrafo
+    text = re.sub(r'\s+', ' ', text)  # Limpia espacios extra
+    return text.strip()
+    
 def load_pdf_documents():
     """Carga todos los PDFs de la carpeta data y devuelve una lista de Documents."""
     pdf_loader = DirectoryLoader(  # Crea un cargador que recorre una carpeta
@@ -31,6 +36,11 @@ def load_pdf_documents():
         loader_cls=PyPDFLoader  # Para cada PDF encontrado usa PyPDFLoader
     )
     pdf_docs = pdf_loader.load()  # Carga todos los PDFs y los convierte en objetos Document
+    for doc in pdf_docs:
+        doc.page_content = clean_text(doc.page_content)
+        # Extraemos solo el nombre del archivo de la ruta completa
+        full_path = doc.metadata.get("source", "")
+        doc.metadata["source"] = Path(full_path).name
     print(f"[INFO] Loaded {len(pdf_docs)} PDF documents from: {DATA_DIR}")  # Muestra cuántos Documents se cargaron
     return pdf_docs  # Devuelve la lista de Documents
 
@@ -38,8 +48,8 @@ def load_pdf_documents():
 def split_into_chunks(docs):
     """Divide los Documents en chunks más pequeños y devuelve la lista de chunks."""
     splitter = RecursiveCharacterTextSplitter(  # Crea un divisor de texto 
-        chunk_size=1000,  # Tamaño máximo aproximado de cada chunk (en caracteres)
-        chunk_overlap=200,  # Solapamiento entre chunks para no perder contexto
+        chunk_size=800,  # Tamaño máximo aproximado de cada chunk (en caracteres)
+        chunk_overlap=250,  # Solapamiento entre chunks para no perder contexto
         add_start_index=True  # Guarda en metadata el índice donde empieza cada chunk en el texto original
     )
     chunks = splitter.split_documents(docs)  # Aplica el split a la lista de Documents y crea chunks
@@ -62,12 +72,12 @@ def build_or_update_chroma_index():
         collection_name=COLLECTION_NAME, # Colección donde se guardarán los chunks
     )
 
-    batch_size = 20 
+    batch_size = 20 # Número de chunks que se procesan en cada lote
 
-    for i in range(0, len(chunks), batch_size):
-        batch = chunks[i:i + batch_size]
-        print(f"[INFO] Indexing batch {i // batch_size + 1} / {(len(chunks) + batch_size - 1) // batch_size}")
-        vector_store.add_documents(batch)
+    for i in range(0, len(chunks), batch_size): # Recorre todos los chunks en pasos de tamaño batch_size(0, 20, 40...)
+        batch = chunks[i:i + batch_size] # Selecciona un lote de chunks: chunks[0:20], chunks[20:40], chunks[40:60]...
+        print(f"[INFO] Indexing batch {i // batch_size + 1} / {(len(chunks) + batch_size - 1) // batch_size}") # [INFO] Indexing batch 34 / 134 -> (660 // 20 + 1)  /  ((2663 + 20 - 1) // 20)
+        vector_store.add_documents(batch) # Calcula los embeddings del lote y los guarda en Chroma
 
     vector_store.persist()  # Guarda la base vectorial en la carpeta chroma_db para poder reutilizarla sin recalcular los embeddings
 
