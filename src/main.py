@@ -2,7 +2,7 @@ import os
 from dotenv import load_dotenv
 from pathlib import Path  
 from langchain_huggingface import HuggingFaceEndpoint, HuggingFaceEndpointEmbeddings, ChatHuggingFace
-from langchain_community.vectorstores import Chroma  # Base de datos vectorial (persistente)
+from langchain_chroma import Chroma # Base de datos vectorial (persistente)
 
 load_dotenv()
 
@@ -39,7 +39,7 @@ llm = HuggingFaceEndpoint(
 chat_model = ChatHuggingFace(llm=llm) # Crea un modelo de chat compatible con LangChain usando el LLM conectado a Hugging Face mediante la API
 
 embeddings = HuggingFaceEndpointEmbeddings(
-    repo_id="sentence-transformers/all-mpnet-base-v2",
+    repo_id="sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
     huggingfacehub_api_token=HF_TOKEN,
 ) # Inicializa el modelo que crea vectores (embeddings)
 
@@ -55,19 +55,22 @@ def answer_with_rag(question: str, k: int = 8) -> str:
 
     #retrieved_docs = vector_store.similarity_search(question, k=k)  # Busca los k chunks más similares a la pregunta
     #retrieved_docs = vector_store.max_marginal_relevance_search(question, k=k, fetch_k=40) # Recupera k chunks relevantes usando MMR; primero busca fetch_k candidatos y luego elige los mejores k
-    retriever = vector_store.as_retriever(
-        search_type="similarity_score_threshold",
-        search_kwargs={
-            "k": k, 
-            "score_threshold": 0.35  # Filtro de confianza
-        }
-    )
+    results_with_scores = vector_store.similarity_search_with_score(question, k=12)
 
-    # 3. Importante: Invoke puede fallar o devolver vacío si nada llega al 0.35
-    try:
-        retrieved_docs = retriever.invoke(question)
-    except Exception:
-        retrieved_docs = []
+    if results_with_scores:
+        # La puntuación del chunk más similar (el primero, que es el mejor)
+        best_score = results_with_scores[0][1]
+    
+        # Filtra: solo acepta chunks cuya puntuación no sea peor que el 40% del mejor
+        # En Chroma, menor puntuación = más similar (es distancia, no similitud)
+        # Por eso usamos <= en lugar de >=
+        retrieved_docs = [
+            doc for doc, score in results_with_scores
+            if score <= best_score * 1.4  # acepta hasta un 40% peor que el mejor
+        ][:8]  # se queda con los 8 primeros que pasen el filtro
+    else:
+        retrieved_docs = []  # si no hay resultados, lista vacía
+
 
     """
     for d in retrieved_docs:

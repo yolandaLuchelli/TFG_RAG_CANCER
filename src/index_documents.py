@@ -2,10 +2,11 @@ import os
 from dotenv import load_dotenv
 from pathlib import Path  
 from langchain_huggingface import HuggingFaceEndpointEmbeddings
-from langchain_community.vectorstores import Chroma  # Base de datos vectorial (persistente)
+from langchain_chroma import Chroma # Base de datos vectorial (persistente)
 from langchain_community.document_loaders import DirectoryLoader, PyPDFLoader  # Para cargar PDFs desde carpetas
 from langchain_text_splitters import RecursiveCharacterTextSplitter  # Para dividir texto en chunks
 import re
+import time
 load_dotenv()
 
 HF_TOKEN = os.getenv("HUGGINGFACEHUB_API_TOKEN")
@@ -18,7 +19,7 @@ PERSIST_DIR = str(BASE_DIR / "chroma_db")  # Ruta donde se guardará Chroma en d
 COLLECTION_NAME = "cancer_rag"  # Nombre de la colección dentro de Chroma
 
 embeddings = HuggingFaceEndpointEmbeddings(
-    repo_id="sentence-transformers/all-mpnet-base-v2",
+    repo_id="sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
     huggingfacehub_api_token=HF_TOKEN,
 ) # Inicializa el modelo que crea vectores (embeddings)
 
@@ -53,6 +54,18 @@ def split_into_chunks(docs):
         add_start_index=True  # Guarda en metadata el índice donde empieza cada chunk en el texto original
     )
     chunks = splitter.split_documents(docs)  # Aplica el split a la lista de Documents y crea chunks
+    def is_noise_chunk(text: str) -> bool:
+        text = text.strip()
+        if len(text) < 80:
+            return True
+        words = text.lower().split()
+        if len(set(words)) < 15:
+            return True
+        if text.count('...') > 3 or text.count('....') > 2:
+            return True
+        return False
+
+    chunks = [c for c in chunks if not is_noise_chunk(c.page_content)]
     print(f"[INFO] Split into {len(chunks)} chunks.")  # Muestra cuántos chunks se generaron
     return chunks  # Devuelve los chunks
 
@@ -74,12 +87,23 @@ def build_or_update_chroma_index():
 
     batch_size = 20 # Número de chunks que se procesan en cada lote
 
-    for i in range(0, len(chunks), batch_size): # Recorre todos los chunks en pasos de tamaño batch_size(0, 20, 40...)
-        batch = chunks[i:i + batch_size] # Selecciona un lote de chunks: chunks[0:20], chunks[20:40], chunks[40:60]...
-        print(f"[INFO] Indexing batch {i // batch_size + 1} / {(len(chunks) + batch_size - 1) // batch_size}") # [INFO] Indexing batch 34 / 134 -> (660 // 20 + 1)  /  ((2663 + 20 - 1) // 20)
-        vector_store.add_documents(batch) # Calcula los embeddings del lote y los guarda en Chroma
-
-    vector_store.persist()  # Guarda la base vectorial en la carpeta chroma_db para poder reutilizarla sin recalcular los embeddings
+    for i in range(0, len(chunks), batch_size):
+        batch = chunks[i:i + batch_size]
+        print(f"[INFO] Indexing batch {i // batch_size + 1} / {(len(chunks) + batch_size - 1) // batch_size}")
+    
+        for intento in range(3):  # hasta 3 intentos por batch
+            try:
+                print(f"  Intento {intento + 1}...")
+                vector_store.add_documents(batch)
+                print(f"  Batch OK")
+                break
+            except Exception as e:
+                if intento < 2:
+                    print(f"[WARN] Error en batch, reintentando en 5s... ({e})")
+                    time.sleep(5)
+                else:
+                    print(f"[ERROR] Batch fallido tras 3 intentos: {e}")
+                    raise
 
     print(f"[OK] Chroma index updated and saved to: {PERSIST_DIR}")  # Confirma dónde se guardó
     print("[OK] You can now run: python .\\src\\main.py to chat.")  # Instrucción rápida

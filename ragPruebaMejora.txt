@@ -1,0 +1,5321 @@
+
+============================================================
+
+USER: ¿Qué porcentaje de las muertes por cáncer cutáneo corresponde al melanoma?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: Guía-melanoma-cutáneo_VF2.pdf | Page: 3
+
+solo representa el 1,5-7% 
+
+de los cánceres de piel (el 
+
+primero en frecuencia es 
+
+el carcinoma basocelular, 
+
+seguido del carcinoma 
+
+espinocelular) es el 
+
+responsable del 65% de 
+
+las muertes por cáncer 
+
+cutáneo y supone el 2% 
+
+de las muertes por cáncer. 
+
+Melanoma 
+
+cutáneo
+
+Guía elaborada por: 
+
+Cristina Serrano Falcón 
+
+Dermatóloga 
+
+Granada
+
+
+
+--- RETRIEVED #2 ---
+
+Source: Guía-melanoma-cutáneo_VF2.pdf | Page: 3
+
+4
+
+Guía para pacientes con melanoma cutáneo
+
+¿Qué es el melanoma 
+
+cutáneo?
+
+El melanoma cutáneo (MC) 
+
+es un tumor de origen 
+
+melanocitario (derivado 
+
+de las células pigmentarias 
+
+o melanocitos que son 
+
+las responsables de dar 
+
+color a la piel y al pelo). 
+
+Su historia natural es bien 
+
+conocida e incluye el 
+
+crecimiento local del tumor 
+
+(en una primera fase se 
+
+extiende en horizontal (es 
+
+decir por la epidermis) y 
+
+posteriormente invade en 
+
+profundidad), la producción 
+
+de metástasis (vía linfática 
+
+y hemática) que originan 
+
+la diseminación de la 
+
+enfermedad. Por tanto, su 
+
+pronóstico está en relación 
+
+directa con la precocidad 
+
+del diagnóstico y la eficacia 
+
+del tratamiento. La gran 
+
+mayoría se curan si se 
+
+detectan a tiempo. 
+
+Información Básica 
+
+¿Es un tumor frecuente 
+
+el melanoma?
+
+
+
+--- RETRIEVED #3 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 18
+
+18
+
+MELANOMA/  LA PIEL
+
+forma que tienen los objetos así como sus texturas.
+
+· Corpúsculos de Krause: aparecen encapsulados en 
+
+el nivel más profundo de la piel. Tienen una forma 
+
+similar a los corpúsculos de Pacini, aunque son 
+
+más pequeños y de forma algo más redondeados. 
+
+se cree que son capaces de detectar el frío. 
+
+Pueden encontrarse en la boca, la nariz, los ojos, 
+
+la lengua, los genitales, etc.
+
+· Corpúsculos de Merkel: que registran al tacto superficial.
+
+1.1.3 Hipodermis 
+
+l a hipodermis es la capa adiposa del organismo. s egún su 
+
+forma, nuestra silueta es más o menos armoniosa.
+
+r epresenta la reserva energética más importante del organismo 
+
+gracias al almacenamiento y a la liberación de ácidos grasos.
+
+sus células grasas, los adipocitos, son células voluminosas. e l
+
+
+
+--- RETRIEVED #4 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 42
+
+42
+
+MELANOMA/  MELANOMA
+
+metastásico, no cáncer de pulmón.
+
+el método que se usa para estadificar el melanoma se basa 
+
+principalmente en el grosor del tumor y en el hecho de que el 
+
+cáncer se haya diseminado hasta los ganglios linfáticos o hasta 
+
+otras partes del cuerpo.
+
+el sistema de estadificación se basa en los siguientes aspectos:
+
+· e l grosor del tumor. e l grosor se describe mediante el 
+
+grosor de Breslow.
+
+· si el tumor se ulceró (se rompió la piel).
+
+· s i el tumor se diseminó hasta los ganglios linfáticos y si 
+
+los ganglios linfáticos están unidos entre sí (enredados).
+
+· si el tumor se diseminó hasta otras partes del cuerpo.
+
+3.5.1 Estadios del melanoma
+
+se utilizan los siguientes estadios para el melanoma:
+
+· melanoma en estadio 0 (melanoma in situ)
+
+
+
+--- RETRIEVED #5 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 14
+
+14
+
+MELANOMA/  LA PIEL
+
+zonas como la planta de los pies o las palmas de las manos, 
+
+puede medir 1,5 mm, en otros lugares, como el contorno de los 
+
+ojos, es inferior a 0,04 mm. la epidermis es constituye la barrera 
+
+externa que nos protege de las agresiones externas y mantiene 
+
+el nivel adecuado de los líquidos internos, permitiendo además, 
+
+mediante su permeabilidad, que algunos de ellos puedan salir 
+
+al exterior.
+
+1.1.2 Dermis 
+
+l a capa interna es la dermis. e stá constituida por una red de 
+
+colágeno y de fibras elásticas, capilares sanguíneos, nervios, 
+
+lóbulos grasos y la base de los folículos pilosos y de las glándulas 
+
+sudoríparas. l a interfase entre dermis y epidermis es muy 
+
+irregular y consiste en una sucesión de papilas, o proyecciones
+
+
+
+RAG ANSWER:
+
+El melanoma cutáneo representa el 65% de las muertes por cáncer cutáneo [Source: Guía-melanoma-cutáneo_VF2.pdf, Page: 3].
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+No tengo la información exacta del porcentaje de muertes por cáncer cutáneo que se deben al melanoma, ya que este porcentaje puede variar según la fuente y el período de tiempo. Sin embargo, se sabe que el melanoma es una de las formas más graves de cáncer cutáneo y es responsable de la mayoría de las muertes relacionadas con el cáncer de piel.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+El melanoma es una de las principales causas de muerte por cáncer cutáneo, pero no representa el porcentaje más alto de todas las muertes por cáncer cutáneo. Según la American Cancer Society, aproximadamente el 75% de las muertes por cáncer cutáneo se deben a cáncer de piel no melanoma (que incluye cáncer de cuero cabelludo y cáncer de piel escamosa), mientras que el melanoma representa el resto.
+
+
+
+Es importante tener en cuenta que el melanoma es mucho más mortal que el cáncer de piel no melanoma, pero en términos de número de muertes, el cáncer de piel no melanoma es más prevalente. El melanoma, aunque menos común, es más letal.
+
+
+
+Estos porcentajes pueden variar ligeramente dependiendo de la fuente y el estudio, pero en general, estos son los valores más comunes.
+
+
+
+============================================================
+
+
+
+=============================================================
+
+USER: ¿Qué edad media tienen las mujeres al diagnóstico de melanoma en España?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: Guía-melanoma-cutáneo_VF2.pdf | Page: 3
+
+enfermedad. Por tanto, su 
+
+pronóstico está en relación 
+
+directa con la precocidad 
+
+del diagnóstico y la eficacia 
+
+del tratamiento. La gran 
+
+mayoría se curan si se 
+
+detectan a tiempo. 
+
+Información Básica 
+
+¿Es un tumor frecuente 
+
+el melanoma?
+
+La incidencia del MC 
+
+está aumentando de 
+
+forma alarmante en los 
+
+individuos de raza blanca 
+
+en todos los Registros 
+
+de Cáncer. En Europa es 
+
+el noveno en frecuencia, 
+
+diagnosticándose unos 
+
+200.000 casos al año. 
+
+En España, se llega a 
+
+unos 5.000 casos casos 
+
+al año (una incidencia 
+
+de 9 casos/100.000 
+
+habitantes/ año). Aunque 
+
+solo representa el 1,5-7% 
+
+de los cánceres de piel (el 
+
+primero en frecuencia es 
+
+el carcinoma basocelular, 
+
+seguido del carcinoma 
+
+espinocelular) es el 
+
+responsable del 65% de 
+
+las muertes por cáncer 
+
+cutáneo y supone el 2%
+
+
+
+--- RETRIEVED #2 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 2
+
+de Pós Tio le Gal : m-11992-2016
+
+c on el aval de 
+
+aViso  imPortante : 
+
+LA INFORMACIÓN DE ESTA GUÍA SÓLO PRETENDE SERVIR DE ORIENTACIÓN, SU CONTENIDO 
+
+NUNCA DEBE REEMPLAZAR A LAS INDICACIONES DE TU MÉDICO. TU MÉDICO ES LA PERSONA  
+
+MAS   INDICADA PARA RESOLVER CUALQUIER CUESTIÓN SOBRE TU CASO PARTICULAR.
+
+Ninguna parte de esta publicación puede ser reproducida, almacenada o transmitida de ningún 
+
+modo ni por ningún medio sin permiso previo del Grupo Español de Pacientes con Cáncer (GEPAC).
+
+y
+
+
+
+--- RETRIEVED #3 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 164
+
+enfermedad.................................................................... 32
+
+La importancia de nuestra actitud......................... 32
+
+La comunicación como estrategia útil................... 34
+
+Tratamientos del cáncer colorrectal:
+
+En qué consisten y qué podemos hacer..................... 45
+
+Elección del tratamiento. ............................................. 45
+
+Segunda opinión ........................................................ . 46
+
+Tratamientos del cáncer colorrectal............................... 47
+
+¿Cómo prepararse para los tratamientos? ...................... 48
+
+Preparándote para la Cirugía.......................................... 54
+
+Preparándote para la Radioterapia ................................. 60
+
+
+
+--- RETRIEVED #4 ---
+
+Source: Guía-melanoma-cutáneo_VF2.pdf | Page: 4
+
+padecerlo sea mayor. 
+
+En primer lugar, como 
+
+factor externo, el más 
+
+importante es la cantidad 
+
+y la forma en la que se 
+
+ha expuesto la persona a 
+
+la radiación ultravioleta, 
+
+sea natural (sol) o artificial 
+
+(cabinas de bronceado). 
+
+Así, tanto la acumulación 
+
+de una gran cantidad de 
+
+radiación a lo largo de la 
+
+vida, como la exposición 
+
+intensa intermitente y en 
+
+particular cuando produce 
+
+una quemadura solar grave 
+
+(enrojecimiento y formación 
+
+de ampollas) aumentan 
+
+considerablemente el 
+
+riesgo de padecer un 
+
+melanoma. Se debe 
+
+recordar que el melanoma 
+
+puede aparecer muchos 
+
+años o décadas después 
+
+de haber padecido las 
+
+quemaduras.
+
+En segundo lugar, hay 
+
+algunas características 
+
+de la persona que la 
+
+hacen más susceptible 
+
+a que la exposición a la 
+
+radiación ultravioleta sea
+
+
+
+--- RETRIEVED #5 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 92
+
+muescas. Pueden desvanecerse en el resto de la piel.
+
+· ¿Cómo es la textura de la superficie? Pueden tener 
+
+una apariencia lisa, ligeramente escamosa o rasposa, 
+
+irregular y abultada.
+
+Melanoma
+
+· ¿es canceroso? sí.
+
+· ¿Cuántas personas tienen melanoma?  e l melanoma es 
+
+mucho menos común que otras clases de cáncer de 
+
+piel. Pero, cada año cerca de 2 de cada 10 000 personas 
+
+presentan melanoma.
+
+
+
+RAG ANSWER:
+
+No lo sé basándome en los documentos disponibles.
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+No tengo información específica sobre la edad media de diagnóstico del melanoma en mujeres en España. Los datos exactos pueden variar y no siempre están disponibles o actualizados. Para obtener información precisa y actualizada, sería recomendable consultar fuentes oficiales de salud pública españolas o estudios recientes sobre el tema.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+Según los datos disponibles, la edad media de diagnóstico del melanoma en mujeres en España es similar a la de los hombres, y generalmente se sitúa alrededor de los 60 años. Sin embargo, es importante tener en cuenta que el melanoma puede diagnosticarse en cualquier edad, desde la infancia hasta la vejez.
+
+
+
+Es beneficioso recordar que aunque la edad media es alrededor de los 60 años, el melanoma puede afectar a personas de todas las edades. Además, el diagnóstico temprano es crucial para mejorar las posibilidades de curación, por lo que es importante realizar revisiones de la piel regularmente y estar atento a cualquier cambio en las manchas o verrugas existentes.
+
+
+
+Para obtener información más precisa y actualizada, te recomiendo consultar fuentes oficiales de salud como el Instituto Nacional de Oncología (INO) o el Ministerio de Sanidad de España.
+
+
+
+===========================================================
+
+
+
+============================================================
+
+USER: ¿En España cuál es la edad media al diagnóstico del melanoma en mujeres?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: Guía-melanoma-cutáneo_VF2.pdf | Page: 3
+
+enfermedad. Por tanto, su 
+
+pronóstico está en relación 
+
+directa con la precocidad 
+
+del diagnóstico y la eficacia 
+
+del tratamiento. La gran 
+
+mayoría se curan si se 
+
+detectan a tiempo. 
+
+Información Básica 
+
+¿Es un tumor frecuente 
+
+el melanoma?
+
+La incidencia del MC 
+
+está aumentando de 
+
+forma alarmante en los 
+
+individuos de raza blanca 
+
+en todos los Registros 
+
+de Cáncer. En Europa es 
+
+el noveno en frecuencia, 
+
+diagnosticándose unos 
+
+200.000 casos al año. 
+
+En España, se llega a 
+
+unos 5.000 casos casos 
+
+al año (una incidencia 
+
+de 9 casos/100.000 
+
+habitantes/ año). Aunque 
+
+solo representa el 1,5-7% 
+
+de los cánceres de piel (el 
+
+primero en frecuencia es 
+
+el carcinoma basocelular, 
+
+seguido del carcinoma 
+
+espinocelular) es el 
+
+responsable del 65% de 
+
+las muertes por cáncer 
+
+cutáneo y supone el 2%
+
+
+
+--- RETRIEVED #2 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 3
+
+3.5. Estadificación del melanoma .....................................................................38
+
+3.5.1. Estadios del melanoma ...................................................................42
+
+3.6. Tratamiento del melanoma ....................................................................... 45
+
+3.6.1. Tipos de tratamiento estándar del melanoma ...........................45
+
+
+
+--- RETRIEVED #3 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 8
+
+08
+
+MELANOMA/ iNTRODUCC i ÓN
+
+tener en cuenta por pacientes y cuidadores. 
+
+Puedes encontrar información acerca de los servicios que 
+
+tenemos disponibles en las secciones finales de esta guía. 
+
+si quieres hablar con alguien acerca de cualquier cuestión 
+
+relacionada con el melanoma, sus tratamientos o sus cuidados, 
+
+puedes llamar al teléfono de GePaC 901 220 110. el precio de 
+
+la llamada es el de una llamada local. 
+
+aViso im Por Tan Te: 
+
+l a información de esta guía sólo pretende servir de orientación, 
+
+su contenido nunca debe reemplazar a las indicaciones de tu 
+
+médico. Tú médico es la persona más indicada para resolver 
+
+cualquier cuestión sobre tu caso particular.
+
+
+
+--- RETRIEVED #4 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 2
+
+de Pós Tio le Gal : m-11992-2016
+
+c on el aval de 
+
+aViso  imPortante : 
+
+LA INFORMACIÓN DE ESTA GUÍA SÓLO PRETENDE SERVIR DE ORIENTACIÓN, SU CONTENIDO 
+
+NUNCA DEBE REEMPLAZAR A LAS INDICACIONES DE TU MÉDICO. TU MÉDICO ES LA PERSONA  
+
+MAS   INDICADA PARA RESOLVER CUALQUIER CUESTIÓN SOBRE TU CASO PARTICULAR.
+
+Ninguna parte de esta publicación puede ser reproducida, almacenada o transmitida de ningún 
+
+modo ni por ningún medio sin permiso previo del Grupo Español de Pacientes con Cáncer (GEPAC).
+
+y
+
+
+
+--- RETRIEVED #5 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 164
+
+enfermedad.................................................................... 32
+
+La importancia de nuestra actitud......................... 32
+
+La comunicación como estrategia útil................... 34
+
+Tratamientos del cáncer colorrectal:
+
+En qué consisten y qué podemos hacer..................... 45
+
+Elección del tratamiento. ............................................. 45
+
+Segunda opinión ........................................................ . 46
+
+Tratamientos del cáncer colorrectal............................... 47
+
+¿Cómo prepararse para los tratamientos? ...................... 48
+
+Preparándote para la Cirugía.......................................... 54
+
+Preparándote para la Radioterapia ................................. 60
+
+
+
+RAG ANSWER:
+
+No lo sé basándome en los documentos disponibles.
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+No tengo información específica sobre la edad media al diagnóstico del melanoma en mujeres en España. Los datos sobre la edad media de diagnóstico del melanoma pueden variar según diferentes estudios y fuentes, y no siempre están disponibles para cada país o región. Para obtener información precisa y actualizada, sería recomendable consultar los informes de salud públicos o estudios específicos realizados en España.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+No tengo acceso a datos específicos sobre la edad media al diagnóstico del melanoma en mujeres en España. Los datos epidemiológicos pueden variar según la fuente y el período de tiempo considerado. Para obtener información precisa y actualizada, te recomiendo consultar:
+
+
+
+1. El Instituto Nacional de Oncología (INO) de España.
+
+2. La Sociedad Española de Dermatología y Venereología (SEDV).
+
+3. Estudios recientes publicados en revistas médicas especializadas.
+
+4. Informes del Ministerio de Sanidad de España.
+
+
+
+Estas fuentes probablemente tendrían acceso a los datos más recientes y detallados sobre la incidencia y el diagnóstico del melanoma en España. Si necesitas esta información para un propósito específico, te sugeriría que busques estos recursos para obtener los datos más precisos y actualizados.
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Qué tipo de piel tiene mayor riesgo de desarrollar melanoma?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 83
+
+melanoma no son los mismos.
+
+f actores de riesgo para el cáncer de piel no melanoma:
+
+· exponerse a la luz solar natural o artificial (como la de las 
+
+camillas de bronceado) por mucho tiempo.
+
+· Tener tez clara, como en los siguientes ejemplos: piel 
+
+clara en la que salen pecas y se quema con facilidad, 
+
+que no se broncea o se broncea mal. o jos azules, 
+
+verdes o claros. Cabello rojo o rubio.
+
+· Presentar queratosis actínica.
+
+· Haber recibido tratamiento con radiación.
+
+· Tener debilitado el sistema inmunitario.
+
+· estar expuesto al arsénico.
+
+
+
+--- RETRIEVED #2 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 25
+
+25
+
+MELANOMA/  LA PIEL
+
+1.4 DEtEriOrO DE LA piEL
+
+1.4.1 Deterioro Prematuro
+
+dentro del deterioro de la piel esta lo que se llama el envejecimiento 
+
+cutáneo prematuro debido a factores internos y externos.
+
+· f actores externos: se considera que el principal enemigo 
+
+de la piel es el sol. Tampoco se debe prescindir totalmente 
+
+del sol, ya que en exposiciones poco frecuentes (de 
+
+corta duración si la intensidad lumínica es muy alta y 
+
+en exposiciones prolongadas si la intensidad lumínica 
+
+es muy baja), ayudan a la piel a regular la secreción 
+
+sebácea y a sintetizar la vitamina d , entre otras cosas. 
+
+l os jabones usados en exceso y otros factores participan 
+
+en desproteger la epidermis.
+
+· factores internos: esto principalmente es debido a problemas
+
+
+
+--- RETRIEVED #3 ---
+
+Source: Guía-melanoma-cutáneo_VF2.pdf | Page: 3
+
+enfermedad. Por tanto, su 
+
+pronóstico está en relación 
+
+directa con la precocidad 
+
+del diagnóstico y la eficacia 
+
+del tratamiento. La gran 
+
+mayoría se curan si se 
+
+detectan a tiempo. 
+
+Información Básica 
+
+¿Es un tumor frecuente 
+
+el melanoma?
+
+La incidencia del MC 
+
+está aumentando de 
+
+forma alarmante en los 
+
+individuos de raza blanca 
+
+en todos los Registros 
+
+de Cáncer. En Europa es 
+
+el noveno en frecuencia, 
+
+diagnosticándose unos 
+
+200.000 casos al año. 
+
+En España, se llega a 
+
+unos 5.000 casos casos 
+
+al año (una incidencia 
+
+de 9 casos/100.000 
+
+habitantes/ año). Aunque 
+
+solo representa el 1,5-7% 
+
+de los cánceres de piel (el 
+
+primero en frecuencia es 
+
+el carcinoma basocelular, 
+
+seguido del carcinoma 
+
+espinocelular) es el 
+
+responsable del 65% de 
+
+las muertes por cáncer 
+
+cutáneo y supone el 2%
+
+
+
+--- RETRIEVED #4 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 95
+
+xerodermia pigmentosa, el cual hace que la piel sea 
+
+sensible en extremo al sol y aumenta notablemente la 
+
+posibilidad de presentar melanoma.
+
+· Piel que se quema con facilidad. l as personas de piel 
+
+clara que se quema con facilidad al exponerse al sol,
+
+
+
+--- RETRIEVED #5 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 5
+
+5
+
+MELANOMA/  ÍNDICE
+
+5. Me Lano Ma: preguntas frecuentes  ............................................83
+
+6. g rupo e spaño L de p ac Ientes con c áncer ( gepac ) .........103
+
+6.1. ¿Qué es GEPAC? ..........................................................................................103
+
+6.2. GEPAC te ofrece ..........................................................................................105
+
+
+
+RAG ANSWER:
+
+La piel clara, en la que salen pecas y se quema con facilidad, que no se broncea o se broncea mal, tiene un mayor riesgo de desarrollar melanoma [Source: GUÍA_MELANOMA.pdf, Page: 83].
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+La piel con mayor riesgo de desarrollar melanoma es aquella que es clara o pálida, con manchas o pecas.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+El riesgo de desarrollar melanoma puede variar según varios factores, pero generalmente, las personas con la siguiente característica de piel tienen un mayor riesgo:
+
+
+
+1. **Piel clara o pálida**: Las personas con piel clara, que tienden a quemarse fácilmente y no broncearse, tienen un mayor riesgo.
+
+
+
+2. **Piel con manchas o lunares**: Aquellas personas que tienen muchas manchas o lunares en la piel, especialmente lunares grandes o irregulares, tienen un mayor riesgo.
+
+
+
+3. **Piel con lunares numerosos**: Tener más de 50 lunares en la piel puede aumentar el riesgo.
+
+
+
+4. **Piel sensible a la luz solar**: Las personas que pasan mucho tiempo al sol o que viven en áreas con alta exposición solar tienen un mayor riesgo.
+
+
+
+5. **Piel con quemaduras solares frecuentes**: La exposición repetida y prolongada al sol, especialmente quemaduras solares, puede aumentar el riesgo.
+
+
+
+6. **Piel de color oscuro**: Aunque es menos común en personas con piel oscura, aún existe un riesgo. Los lunares o manchas en la piel de color oscuro también pueden ser un signo de melanoma.
+
+
+
+7. **Historial familiar**: Tener un familiar (padre, madre, hermano, hermana) que ha tenido melanoma aumenta el riesgo.
+
+
+
+8. **Historial personal de melanoma**: Si una persona ha tenido melanoma antes, tiene un mayor riesgo de desarrollar otro melanoma.
+
+
+
+Es importante realizar revisiones de la piel regularmente y consultar a un dermatólogo si se detectan cambios en los lunares o manchas de la piel.
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Cuál es la tasa de curación del cáncer de mama?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Page: 13
+
+14
+
+Cáncer de mama
+
+¿Cómo se diagnostica el cáncer de mama?
+
+El cáncer de mama se diagnostica generalmente por medio de exámenes clínicos, imaginología y biopsias . 
+
+Examen clínico
+
+Su médico examinará sus mamas y ganglios 
+
+linfáticos. También le preguntará sobre cualquier 
+
+historia familiar de cáncer de mama y si ha llegado a 
+
+la menopausia o no. Asimismo, es posible que tome 
+
+una muestra de sangre para realizar un análisis de 
+
+sangre de rutina. Si existe la sospecha de que usted 
+
+puede tener un tumor  de mama, su médico dispondrá 
+
+la realización de una exploración por imágenes. 
+
+Imaginología
+
+Las técnicas de imaginología utilizadas para los/as pacientes en los/as que se sospecha la presencia de cáncer 
+
+de mama incluyen la mamografía , la ecografía y/o la resonancia magnética:
+
+
+
+--- RETRIEVED #2 ---
+
+Source: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Page: 8
+
+ya que no significan necesariamente que se tenga 
+
+metástasis; sin embargo, debe comentarle cualquier 
+
+preocupación a su médico.
+
+Deberá indicar a su médico cualquier cambio que 
+
+note en sus senos, ya que puede ser un síntoma 
+
+de cáncer de mama
+
+
+
+--- RETRIEVED #3 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 53
+
+de los programas de cribado oficiales comienzan a la edad de 50 años. Sin embargo, su médico puede 
+
+discutir con usted las ventajas y las desventajas del cribado ya a partir de los 40 años. A las mujeres de 
+
+edades comprendidas entre los 40 y los 74 años, y a algunas mujeres mayores en estado saludable, se les 
+
+puede ofrecer el cribado con mamografías . Esto no significa que no se pueda padecer cáncer de mama a 
+
+una edad más joven o más avanzada. Pero en esas edades el cáncer de mama es poco frecuente o bien no 
+
+se considera un problema de salud pública en la población general. Por lo tanto, el cribado del cáncer de 
+
+mama basado en la población sería demasiado caro (para los seguros o para los gobiernos que lo financian)
+
+
+
+--- RETRIEVED #4 ---
+
+Source: Guias_Nutricion_Ejercicio_Cancer_Mama.pdf | Page: 90
+
+de desarrollar cáncer de mama, reduciendo también el riesgo de otros tipos de cáncer. Además, 
+
+una vez desarrollada la enfermedad, seguir este patrón alimentario puede ayudar a prevenir 
+
+recaídas y a tolerar mejor los tratamientos, mejorando la calidad de vida de los pacientes. Aceite 
+
+de oliva virgen extra, pescado, verduras y hortalizas, frutas, legumbres y lácteos son el eje principal 
+
+de esta dieta, tan beneficiosa para nuestro organismo, que debemos aprender a utilizar como 
+
+herramienta de salud.
+
+Para finalizar este capítulo, queremos destacar que no existen otras evidencias en relación 
+
+a los alimentos mencionados y el desarrollo o avance del cáncer de mama. Adoptando 
+
+un estilo de vida saludable (haciendo ejercicio físico, evitando el sobrepeso/obesidad, el
+
+
+
+--- RETRIEVED #5 ---
+
+Source: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Page: 70
+
+de mama en estadio temprano
+
+MARGEN
+
+Borde del tejido eliminado durante la cirugía de cáncer. 
+
+El margen  se describe como negativo o limpio cuando 
+
+no se encuentran células cancerosas en el borde del 
+
+tejido, lo que indica que se extrajo todo el cáncer. El 
+
+margen  se describe como positivo o implicado cuando 
+
+se encuentran células cancerosas en el borde del 
+
+tejido, lo que indica que no se extrajo todo el cáncer
+
+MASTECTOMÍA
+
+Cirugía para extirpar una mama
+
+MÉDULA ÓSEA
+
+Tejido esponjoso que se encuentra dentro de algunos 
+
+huesos (por ejemplo, los huesos de la cadera y del 
+
+muslo). Contiene células madre, que son células que 
+
+pueden convertirse en glóbulos rojos, glóbulos blancos 
+
+o plaquetas
+
+MENOPAUSIA
+
+La menopausia  se produce cuando una mujer deja
+
+
+
+--- RETRIEVED #6 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 42
+
+hable con su médico de familia o con su oncólogo  para que le deriven a un especialista para su tratamiento.
+
+El temor a la recidiva
+
+La preocupación de que el cáncer pueda volver 
+
+es normal y probablemente sea el más universal 
+
+de los efectos a largo plazo del cáncer. El miedo a 
+
+que se presente una recidiva puede elevarse de 
+
+forma drástica a medida que se efectúa la transición 
+
+del tratamiento activo a la recuperación. El temor 
+
+de que el cáncer vuelva una vez que se hayan 
+
+interrumpido los tratamientos y se haya dejado 
+
+el entorno de los cuidados sanitarios, así como
+
+
+
+RAG ANSWER:
+
+No lo sé basándome en los documentos disponibles.
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+La tasa de curación del cáncer de mama puede variar significativamente dependiendo de varios factores, como la etapa del cáncer, la edad del paciente, la respuesta al tratamiento y otros. Según la American Cancer Society, para el cáncer de mama detectado en etapa temprana, la tasa de supervivencia a 5 años puede ser del 99%. Sin embargo, estas tasas pueden disminuir a medida que la enfermedad avanza a etapas más avanzadas. Es importante destacar que cada caso es único y que la curación puede ser posible incluso en etapas más avanzadas con el adecuado tratamiento.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+La tasa de curación del cáncer de mama puede variar significativamente dependiendo de varios factores, como la etapa del cáncer, la edad del paciente, el tipo de cáncer, y la respuesta al tratamiento. Aquí hay algunos datos generales:
+
+
+
+1. **Etapa del Cáncer**: La tasa de curación es generalmente más alta para los cánceres de mama detectados en etapas tempranas (etapas 0 y 1). Según la American Cancer Society, la tasa de supervivencia a 5 años para el cáncer de mama en etapas 0 y 1 es del 99%.
+
+
+
+2. **Edad del Paciente**: La tasa de curación también puede variar según la edad. En general, los pacientes más jóvenes tienden a tener tasas de supervivencia más altas.
+
+
+
+3. **Tipo de Cáncer**: Algunos tipos de cáncer de mama son más agresivos que otros. Por ejemplo, el cáncer de mama HER2 positivo generalmente tiene una tasa de supervivencia más alta que el cáncer de mama triple negativo.
+
+
+
+4. **Respuesta al Tratamiento**: La eficacia del tratamiento también influye en la tasa de curación. Los tratamientos efectivos pueden aumentar significativamente las tasas de supervivencia.
+
+
+
+Es importante tener en cuenta que estas son estadísticas generales y no se aplican a todos los casos. Cada paciente es único y su pronóstico puede variar. Si tienes preocupaciones sobre el cáncer de mama, es recomendable hablar con un profesional de la salud para obtener información personalizada y precisa.
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Qué factores de riesgo para el melanoma incluyen características de la piel?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 34
+
+34
+
+MELANOMA/  MELANOMA
+
+antecedentes de salud pueden afectar el riesgo de melanoma.
+
+Cualquier cosa que aumenta el riesgo de padecer de una 
+
+enfermedad se llama factor de riesgo. Tener un factor de riesgo 
+
+no significa que se va a padecer de cáncer; no tener factores de 
+
+riesgo no significa que no se va a padecer de cáncer. Consulte 
+
+con su médico si piensa que está en riesgo. l os factores de 
+
+riesgo para el melanoma incluyen los siguientes aspectos:
+
+· Tener la piel de la cara con las siguientes características:
+
+· Piel de la cara clara que se pone pecosa y se quema 
+
+fácilmente, no se broncea o se broncea mal.
+
+· Color de ojos azul, verde o de otro color claro.
+
+· Cabello pelirrojo o rubio.
+
+· estar expuesto a luz solar natural o a la luz solar artificial
+
+
+
+--- RETRIEVED #2 ---
+
+Source: Guía-melanoma-cutáneo_VF2.pdf | Page: 6
+
+7
+
+Guía para pacientes con melanoma cutáneo
+
+© Academia Española de Dermatología y Venereología
+
+¿Cómo puedo prevenir 
+
+el melanoma?
+
+Hay dos tipos de 
+
+prevención: 
+
+Prevención primaria: es la 
+
+que actúa antes de que se 
+
+inicie la enfermedad, y con 
+
+ella se pretende disminuir los 
+
+casos nuevos de melanoma. 
+
+Consiste en reducir todo lo 
+
+posible la exposición a los 
+
+factores ambientales que 
+
+aumentan el riesgo.
+
+Dado que el principal factor 
+
+ambiental es la radiación 
+
+ultravioleta, la regla básica es 
+
+evitar tanto la acumulación 
+
+de radiación como las 
+
+quemaduras solares. Para 
+
+ello se debe actuar de forma 
+
+coherente al tipo de piel 
+
+que se tiene y al tipo de 
+
+actividad que se pretende 
+
+realizar. Por ejemplo, una 
+
+persona que tiene una piel 
+
+que se broncea fácilmente y 
+
+no se quema con facilidad,
+
+
+
+--- RETRIEVED #3 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 25
+
+25
+
+MELANOMA/  LA PIEL
+
+1.4 DEtEriOrO DE LA piEL
+
+1.4.1 Deterioro Prematuro
+
+dentro del deterioro de la piel esta lo que se llama el envejecimiento 
+
+cutáneo prematuro debido a factores internos y externos.
+
+· f actores externos: se considera que el principal enemigo 
+
+de la piel es el sol. Tampoco se debe prescindir totalmente 
+
+del sol, ya que en exposiciones poco frecuentes (de 
+
+corta duración si la intensidad lumínica es muy alta y 
+
+en exposiciones prolongadas si la intensidad lumínica 
+
+es muy baja), ayudan a la piel a regular la secreción 
+
+sebácea y a sintetizar la vitamina d , entre otras cosas. 
+
+l os jabones usados en exceso y otros factores participan 
+
+en desproteger la epidermis.
+
+· factores internos: esto principalmente es debido a problemas
+
+
+
+--- RETRIEVED #4 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 3
+
+3.5. Estadificación del melanoma .....................................................................38
+
+3.5.1. Estadios del melanoma ...................................................................42
+
+3.6. Tratamiento del melanoma ....................................................................... 45
+
+3.6.1. Tipos de tratamiento estándar del melanoma ...........................45
+
+
+
+--- RETRIEVED #5 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 19
+
+19
+
+MELANOMA/  LA PIEL
+
+l a hipodermis es la capa que más profunda de la piel, está 
+
+cubierta por la dermis. en ella podemos encontrar:
+
+· Vasos sanguíneos que aportan el riego sanguíneo y 
+
+vasos linfáticos que recogen las toxinas y conducen las 
+
+células del sistema inmunitario.
+
+· l igamentos cutáneos: Permiten que la piel se mueva por 
+
+encima de los órganos.
+
+· l ipocitos: Productores de grasa. su función es formar 
+
+una especie de colchón o tejido subcutáneo que 
+
+protege el organismo contra las agresiones externas y 
+
+traumatismos. También protege el organismo contra el 
+
+frío y proporciona consistencia a la piel, evitando que 
+
+esta se hunda o se afloje
+
+Epidermis
+
+Dermis
+
+Hipodermis
+
+
+
+RAG ANSWER:
+
+Los factores de riesgo para el melanoma que incluyen características de la piel son:
+
+· Piel de la cara clara que se pone pecosa y se quema fácilmente, no se broncea o se broncea mal.
+
+· Color de ojos azul, verde o de otro color claro.
+
+· Cabello pelirrojo o rubio.
+
+[Source: GUÍA_MELANOMA.pdf, Page: 34]
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+Los factores de riesgo para el melanoma que incluyen características de la piel son:
+
+
+
+1. Color de la piel: La piel clara, que tiende a broncearse mal o a quemarse fácilmente, aumenta el riesgo de desarrollar melanoma.
+
+
+
+2. Número de nevus o pecas: Cuanto más nevus o pecas tenga una persona, mayor es el riesgo de melanoma.
+
+
+
+3. Tipos de nevus: Los nevus atípicos o lentiginosos aumentan el riesgo de melanoma.
+
+
+
+4. Color de los ojos: Los ojos claros, como el verde o el azul, pueden estar asociados con un mayor riesgo.
+
+
+
+5. Tipo de cabello: El cabello rubio o pelirrojo también puede aumentar el riesgo.
+
+
+
+6. Pérdida de pigmentación en la piel: La piel que pierde pigmentación fácilmente o que tiene manchas blancas puede estar en mayor riesgo.
+
+
+
+7. Historia familiar: Un antecedente familiar de melanoma o de nevus atípico puede aumentar el riesgo.
+
+
+
+Estos factores son importantes para la prevención y el seguimiento del melanoma, y es recomendable que las personas con estos rasgos se realicen revisiones dermatológicas regulares.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+Los factores de riesgo para el melanoma que incluyen características de la piel son varios y pueden aumentar la probabilidad de desarrollar esta enfermedad. Aquí te presento algunos de los más importantes:
+
+
+
+1. **Color de la piel**: La piel clara, que tiende a broncearse con dificultad, es un factor de riesgo. La piel morena o oscura tiene menos riesgo, pero no está exenta.
+
+
+
+2. **Piel sensible al sol**: La piel que tiende a quemarse fácilmente, en lugar de broncearse, es un factor de riesgo. Esto incluye personas con ojos azules o verdes, cabello rubio o pelirrojo, y manchas de piel.
+
+
+
+3. **Manchas de piel**: La presencia de muchas manchas o pecas en la piel puede aumentar el riesgo. Las manchas de piel pueden ser de color marrón, negro, rojo, blanco o púrpura.
+
+
+
+4. **Cantidades de melanina**: La cantidad de melanina en la piel puede influir en el riesgo. La piel con menos melanina es más susceptible a los daños por el sol.
+
+
+
+5. **Cantidades de melanocitos**: Los melanocitos son las células que producen melanina. La presencia de muchas de estas células en la piel puede aumentar el riesgo.
+
+
+
+6. **Piel sensible al sol**: La piel que tiende a quemarse fácilmente, en lugar de broncearse, es un factor de riesgo. Esto incluye personas que pasan mucho tiempo al aire libre sin protección.
+
+
+
+7. **Historia familiar**: Tener un familiar con melanoma aumenta el riesgo. Si un familiar tiene melanoma, es más probable que tú también lo tengas.
+
+
+
+8. **Historia personal de melanoma**: Si has tenido melanoma antes, tienes un mayor riesgo de desarrollar más tumores melanocíticos.
+
+
+
+9. **Uso de rayos UV**: El uso prolongado de rayos UV, tanto del sol como de la luz de los rayos UV de las luces de bronceado, puede aumentar el riesgo.
+
+
+
+10. **Exposición a ciertos químicos**: La exposición a ciertos químicos, como los usados en la agricultura, puede aumentar el riesgo de melanoma.
+
+
+
+Es importante recordar que aunque
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Cuál es la tasa de curación del cáncer de mama?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Page: 13
+
+14
+
+Cáncer de mama
+
+¿Cómo se diagnostica el cáncer de mama?
+
+El cáncer de mama se diagnostica generalmente por medio de exámenes clínicos, imaginología y biopsias . 
+
+Examen clínico
+
+Su médico examinará sus mamas y ganglios 
+
+linfáticos. También le preguntará sobre cualquier 
+
+historia familiar de cáncer de mama y si ha llegado a 
+
+la menopausia o no. Asimismo, es posible que tome 
+
+una muestra de sangre para realizar un análisis de 
+
+sangre de rutina. Si existe la sospecha de que usted 
+
+puede tener un tumor  de mama, su médico dispondrá 
+
+la realización de una exploración por imágenes. 
+
+Imaginología
+
+Las técnicas de imaginología utilizadas para los/as pacientes en los/as que se sospecha la presencia de cáncer 
+
+de mama incluyen la mamografía , la ecografía y/o la resonancia magnética:
+
+
+
+--- RETRIEVED #2 ---
+
+Source: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Page: 8
+
+ya que no significan necesariamente que se tenga 
+
+metástasis; sin embargo, debe comentarle cualquier 
+
+preocupación a su médico.
+
+Deberá indicar a su médico cualquier cambio que 
+
+note en sus senos, ya que puede ser un síntoma 
+
+de cáncer de mama
+
+
+
+--- RETRIEVED #3 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 53
+
+de los programas de cribado oficiales comienzan a la edad de 50 años. Sin embargo, su médico puede 
+
+discutir con usted las ventajas y las desventajas del cribado ya a partir de los 40 años. A las mujeres de 
+
+edades comprendidas entre los 40 y los 74 años, y a algunas mujeres mayores en estado saludable, se les 
+
+puede ofrecer el cribado con mamografías . Esto no significa que no se pueda padecer cáncer de mama a 
+
+una edad más joven o más avanzada. Pero en esas edades el cáncer de mama es poco frecuente o bien no 
+
+se considera un problema de salud pública en la población general. Por lo tanto, el cribado del cáncer de 
+
+mama basado en la población sería demasiado caro (para los seguros o para los gobiernos que lo financian)
+
+
+
+--- RETRIEVED #4 ---
+
+Source: Guias_Nutricion_Ejercicio_Cancer_Mama.pdf | Page: 90
+
+de desarrollar cáncer de mama, reduciendo también el riesgo de otros tipos de cáncer. Además, 
+
+una vez desarrollada la enfermedad, seguir este patrón alimentario puede ayudar a prevenir 
+
+recaídas y a tolerar mejor los tratamientos, mejorando la calidad de vida de los pacientes. Aceite 
+
+de oliva virgen extra, pescado, verduras y hortalizas, frutas, legumbres y lácteos son el eje principal 
+
+de esta dieta, tan beneficiosa para nuestro organismo, que debemos aprender a utilizar como 
+
+herramienta de salud.
+
+Para finalizar este capítulo, queremos destacar que no existen otras evidencias en relación 
+
+a los alimentos mencionados y el desarrollo o avance del cáncer de mama. Adoptando 
+
+un estilo de vida saludable (haciendo ejercicio físico, evitando el sobrepeso/obesidad, el
+
+
+
+--- RETRIEVED #5 ---
+
+Source: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Page: 70
+
+de mama en estadio temprano
+
+MARGEN
+
+Borde del tejido eliminado durante la cirugía de cáncer. 
+
+El margen  se describe como negativo o limpio cuando 
+
+no se encuentran células cancerosas en el borde del 
+
+tejido, lo que indica que se extrajo todo el cáncer. El 
+
+margen  se describe como positivo o implicado cuando 
+
+se encuentran células cancerosas en el borde del 
+
+tejido, lo que indica que no se extrajo todo el cáncer
+
+MASTECTOMÍA
+
+Cirugía para extirpar una mama
+
+MÉDULA ÓSEA
+
+Tejido esponjoso que se encuentra dentro de algunos 
+
+huesos (por ejemplo, los huesos de la cadera y del 
+
+muslo). Contiene células madre, que son células que 
+
+pueden convertirse en glóbulos rojos, glóbulos blancos 
+
+o plaquetas
+
+MENOPAUSIA
+
+La menopausia  se produce cuando una mujer deja
+
+
+
+--- RETRIEVED #6 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 42
+
+hable con su médico de familia o con su oncólogo  para que le deriven a un especialista para su tratamiento.
+
+El temor a la recidiva
+
+La preocupación de que el cáncer pueda volver 
+
+es normal y probablemente sea el más universal 
+
+de los efectos a largo plazo del cáncer. El miedo a 
+
+que se presente una recidiva puede elevarse de 
+
+forma drástica a medida que se efectúa la transición 
+
+del tratamiento activo a la recuperación. El temor 
+
+de que el cáncer vuelva una vez que se hayan 
+
+interrumpido los tratamientos y se haya dejado 
+
+el entorno de los cuidados sanitarios, así como
+
+
+
+RAG ANSWER:
+
+No lo sé basándome en los documentos disponibles.
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+La tasa de curación del cáncer de mama puede variar significativamente dependiendo de varios factores, como la etapa del cáncer, la edad del paciente, la respuesta al tratamiento y otros. Según la American Cancer Society, para el cáncer de mama detectado en etapa temprana, la tasa de supervivencia a 5 años puede ser del 99%. Sin embargo, estas tasas pueden disminuir a medida que la enfermedad avanza a etapas más avanzadas. Es importante destacar que cada caso es único y que la curación puede ser posible incluso en etapas más avanzadas con el adecuado tratamiento.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+La tasa de curación del cáncer de mama puede variar significativamente dependiendo de varios factores, como el tipo de cáncer, la etapa en la que se diagnostica, la edad y el estado de salud general de la persona, entre otros. 
+
+
+
+En general, si se detecta y se trata temprano, el cáncer de mama tiene una tasa de supervivencia muy alta. Según la American Cancer Society, para el cáncer de mama detectado en etapa temprana (etapa 0 o I), la tasa de supervivencia a 5 años es de alrededor del 99%. Para la etapa II, la tasa de supervivencia a 5 años es de alrededor del 86%. Para la etapa III, la tasa de supervivencia a 5 años es de alrededor del 72%. Y para la etapa IV, la tasa de supervivencia a 5 años es de alrededor del 27%.
+
+
+
+Es importante recordar que estas tasas son promedio y no representan necesariamente el resultado individual. Cada caso es único y el pronóstico puede variar. Si tienes preocupaciones sobre el cáncer de mama, es recomendable hablar con un profesional de la salud para obtener información personalizada y precisa.
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Qué es el linfedema?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: manual_pacientes.pdf | Page: 44
+
+¿Cómo se puede cuidar el linfedema?
+
+El linfedema del brazo se debe cuidar tomando determinadas precau-
+
+ciones para evitar roces, abrasiones, heridas, o cualquier cosa que afecte a
+
+la integridad de la piel. También se debe evitar todo aquello que apriete el
+
+brazo (ropa ajustada, etc.).
+
+Ejercicios recomendados antes del alta
+
+– Abrir y cerrar la mano del brazo afectado.
+
+– Con el dedo pulgar tocar todos los dedos de la misma mano.
+
+– Hacer el movimiento de peinarse, limpiar cristales.
+
+– Realizar los ejercicios de forma suave.
+
+Ejercicios para realizar en el domicilio
+
+Para realizar bien los ejercicios es importante mantener una buena posición
+
+y respirar inspirando el aire por la nariz y espirándolo por la boca. Es aconseja-
+
+
+
+--- RETRIEVED #2 ---
+
+Source: GuiaLinfedema_2018_INTERACTIVO.pdf | Page: 4
+
+de esos linfocitos producen anticuerpos, proteínas que combaten a 
+
+los gérmenes e impiden que las infecciones se extiendan.
+
+El sistema linfático está formado por:
+
+• Linfa: líquido transparente que contiene linfocitos (glóbulos 
+
+blancos) que combaten las infecciones y la formación de tu -
+
+mores. La linfa también contiene agua, moléculas de proteína, 
+
+sales, glucosa, urea y otras sustancias.
+
+• Vasos linfáticos: red de tubos delgados que recogen linfa de di-
+
+ferentes partes del cuerpo y la devuelven al torrente sanguíneo.
+
+• Ganglios linfáticos: estructuras pequeñas, en forma de judía 
+
+(muy diversos en tamaño y en número) que filtran la linfa y al -
+
+macenan los glóbulos blancos.
+
+El bazo, el timo, las amígdalas y la médula ósea también forman 
+
+parte del sistema linfático.
+
+SABER MÁS
+
+
+
+--- RETRIEVED #3 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 165
+
+¿Qué es el estoma?.................................................... 109
+
+Aprende y desarrolla hábitos para el cuidado del estoma 110
+
+Acostúmbrate a tu nueva imagen corporal ................... 118
+
+Recupera tu vida sexual .............................................. 120
+
+Retoma tu vida cotidiana ........................................... 122
+
+Cuenta con tu familia y amigos ................................. 123
+
+Recursos sociosanitarios.......................................... 129
+
+Recursos sociales a los que puedo acceder ................... 130
+
+Reinserción laboral .................................................... 139
+
+Voluntariado .............................................................. 139
+
+El médico responde .............................................. 141
+
+
+
+--- RETRIEVED #4 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 87
+
+cambia o una zona coloreada de la piel.
+
+- ¿Qué deberán hacer las personas si presentan un nevo displásico?
+
+Todo el mundo debería proteger su piel del sol y alejarse de 
+
+las lámparas solares y de las camas de bronceado, pero 
+
+para las personas que tienen nevos displásicos, es aún más 
+
+importante protegerse la piel y evitar quemarse o broncearse al 
+
+sol. además, muchos médicos recomiendan que las personas
+
+
+
+--- RETRIEVED #5 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 37
+
+naturaleza y el tratamiento del cáncer.
+
+La terapia multimodal del linfedema consiste en unas medidas generales, tales como la fisioterapia  y la 
+
+terapia de compresión. Es posible que tengan que administrarse tratamientos conservadores exitosos en 
+
+clínicas con experiencia en el tratamiento del linfedema. Los tratamientos farmacológicos, por lo general, no 
+
+se usan, ya que por ahora ningún medicamento ha demostrado ser beneficioso.
+
+
+
+RAG ANSWER:
+
+No lo sé basándome en los documentos disponibles.
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+El linfedema es una condición en la que el líquido llamado líquido linfático se acumula en los tejidos subcutáneos, causando hinchazón. Esto ocurre cuando el sistema linfático, que es responsable de transportar el líquido linfático a través del cuerpo, no funciona correctamente. El linfedema puede ser crónico y, en algunos casos, puede ser causado por la cirugía, la radioterapia, la enfermedad de la linfa o la pérdida de tejido linfático debido a otras condiciones médicas.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+El linfedema es una condición en la que el líquido llamado linfa se acumula en los tejidos subcutáneos, causando hinchazón. Este líquido normalmente se drena de los tejidos a través de los vasos linfáticos, pero en el linfedema, este proceso se ve interrumpido o disminuido, lo que resulta en la acumulación de líquido.
+
+
+
+Algunas características y aspectos importantes del linfedema incluyen:
+
+
+
+1. Causas: Puede ser causado por la cirugía, la radioterapia, la enfermedad de la linfa (como la linfoma), la inactividad prolongada, la obstrucción de los vasos linfáticos, entre otros factores.
+
+
+
+2. Síntomas: Incluyen hinchazón en una parte del cuerpo (generalmente una extremidad), piel que se siente pesada o rígida, dificultad para mover la extremidad afectada, y en algunos casos, dolor o sensibilidad.
+
+
+
+3. Diagnóstico: Se realiza a través de un examen físico y, en algunos casos, se pueden requerir pruebas adicionales como la ecografía linfática o la tomografía de emisión de positrones (PET).
+
+
+
+4. Tratamiento: Incluye terapias como la drenaje linfático manual, la terapia de compresión, la ejercicios físicos y cambios en la dieta. En algunos casos, se pueden utilizar dispositivos de compresión como vendas o ropa comprimida.
+
+
+
+5. Prevención: En algunos casos, el linfedema puede prevenirse con el uso de vendas o ropa comprimida después de ciertas cirugías, especialmente en pacientes con un alto riesgo de desarrollar linfedema.
+
+
+
+Es importante consultar a un profesional de la salud si se sospecha de linfedema, ya que el tratamiento puede variar según la causa y la gravedad de la condición.
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Qué síntomas puede tener una persona con linfedema?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: GuiaLinfedema_2018_INTERACTIVO.pdf | Page: 6
+
+7
+
+3. Síntomas
+
+Las personas con linfedema en un brazo o una pierna pueden tener 
+
+los siguientes síntomas:
+
+• Inflamación de una zona del brazo o la pierna.
+
+• Sensación de “pesadez”.
+
+• Debilidad o disminución de la movilidad.
+
+• Los anillos, los relojes o la ropa comienzan a apretar más de lo 
+
+habitual.
+
+• Molestias o dolor.
+
+• Piel endurecida.
+
+• Apariencia de piel de naranja (hinchazón con pequeños hoyuelos).
+
+• Desaparición de venas y relieves óseos.
+
+Dado que habitualmente el aumento de volumen de la extremidad es 
+
+gradual, es importante conocer y detectar los primeros síntomas y po­
+
+der iniciar lo antes posible un tratamiento precoz del mismo mediante 
+
+fisioterapia.
+
+Al disminuir la capacidad de eliminar la linfa, se incrementa el
+
+
+
+--- RETRIEVED #2 ---
+
+Source: manual_pacientes.pdf | Page: 25
+
+todo el tratamiento. Dos mujeres lo acompañaban: su esposa y como no,
+
+su hermana. Recordamos juntos aquella llamada telefónica que probable-
+
+mente le salvó la vida, los meses duros de tratamiento, la felicidad de la
+
+remisión completa y la buena amistad que con los años se había ido asen-
+
+tando entre nosotros.
+
+Eran cerca de las siete y media cuando salí corriendo del despacho
+
+para coger por los pelos el avión que me había de llevar a Madrid y de
+
+allí a Colombia. De madrugada, en pleno vuelo por encima de las nubes
+
+y más cercano a las estrellas, repasé con una enorme sonrisa en el cora-
+
+zón lo excepcional que había sido la tarde anterior. La combinación de
+
+la dureza de una especialidad que en muchas más ocasiones de lo que
+
+
+
+--- RETRIEVED #3 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 165
+
+¿Qué es el estoma?.................................................... 109
+
+Aprende y desarrolla hábitos para el cuidado del estoma 110
+
+Acostúmbrate a tu nueva imagen corporal ................... 118
+
+Recupera tu vida sexual .............................................. 120
+
+Retoma tu vida cotidiana ........................................... 122
+
+Cuenta con tu familia y amigos ................................. 123
+
+Recursos sociosanitarios.......................................... 129
+
+Recursos sociales a los que puedo acceder ................... 130
+
+Reinserción laboral .................................................... 139
+
+Voluntariado .............................................................. 139
+
+El médico responde .............................................. 141
+
+
+
+--- RETRIEVED #4 ---
+
+Source: GuiaLinfedema_2018_INTERACTIVO.pdf | Page: 15
+
+jador social del hospital, del centro de salud o de la AECC.
+
+Algunos pacientes notan que el linfedema afecta a su calidad de vida 
+
+y repercute en su estado de ánimo y sus relaciones sociales. Si éste es 
+
+tu caso, puedes consultar en la AECC con un psicólogo especializado en 
+
+psicooncología.
+
+Desde la AECC podemos informarte  
+
+sobre la prevención y el tratamiento del linfedema.
+
+Consulta en nuestra web www.aecc.es  
+
+o llama al teléfono de información gratuito Infocáncer 900 100 036. 
+
+También puedes acudir a nuestra sede más cercana a tu domicilio.
+
+Llámanos y te informaremos.
+
+
+
+--- RETRIEVED #5 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 57
+
+A muchos de ustedes, mantener un registro de salud 
+
+personal les parecerá algo difícil e inusual, mientras 
+
+que para otros puede que ya sea un hábito. En cualquier 
+
+caso, debe comprender que es una herramienta muy 
+
+útil para usted y también para su médico. Si no está acostumbrado a mantener un registro personal de salud, 
+
+¡este es el momento de empezar! Para aquellos que ya lo hayan hecho, simplemente sigan adelante.
+
+
+
+RAG ANSWER:
+
+Una persona con linfedema puede experimentar los siguientes síntomas:
+
+• Inflamación de una zona del brazo o la pierna.
+
+• Sensación de “pesadez”.
+
+• Debilidad o disminución de la movilidad.
+
+• Los anillos, los relojes o la ropa comienzan a apretar más de lo habitual.
+
+• Molestias o dolor.
+
+• Piel endurecida.
+
+• Apariencia de piel de naranja (hinchazón con pequeños hoyuelos).
+
+• Desaparición de venas y relieves óseos.
+
+
+
+[Source: GuiaLinfedema_2018_INTERACTIVO.pdf, Page: 6]
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+Los síntomas comunes de linfedema incluyen hinchazón en una parte del cuerpo, generalmente una extremidad, que puede ser gradual o repentina. La piel puede verse y sentirse más dura y menos flexible. También puede haber sensación de pesadez, dolor, molestias al mover la extremidad afectada y dificultad para usar la mano o el brazo si el linfedema afecta a la mano o el brazo. En algunos casos, se pueden observar pequeñas gotas de líquido en la piel, conocidas como microfistulización.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+El linfedema es una condición caracterizada por la acumulación excesiva de líquido en los tejidos subcutáneos, lo que provoca hinchazón. Los síntomas más comunes incluyen:
+
+
+
+1. Hinchazón: Generalmente afecta una extremidad, aunque puede extenderse a otras áreas. La hinchazón suele ser progresiva y puede ser más pronunciada en la tarde.
+
+
+
+2. Sensación de pesadez o fatiga en la extremidad afectada.
+
+
+
+3. Dolor o sensibilidad en la zona hinchada.
+
+
+
+4. Dificultad para mover la extremidad afectada.
+
+
+
+5. Cambios en la apariencia de la piel, como piel más gruesa o con textura de naranja (edema de piel).
+
+
+
+6. Dolor al tocar la zona hinchada.
+
+
+
+7. Problemas de movilidad en la extremidad afectada.
+
+
+
+8. En casos avanzados, pueden aparecer nódulos o bultos en la piel debido a la acumulación de tejido adiposo y fibroso.
+
+
+
+9. Infecciones recurrentes en la piel debido a la acumulación de líquido.
+
+
+
+10. Cambios en el color de la piel, que puede volverse más pálida o amarillenta.
+
+
+
+Es importante mencionar que el linfedema puede ser crónico y requiere un manejo continuo. Si sospechas que tienes linfedema, es recomendable consultar a un profesional de la salud para un diagnóstico y tratamiento adecuados.
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Qué síntomas pueden tener las personas con linfedema?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: GuiaLinfedema_2018_INTERACTIVO.pdf | Page: 6
+
+7
+
+3. Síntomas
+
+Las personas con linfedema en un brazo o una pierna pueden tener 
+
+los siguientes síntomas:
+
+• Inflamación de una zona del brazo o la pierna.
+
+• Sensación de “pesadez”.
+
+• Debilidad o disminución de la movilidad.
+
+• Los anillos, los relojes o la ropa comienzan a apretar más de lo 
+
+habitual.
+
+• Molestias o dolor.
+
+• Piel endurecida.
+
+• Apariencia de piel de naranja (hinchazón con pequeños hoyuelos).
+
+• Desaparición de venas y relieves óseos.
+
+Dado que habitualmente el aumento de volumen de la extremidad es 
+
+gradual, es importante conocer y detectar los primeros síntomas y po­
+
+der iniciar lo antes posible un tratamiento precoz del mismo mediante 
+
+fisioterapia.
+
+Al disminuir la capacidad de eliminar la linfa, se incrementa el
+
+
+
+--- RETRIEVED #2 ---
+
+Source: manual_pacientes.pdf | Page: 25
+
+todo el tratamiento. Dos mujeres lo acompañaban: su esposa y como no,
+
+su hermana. Recordamos juntos aquella llamada telefónica que probable-
+
+mente le salvó la vida, los meses duros de tratamiento, la felicidad de la
+
+remisión completa y la buena amistad que con los años se había ido asen-
+
+tando entre nosotros.
+
+Eran cerca de las siete y media cuando salí corriendo del despacho
+
+para coger por los pelos el avión que me había de llevar a Madrid y de
+
+allí a Colombia. De madrugada, en pleno vuelo por encima de las nubes
+
+y más cercano a las estrellas, repasé con una enorme sonrisa en el cora-
+
+zón lo excepcional que había sido la tarde anterior. La combinación de
+
+la dureza de una especialidad que en muchas más ocasiones de lo que
+
+
+
+--- RETRIEVED #3 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 51
+
+que lo que ellos piensen no sea realmente lo que necesitas.
+
+Facilítales las cosas, tú eres la persona más indicada para expli-
+
+carles lo que verdaderamente te es útil.
+
+Cuenta con ellos para tomar decisiones. Aunque serás tú quien
+
+en ultima instancia decidirá, hablar con ellos puede facilitar este
+
+proceso.
+
+ESTRAESTRA TEGIA PTEGIA P ARA FARA F AACILITCILIT AR LA AR LA 
+
+ADADAPTAPTAACIÓN DE LA FCIÓN DE LA F AMILIAAMILIA
+
+41
+
+027-044 segunda parte  7/10/04  19:41  Página 41
+
+
+
+--- RETRIEVED #4 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 72
+
+A lo largo del tratamiento estarás en contacto con el personal
+
+de enfermería especializado, no dudes en comentarle todos los
+
+síntomas nuevos que puedan ir apareciendo, te ofrecerá los
+
+consejos más adecuados para cada situación.
+
+63
+
+060-080 tercera parteb  7/10/04  19:35  Página 63
+
+
+
+--- RETRIEVED #5 ---
+
+Source: GuiaLinfedema_2018_INTERACTIVO.pdf | Page: 15
+
+jador social del hospital, del centro de salud o de la AECC.
+
+Algunos pacientes notan que el linfedema afecta a su calidad de vida 
+
+y repercute en su estado de ánimo y sus relaciones sociales. Si éste es 
+
+tu caso, puedes consultar en la AECC con un psicólogo especializado en 
+
+psicooncología.
+
+Desde la AECC podemos informarte  
+
+sobre la prevención y el tratamiento del linfedema.
+
+Consulta en nuestra web www.aecc.es  
+
+o llama al teléfono de información gratuito Infocáncer 900 100 036. 
+
+También puedes acudir a nuestra sede más cercana a tu domicilio.
+
+Llámanos y te informaremos.
+
+
+
+--- RETRIEVED #6 ---
+
+Source: manual_pacientes.pdf | Page: 8
+
+– Qué hacer si tiene fatiga ................................................... 71
+
+VIDA EN PAREJA ....................................................................... 72
+
+– La importancia de la comunicación.................................... 72
+
+– Afectividad........................................................................ 74
+
+– Sexualidad......................................................................... 75
+
+¿CÓMO SE PUEDE ALIVIAR EL DOLOR Y EL ESTRÉS?................. 77
+
+– El dolor ............................................................................. 77
+
+– ¿Qué ocurre si no se trata el dolor?................................... 78
+
+– La equivocación de no comunicar el dolor......................... 78
+
+– ¿Cómo comunicar a su médico el grado de dolor que tiene?.. 79
+
+
+
+RAG ANSWER:
+
+Las personas con linfedema en un brazo o una pierna pueden tener los siguientes síntomas:
+
+• Inflamación de una zona del brazo o la pierna.
+
+• Sensación de “pesadez”.
+
+• Debilidad o disminución de la movilidad.
+
+• Los anillos, los relojes o la ropa comienzan a apretar más de lo habitual.
+
+• Molestias o dolor.
+
+• Piel endurecida.
+
+• Apariencia de piel de naranja (hinchazón con pequeños hoyuelos).
+
+• Desaparición de venas y relieves óseos.
+
+[Source: GuiaLinfedema_2018_INTERACTIVO.pdf, Page: 6]
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+Los síntomas comunes del linfedema incluyen hinchazón en una parte del cuerpo, generalmente una extremidad, que puede ser gradual o repentina. La piel puede verse y sentirse más dura y menos flexible. También pueden presentarse sensaciones de pesadez, dolor, fatiga en la extremidad afectada, y en casos avanzados, la piel puede volverse amarillenta o tener una textura de naranja debido a la acumulación de líquido.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+El linfedema es una condición caracterizada por la acumulación excesiva de líquido en los tejidos subcutáneos, lo que provoca hinchazón. Los síntomas más comunes incluyen:
+
+
+
+1. Hinchazón: Es el síntoma más evidente y generalizado. Puede afectar una parte del cuerpo, como una mano, brazo, pierna o pie, o varias partes del cuerpo.
+
+
+
+2. Sensación de pesadez: Las personas con linfedema pueden experimentar un sentimiento de pesadez o tensión en la zona afectada.
+
+
+
+3. Dolor: Puede haber dolor o sensibilidad en la zona hinchada.
+
+
+
+4. Dificultad para moverse: La hinchazón puede limitar el movimiento de la parte del cuerpo afectada.
+
+
+
+5. Cambios en la piel: La piel puede volverse más gruesa, dura y menos flexible. También puede presentar manchas o pigmentación.
+
+
+
+6. Problemas de circulación: En casos avanzados, puede haber dificultades para la circulación sanguínea y linfática.
+
+
+
+7. Infecciones: La piel hinchada y dañada puede ser más susceptible a infecciones.
+
+
+
+8. Cambios en el peso: En algunos casos, la hinchazón puede causar cambios en el peso.
+
+
+
+Es importante que cualquier persona que note estos síntomas busque atención médica para un diagnóstico y tratamiento adecuados. El linfedema puede ser manejado con técnicas de terapia manual, ejercicios específicos, compresión y otras estrategias, pero el enfoque debe ser personalizado según la causa subyacente y la gravedad de la condición.
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Cuántos minutos de ejercicio físico se recomiendan a la semana a intensidad media?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 24
+
+física de moderada a intensa. Esto podría incluir 150 
+
+minutos de ejercicio o actividad física moderada, 
+
+como caminar, bailar, hacer estiramientos, 
+
+aquaeróbic o yoga, o bien 75 minutos de ejercicio 
+
+intenso por semana, como practicar ciclismo, 
+
+senderismo, trotar, correr y nadar. También se recomienda minimizar la cantidad de tiempo que dedique 
+
+a comportamientos sedentarios, tales como sentarse durante un largo período delante de un ordenador o 
+
+un televisor. En su lugar, pruebe a buscar alternativas más activas para el tiempo que pasa en casa o en el
+
+
+
+--- RETRIEVED #2 ---
+
+Source: manual_pacientes.pdf | Page: 25
+
+todo el tratamiento. Dos mujeres lo acompañaban: su esposa y como no,
+
+su hermana. Recordamos juntos aquella llamada telefónica que probable-
+
+mente le salvó la vida, los meses duros de tratamiento, la felicidad de la
+
+remisión completa y la buena amistad que con los años se había ido asen-
+
+tando entre nosotros.
+
+Eran cerca de las siete y media cuando salí corriendo del despacho
+
+para coger por los pelos el avión que me había de llevar a Madrid y de
+
+allí a Colombia. De madrugada, en pleno vuelo por encima de las nubes
+
+y más cercano a las estrellas, repasé con una enorme sonrisa en el cora-
+
+zón lo excepcional que había sido la tarde anterior. La combinación de
+
+la dureza de una especialidad que en muchas más ocasiones de lo que
+
+
+
+--- RETRIEVED #3 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 159
+
+Páginas Web de interés
+
+http://www.seg-social.es (Instituto Nacional de la Seguridad
+
+Social).
+
+http://www.seg-social.es/imserso (IMSERSO).
+
+http://www.msc.es/insalud (INSALUD).
+
+http://www.msc.es (Ministerio de Sanidad y Consumo).
+
+http://www.mtas.es (Ministerio de Asuntos Sociales).
+
+157
+
+BBBBIIIIBBBBLLLLIIIIOOOOGGGGRRRRAAAAFFFFÍÍÍÍAAAA
+
+153-168 decima parte  7/10/04  19:17  Página 157
+
+
+
+--- RETRIEVED #4 ---
+
+Source: manual_pacientes.pdf | Page: 8
+
+MO? ......................................................................................... 69
+
+– Efecto de la quimioterpia y/o radioterapia en el estado de
+
+ánimo................................................................................ 69
+
+– Los vómitos y las náuseas.................................................. 70
+
+– La fatiga............................................................................ 70
+
+– Efectos psicológicos de fatiga............................................ 71
+
+– Qué hacer si tiene fatiga ................................................... 71
+
+VIDA EN PAREJA ....................................................................... 72
+
+– La importancia de la comunicación.................................... 72
+
+
+
+--- RETRIEVED #5 ---
+
+Source: Guias_Nutricion_Ejercicio_Cancer_Mama.pdf | Page: 40
+
+caminar 20 minutos sea ya un gran paso, no pienses que por no caminar 1 hora el primer día ya 
+
+no estás haciendo ejercicio. Hay que comenzar poco a poco y todo lo que hagamos será un 
+
+gran paso. Objetivos razonables, metas a corto plazo que te permitan ir viendo tus progresos, 
+
+para conseguir mantener tu motivación.
+
+
+
+--- RETRIEVED #6 ---
+
+Source: Guias_Nutricion_Ejercicio_Cancer_Mama.pdf | Page: 29
+
+realizando ese ejercicio y deberemos buscar otro 
+
+para la misma zona que no nos cause problemas.
+
+Ejemplos de ejercicios de tonificación
+
+Siempre debes alternar los ejercicios de brazos y los ejercicios de piernas para no sobrecargar 
+
+ninguna zona. Los ejercicios que te presentamos están pensados para que todas los podamos 
+
+realizar sin necesidad de ir a un gimnasio. En el DVD encontrarás tanto estos como otros ejercicios 
+
+de tonificación, con vídeos explicativos.
+
+Si en alguno de los ejercicios 
+
+sentimos que no controlamos 
+
+la postura o el movimiento 
+
+debemos tomarnos un tiempo 
+
+para comprender la explicación y 
+
+mirar las fotos, realizándolo frente 
+
+a un espejo y siendo conscientes 
+
+de la posición.
+
+
+
+RAG ANSWER:
+
+150 minutos de ejercicio o actividad física moderada a la semana se recomiendan [Source: guia-para-pacientes-sobrevivencia-2.pdf, Page: 24].
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+Se recomiendan 150 a 300 minutos de ejercicio físico a intensidad media a la semana.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+Según las recomendaciones de la Organización Mundial de la Salud (OMS), se recomienda que los adultos adultos (18-64 años) realicen al menos 150-300 minutos de ejercicio moderado o 75-150 minutos de ejercicio vigoroso cada semana, o una combinación de ambos niveles de intensidad.
+
+
+
+Para un ejercicio de intensidad media, esto se traduce en:
+
+
+
+- 150-300 minutos de actividad moderada a la semana.
+
+
+
+Esto equivale a aproximadamente:
+
+
+
+- 30 minutos al día, cinco días a la semana (150 minutos)
+
+- O 60 minutos al día, tres días a la semana (150 minutos)
+
+- O alguna combinación que sume entre 150 y 300 minutos a la semana.
+
+
+
+Es importante recordar que cualquier cantidad de actividad física es mejor que ninguna, y que los beneficios se incrementan con la intensidad y la duración de la actividad. Además, es recomendable distribuir la actividad física a lo largo de la semana para permitir la recuperación entre los días de ejercicio.
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Qué es el cáncer colorrectal?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Page: 6
+
+¿ES FRECUENTE EL CÁNCER COLORRECTAL? El cáncer colorrectal es el cáncer más común en Europa y el tercero del mundo. En 2012, se diagnosticó con cáncer colorrectal a unos 447 000 pacientes en Europa, aproximadamente el 13 % de todos los casos de cáncer de esta región. La mayoría de los cánceres colorrectales se sitúan en el colon, por lo tanto se denominan cáncer de colon, y constituyen el 9 % de todos los cánceres en Europa. Aproximadamente un tercio de
+
+
+
+--- RETRIEVED #2 ---
+
+Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Page: 7
+
+¿QUÉ CAUSA EL CÁNCER COLORRECTAL? Hoy en día, no está claro por qué se produce el cáncer colorrectal, aunque se han identificado diversos factores de riesgo*. Un factor de riesgo* aumenta el riesgo de aparición de cáncer, pero no es suficiente ni necesario para que aparezca la enfermedad, es decir, no es una causa en sí mismo. Algunas personas con estos factores de riesgo* nunca padecerán cáncer colorrectal, mientras que algunas sin dichos factores de riesgo sí lo harán, a pesar de no presentarlos. El cáncer colorrectal más habitual se produce como una enfermedad esporádica*, es decir, no se relaciona con genes heredados* que producen riesgo para este tipo de cáncer. Aproximadamente el 20 % de los casos de cáncer colorrectal tiene lugar en un
+
+
+
+--- RETRIEVED #3 ---
+
+Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Page: 0
+
+¿Qué es el 
+
+cáncer colorrectal?
+
+Déjenos
+
+explicárselo.
+
+Cáncer colorrectal
+
+Serie de Guías Para Pacientes ESMO/FCC
+
+basada en las Directrices de Práctica Clínica de la ESMO
+
+www.anticancerfund.org www.esmo.org
+
+
+
+--- RETRIEVED #4 ---
+
+Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Page: 2
+
+..................... 7 ¿Cómo se diagnostica el cáncer colorrectal? ........................................................................................ 10 Despistaje o cribado para el cáncer colorrectal .................................................................................... 13 ¿Qué es importante saber para obtener un tratamiento óptimo? ...................................................... 14 ¿Cuáles son las opciones de tratamiento? ........................................................................................... 18 ¿Cuáles son los posibles efectos secundarios del tratamiento? ........................................................... 32 ¿Qué pasa después del tratamiento? .........................................................................................
+
+
+
+--- RETRIEVED #5 ---
+
+Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Page: 3
+
+DATOS IMPORTANTES ACERCA DEL CÁNCER COLORRECTAL Definición del cáncer colorrectal • Cáncer que se desarrolla en el intestino grueso. Diagnóstico • El cáncer colorrectal causa molestias más a menudo cuando está en fase avanzada. Los síntomas comunes son cambios en los hábitos intestinales, malestar en la zona abdominal, fatiga y pérdida de peso. La sangre en las heces podría ser una señal de alerta. Podría ser perceptible a simple vista o a través de un análisis de laboratorio de las heces. • La endoscopia es un examen en el que se introduce un tubo con luz en el intestino a través del ano. Permite ver el interior del intestino. Cuando se encuentra un tumor a menos de 15 cm del ano éste es considerado un tumor rectal, a una distancia mayor se considera tumor del colon. •
+
+
+
+--- RETRIEVED #6 ---
+
+Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Page: 16
+
+manera más general, el grado de cáncer colorrectal suele explicarse como bajo grado (grados 1 y 2) y grado alto (grados 3 y 4). Los carcinomas de células en anillo de sello, los carcinomas de células pequeñas y los carcinomas indiferenciados siempre se clasifican como de grado alto. o Nivel de invasión de los pólipos colorrectales malignos* El cáncer colorrectal suele aparecer a partir de un pólipo colorrectal benigno. Cuando se extirpa un pólipo colorrectal y se examina para comprobar la presencia de carcinoma invasivo, el anatomopatólogo* buscará específicamente características que pueden predecir la agresividad del cáncer.
+
+
+
+RAG ANSWER:
+
+Cáncer colorrectal es una enfermedad en la que se desarrolla un tumor maligno en el intestino grueso [Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf, Page: 3]. Los síntomas comunes incluyen cambios en los hábitos intestinales, malestar abdominal, fatiga, pérdida de peso y sangre en las heces [Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf, Page: 3].
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+El cáncer colorrectal es un tipo de cáncer que afecta el recto o el colon, que son partes del sistema digestivo. Comienza generalmente como un polipos, que son crecimientos no cancerosos en el interior del colon o recto. Algunos polipos pueden convertirse en cancerosos con el tiempo. Los síntomas pueden incluir sangre en la orina intestinal, cambios en el hábito defecatorio, dolor abdominal, agotamiento y pérdida de peso sin motivo. El tratamiento puede incluir cirugía, quimioterapia y radioterapia, dependiendo de la etapa del cáncer.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+El cáncer colorrectal es un tipo de cáncer que afecta al colon o al recto, que son partes del sistema digestivo. Aquí te proporciono información detallada sobre este tipo de cáncer:
+
+
+
+1. Definición:
+
+   - Es un tipo de cáncer que comienza en las células del colon o del recto.
+
+   - El colon y el recto son partes del tracto gastrointestinal, que se extiende desde el estómago hasta el ano.
+
+
+
+2. Origen:
+
+   - Comienza como un adenoma, una lesión benigna que puede convertirse en cancerosa con el tiempo.
+
+   - A medida que el adenoma se vuelve canceroso, se forma un tumor.
+
+
+
+3. Factores de riesgo:
+
+   - Edad avanzada
+
+   - Familiares con cáncer colorrectal
+
+   - Historial de adenomas o poliposis familiar
+
+   - Dieta alta en grasas y bajos en fibras
+
+   - Sobrepeso u obesidad
+
+   - Fumar y beber alcohol en exceso
+
+   - Diabetes
+
+   - Inflamación crónica del colon
+
+
+
+4. Síntomas:
+
+   - Cambios en el hábito defecatorio
+
+   - Sangre en el estools
+
+   - Dolor abdominal o en el ano
+
+   - Sensación de no completar el movimiento intestinal
+
+   - Pérdida de peso sin motivo
+
+   - Fatiga
+
+
+
+5. Diagnóstico:
+
+   - Colonoscopia
+
+   - Pruebas de sangre
+
+   - Pruebas de detección de sangre en el estool
+
+   - Tomografía computarizada (TC) o resonancia magnética (RM)
+
+
+
+6. Tratamiento:
+
+   - Cirugía para remover el tumor
+
+   - Quimioterapia
+
+   - Radioterapia
+
+   - Tratamientos con biología del tumor
+
+
+
+7. Prevención:
+
+   - Mantener un peso saludable
+
+   - Adoptar una dieta rica en frutas, verduras y granos integrales
+
+   - Limitar el consumo de carne roja y procesada
+
+   - Evitar el tabaco y el alcohol
+
+   - Realizar chequeos médicos regulares
+
+
+
+8. Prognóstico:
+
+   - El pronóstico depende de varios factores, incluyendo la etapa del cáncer
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Qué síntomas pueden alertar de un cáncer colorrectal?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 13
+
+SÍNTOMAS DEL CÁNCER COLORRECTAL
+
+Como todos los tumores malignos, el cáncer colorrectal produce
+
+una serie de síntomas, que pueden variar en función de su locali-
+
+zación dentro del intestino grueso:
+
+- Sangre en las heces: Es uno de los síntomas más fre-
+
+cuentes del cáncer colorrectal. Puede tratarse de sangre
+
+roja, más frecuente en tumores de recto, sigma y colon des-
+
+cendente, o de sangre negra, que se mezcla con las heces
+
+dando lugar a deposiciones de color negro también llama-
+
+das melenas . Las melenas aparecen con más frecuencia
+
+cuando el tumor está situado en el colon ascendente.
+
+Tras cierto tiempo de sangrado y cuando la hemorragia no
+
+es detectada o no se acude al médico para su diagnóstico
+
+y tratamiento, suele aparecer una anemia que puede
+
+
+
+--- RETRIEVED #2 ---
+
+Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Page: 13
+
+DESPISTAJE O CRIBADO PARA EL CÁNCER COLORRECTAL Muchos países ofrecen un programa de despistaje o cribado sistemático a las personas mayores de 50 años para detectar pólipos* colorrectales y cáncer colorrectal en un estadio temprano. Las razones para esto son: primero, que el cáncer colorrectal en estadio temprano suele producir síntomas vagos o no producir síntomas en absoluto; segundo, que los pólipos* son lesiones precancerosas* ya conocidas y, tercero, que la edad es un factor de riesgo* importante. El programa de despistaje suele incluir una prueba de sangre oculta en las heces (FOBT por sus siglas en inglés)* y una colonoscopia* de confirmación. Los médicos utilizan la prueba FOBT para examinar las heces del paciente con el objetivo de
+
+
+
+--- RETRIEVED #3 ---
+
+Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Page: 2
+
+..................... 7 ¿Cómo se diagnostica el cáncer colorrectal? ........................................................................................ 10 Despistaje o cribado para el cáncer colorrectal .................................................................................... 13 ¿Qué es importante saber para obtener un tratamiento óptimo? ...................................................... 14 ¿Cuáles son las opciones de tratamiento? ........................................................................................... 18 ¿Cuáles son los posibles efectos secundarios del tratamiento? ........................................................... 32 ¿Qué pasa después del tratamiento? .........................................................................................
+
+
+
+--- RETRIEVED #4 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 4
+
+IIIINNNNTTTTRRRROOOODDDDUUUUCCCCCCCCIIIIÓÓÓÓNNNN
+
+Porque sabemos que contar con información y recur-
+
+sos ayuda
+
+El cáncer colorrectal es el segundo tumor más frecuente en la
+
+población española. Los avances científicos y tecnológicos ofrecen
+
+a los pacientes tratamientos cada vez más efectivos y aunque las
+
+tasas de supervivencia son cada vez  más elevadas, sólo en el año
+
+2000 se han diagnosticado 19.000 casos nuevos, lo que supone un
+
+gran número de pacientes y familias afectadas por la enfermedad.
+
+Recibir un diagnóstico de cáncer conlleva  un gran impacto emo-
+
+cional y supone una ruptura con la forma habitual de vida. De la
+
+noche a la mañana y en muchos casos sin previo aviso, nos vemos
+
+obligados a cambiar hábitos y costumbres, a renunciar a proyectos
+
+
+
+--- RETRIEVED #5 ---
+
+Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Page: 25
+
+los órganos adyacentes que están invadidos por el tumor, si es posible. Plan de tratamiento para el cáncer colorrectal metastásico: Estadio IV En este estadio, el tumor se ha diseminado en gran medida y causado metástasis* en órganos distantes como el hígado y los pulmones. Por consiguiente, el tratamiento no solo pretende extirpar el tumor mediante operación quirúrgica, sino también centrarse en las células tumorales de forma sistémica con quimioterapia* o con una combinación de quimioterapia y bioterapia*. Debe confirmarse la enfermedad metastásica mediante los exámenes radiológicos adecuados. Suele ser necesario obtener la confirmación histopatológica* de las metástasis* antes de comenzar
+
+
+
+--- RETRIEVED #6 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 39
+
+linfáticos hasta donde es probable que el cáncer se haya 
+
+diseminado). el cirujano extrae solo aquellos ganglios marcados 
+
+con la sustancia radiactiva o tinte. Un patólogo observa 
+
+una muestra de tejido al microscopio para ver si hay células 
+
+cancerosas. si no hay células cancerosas, posiblemente no es 
+
+necesario extirpar más nódulos.
+
+exploración por TC (exploración por T aC): procedimiento 
+
+mediante el cual se toma una serie de imágenes detalladas
+
+
+
+RAG ANSWER:
+
+Uno de los síntomas más frecuentes del cáncer colorrectal es la presencia de sangre en las heces. Esta sangre puede ser roja, más común en tumores localizados en el recto, sigma y colon descendente, o negra, que se mezcla con las heces y da lugar a deposiciones de color negro llamadas melenas [Source: guia-cancer-colorrectal.pdf, Page: 13].
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+Los síntomas que pueden alertar de un cáncer colorrectal incluyen:
+
+
+
+- Cambios en el hábito intestinal, como diarrea, constipación o sensación de no haber evacuado completamente.
+
+- Sangre en el estools, que puede ser de color rojo o marrón oscuro.
+
+- Dolor abdominal o en el costado, que puede ser persistente.
+
+- Sensación de que el estómago no se vacía completamente.
+
+- Cambios en el peso sin explicación aparente.
+
+- Fatiga o anemia.
+
+- Dolor en la parte baja del abdomen.
+
+
+
+Es importante recordar que estos síntomas pueden ser causados por otras condiciones menos graves, pero si persisten o son preocupantes, es recomendable consultar a un médico para un diagnóstico adecuado.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+Los síntomas del cáncer colorrectal pueden variar de persona a persona, y en algunos casos, pueden no presentarse hasta que la enfermedad avance. Sin embargo, algunos síntomas comunes que pueden indicar un problema son:
+
+
+
+1. **Cambio en el hábito defecatorio**: Cualquier cambio en la frecuencia de las defecaciones, como tener diarrea o constipación por más de dos semanas, puede ser un signo.
+
+
+
+2. **Sangre en la orina o en el estools**: La presencia de sangre en los estools, que puede ser visible o detectable solo en pruebas de laboratorio, es un síntoma preocupante.
+
+
+
+3. **Cambios en la apariencia de los estools**: Si los estools se vuelven más finos de lo normal, puede ser un signo.
+
+
+
+4. **Dolor abdominal o sensación de incomodidad**: Dolor abdominal persistente, sensación de no haber terminado de defecar, o sensación de hinchazón en el abdomen pueden ser síntomas.
+
+
+
+5. **Fatiga o anemia**: La fatiga crónica o la anemia (debilitamiento debido a la falta de hierro) pueden ser signos de cáncer colorrectal.
+
+
+
+6. **Pérdida de peso no intencional**: Si se pierde peso sin cambios en la dieta o en el nivel de actividad, puede ser un síntoma.
+
+
+
+7. **Dolor en la parte baja del abdomen**: Dolor persistente en la parte baja del abdomen puede ser un signo.
+
+
+
+Es importante recordar que estos síntomas pueden ser causados por condiciones menos graves, como infecciones o enfermedades inflamatorias del intestino. Sin embargo, si experimenta alguno de estos síntomas, especialmente si persisten, es importante consultar a un médico para una evaluación adecuada.
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Qué complicaciones pueden aparecer si no se controlan adecuadamente las náuseas y vómitos en pacientes con quimioterapia?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: GUÍA_TOXICIDAD_QUIMIOTERAPIA.pdf | Page: 10
+
+de la quimioterapia hasta las 24 horas después del tratamiento.
+
+• Náuseas y vómitos diferidos o retardados:  Ocurren a partir de las 24 horas 
+
+de administración de la quimioterapia y pueden durar hasta 6-7 días. Su 
+
+incidencia es aún mayor que los agudos (aparecen en cerca del 40% de los 
+
+pacientes).
+
+• Náuseas y vómitos anticipatorios: Aparecen en pacientes que han presenta-
+
+do náuseas y/o vómitos severos durante ciclos previos de quimioterapia, en 
+
+los que los estímulos visuales, sonoros e incluso los olores de la clínica o la 
+
+propia ansiedad, pueden servir como factor desencadenante y provocar las 
+
+náuseas y/o vómitos.
+
+
+
+--- RETRIEVED #2 ---
+
+Source: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Page: 39
+
+de quimioterapia de la vena a los tejidos circundantes ( extravasación), lo que puede causar ampollas o 
+
+ulceraciones; estos efectos pueden contrarrestarse con antihistamínicos y ungüentos a base de esteroides, así 
+
+como con paños calientes empapados para aliviar el dolor en la piel. Algunos medicamentos de quimioterapia  
+
+pueden afectar a la fertilidad. Si esto le preocupa, hable con su médico antes de comenzar el tratamiento. 
+
+Las náuseas y los vómitos son comunes y pueden ser molestos en pacientes que reciben quimioterapia , 
+
+pero su médico podrá utilizar una variedad de enfoques para controlar y prevenir estos síntomas  (Roila et al. 
+
+2016). La mayoría de los efectos secundarios de la quimioterapia  son temporales y pueden controlarse con
+
+
+
+--- RETRIEVED #3 ---
+
+Source: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Page: 40
+
+médico podrá ajustar su tratamiento de acuerdo con los resultados 
+
+de las pruebas y le asesorará sobre cómo prevenir las infecciones. 
+
+• Su médico podrá ayudarle a prevenir o controlar las náuseas, 
+
+vómitos o estreñimiento. 
+
+• Se le harán pruebas antes y durante el tratamiento para determinar 
+
+la funcionalidad de sus riñones y su hígado, y se le pedirá que beba 
+
+muchos líquidos para evitar que sus riñones resulten dañados. 
+
+Continúa en la página siguiente
+
+
+
+--- RETRIEVED #4 ---
+
+Source: ES-ESMO-Guía-para-Pacientes-los-Efectos-Secundarios-Relacionados-con-la-Inmunoterapia-y-su-Manejo.pdf | Page: 20
+
+21
+
+Una guía ESMO para pacientes
+
+¿Cómo se manejarán los efectos secundarios 
+
+relacionados con la inmunoterapia?
+
+Los principios para el manejo de los efectos secundarios relacionados con los inhibidores de los puntos 
+
+de control por lo general indican que los efectos de grado 1 o 2 se manejarán tratando los síntomas, 
+
+sin interrumpir ni detener el tratamiento de forma permanente. En los pacientes con síntomas de grado 2 
+
+persistentes puede ser necesario omitir una o más dosis de tratamiento y también administrar tratamiento para 
+
+sus síntomas hasta que los mismos hayan desaparecido o se hayan resuelto. Para los pacientes con síntomas 
+
+de grado 3 o grado 4, el tratamiento por lo general se detendrá y se dispondrá la derivación del paciente a un
+
+
+
+--- RETRIEVED #5 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 78
+
+PREPARÁNDOSE PARA LA QUIMIOTERAPIA
+
+La quimioterapia es quizá el tratamiento más temido, tanto por los
+
+posibles síntomas asociados como por los rumores y desinforma-
+
+ción que circulan sobre ella.
+
+En el caso del cáncer de colon y de recto, los fármacos que se
+
+emplean suelen provocar pocas alteraciones y efectos secundarios,
+
+de tal forma que será poco frecuente que afecte a tu rutina diaria.
+
+La quimioterapia consiste en la administración de fármacos capa-
+
+ces de llegar, prácticamente, a todos los tejidos del organismo y
+
+- En el momento que aparezca diarrea debes informar a tu
+
+médico. El te indicará la dieta o el tratamiento que debes
+
+realizar.
+
+- Realiza una dieta pobre en residuos, es decir, con poco
+
+contenido en fibra.
+
+- Evita alimentos ricos en grasa (quesos, mantequilla, etc).
+
+
+
+--- RETRIEVED #6 ---
+
+Source: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Page: 39
+
+pero su médico podrá utilizar una variedad de enfoques para controlar y prevenir estos síntomas  (Roila et al. 
+
+2016). La mayoría de los efectos secundarios de la quimioterapia  son temporales y pueden controlarse con 
+
+medicamentos o a través de cambios en el estilo de vida. Su médico o enfermero le ayudarán a controlarlos 
+
+(Macmillan 2016) .
+
+
+
+RAG ANSWER:
+
+No lo sé basándome en los documentos disponibles.
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+Complicaciones que pueden aparecer si no se controlan adecuadamente las náuseas y vómitos en pacientes con quimioterapia incluyen deshidratación, desnutrición, desbalance de electrolitos y pérdida de peso. Estos efectos secundarios pueden afectar la calidad de vida del paciente y, en casos graves, pueden comprometer la capacidad del paciente para completar el tratamiento de quimioterapia.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+Las náuseas y vómitos son efectos secundarios comunes de la quimioterapia, pero si no se controlan adecuadamente, pueden llevar a varias complicaciones para los pacientes. Aquí te presento algunas de las complicaciones más frecuentes:
+
+
+
+1. **Deshidratación**: Los vómitos pueden causar la pérdida de líquidos y electrolitos, lo que puede llevar a la deshidratación. Esto puede ser especialmente peligroso en pacientes con otras condiciones médicas.
+
+
+
+2. **Desnutrición**: Las náuseas y vómitos pueden disminuir la ingesta de alimentos, lo que puede llevar a la pérdida de peso y la desnutrición. Esto puede afectar la capacidad del cuerpo para lidiar con la enfermedad y la quimioterapia.
+
+
+
+3. **Infección**: La pérdida de apetito y la desnutrición pueden debilitar el sistema inmunológico, lo que aumenta el riesgo de infecciones.
+
+
+
+4. **Anemia**: La pérdida de sangre a través de los vómitos puede llevar a la anemia, lo que puede causar fatiga, debilidad y otros síntomas.
+
+
+
+5. **Deterioro de la calidad de vida**: Las náuseas y vómitos pueden afectar significativamente la calidad de vida del paciente, causando fatiga, dolor, malestar y ansiedad.
+
+
+
+6. **Aumento de la toxicidad de la quimioterapia**: Las náuseas y vómitos pueden llevar a que el paciente no ingiera suficiente agua o alimentos, lo que puede aumentar la toxicidad de la quimioterapia y sus efectos secundarios.
+
+
+
+7. **Problemas gastrointestinales**: Las náuseas y vómitos pueden causar irritación del esófago, gastritis o otros problemas gastrointestinales.
+
+
+
+8. **Riesgo de deshidratación y desnutrición crónicas**: Si las náuseas y vómitos no se manejan adecuadamente, pueden persistir durante el tratamiento, lo que puede llevar a problemas de salud a largo plazo.
+
+
+
+Para prevenir estas complicaciones, es importante que el equipo de atención al paciente trabaje en estrecha colaboración con
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Qué es la quimioterapia?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 85
+
+a recuperarse después de un ciclo de quimioterapia redu-
+
+ciendo los efectos y riesgos antes mencionados.
+
+Ante una disminución de estos niveles es recomendable
+
+tomar una serie de precauciones:
+
+76
+
+060-080 tercera parteb  7/10/04  19:35  Página 76
+
+
+
+--- RETRIEVED #2 ---
+
+Source: manual_pacientes.pdf | Page: 31
+
+aumentar su autoestima y bienestar, facilitando las relaciones sociales y
+
+mejorando su calidad de vida.
+
+¿CÓMO SE ADMINISTRAN 
+
+LOS DIFERENTES TRATAMIENTOS?
+
+QUIMIOTERAPIA
+
+¿Qué es la
+
+quimioterapia?
+
+Es un tratamiento con
+
+uno o más fármacos que
+
+frenan el crecimiento de
+
+las células tumorales
+
+hasta que las extinguen.
+
+Este tratamiento se puede
+
+administrar a través de la
+
+vena y, en determinados
+
+casos, en pastillas. 
+
+SEGUNDA PARTE. CONVIVIENDO CON LA ENFERMEDAD 31
+
+
+
+--- RETRIEVED #3 ---
+
+Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Page: 25
+
+mediante quimioterapia*. Es, por consiguiente, de importancia crítica, determinar si el paciente presenta enfermedad resecable, irresecable o irresecable pero que puede convertirse en resecable después de la quimioterapia*. Además, el estado general del paciente, el funcionamiento de los órganos, la presencia de otras posibles enfermedades y la preferencia del paciente pueden también dirigir la toma de decisiones al diseñar el tratamiento individual óptimo.
+
+
+
+--- RETRIEVED #4 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 88
+
+Ante cualquier síntoma que aprecies durante la quimioterapia
+
+debes consultarlo con tu especialista para que instaure el trata-
+
+miento más adecuado lo antes posible.- Intenta desviar la atención de tu estado físico. Ojea una
+
+revista, escucha música, habla de temas ajenos a la enfer-
+
+medad,…y todas aquellas distracciones que se te ocu-
+
+rran.
+
+- Una vez que hayas terminado el tratamiento, realiza acti-
+
+vidades sencillas y agradables. Probablemente, al princi-
+
+pio no te apetezca demasiado, tendrás más posibilidades
+
+de hacerlo si empiezas por cosas que te gusten y que
+
+requieran un esfuerzo mínimo.
+
+- Cuando sientas sensaciones desagradables, respira hondo
+
+y despacio y haz alguna tarea que requiera tu atención.
+
+- Expresa tus emociones, lo que sientes y piensas sobre lo
+
+que está ocurriendo.
+
+
+
+--- RETRIEVED #5 ---
+
+Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Page: 3
+
+de terapia adyuvante, como quimioterapia para el cáncer de colon y radioterapia o quimioterapia más radioterapia para el cáncer de recto. • En el Eestadio IV se ven afectados órganos distantes como el hígado o los pulmones. Las opciones de tratamiento son la quimioterapia y la bioterapia. La quimioterapia ayuda a reducir el tamaño de los tumores metastásicos para hacerlos, siempre que sea posible, operables.
+
+
+
+--- RETRIEVED #6 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 45
+
+frente a la situación.
+
+La conspiración del silencio lleva a forzar sonrisas, dar falsos áni-
+
+mos, cambiar de conversación cuando llega el paciente o pregun-
+
+tar algo comprometido y a veces a utilizar mentiras "piadosas" que
+
+Ante esta situación nos encontramos como representando una
+
+obra de teatro en la que no se puede hablar de cáncer, no se puede
+
+hablar de los tratamientos ni de los miedos ni de los problemas
+
+que surgen, no podemos expresar la tristeza, la rabia o la desespe-
+
+ranza. Nos engañamos pensando que “ojos que no ven corazón
+
+que no siente", pero por mucho que no hablemos de ello la situa-
+
+ción no cambia, los problemas no se resuelven y los miedos se
+
+acrecentan. La realidad es que en estas situaciones al final no solo
+
+
+
+RAG ANSWER:
+
+La quimioterapia es un tratamiento con uno o más fármacos que frenan el crecimiento de las células tumorales hasta que las extinguen. Este tratamiento se puede administrar a través de la vena y, en determinados casos, en pastillas [Source: manual_pacientes.pdf, Page: 31].
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+La quimioterapia es un tratamiento médico que utiliza fármacos para combatir enfermedades, principalmente el cáncer. Estos fármacos, conocidos como quimioterápicos, son capaces de detener o matar las células cancerosas en el cuerpo. La quimioterapia puede ser administrada de varias maneras, incluyendo por vía intravenosa, oral, por vía intramuscular o por vía intraperitoneal, dependiendo del medicamento y del tipo de cáncer que se esté tratando.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+La quimioterapia es un tratamiento médico utilizado principalmente para el tratamiento del cáncer. Consiste en el uso de fármacos o medicamentos para matar o inhibir el crecimiento de células cancerosas. Aquí te presento algunos puntos clave sobre la quimioterapia:
+
+
+
+1. Función principal: Destruir o controlar el crecimiento de células cancerosas.
+
+
+
+2. Tipos de medicamentos: Incluyen químicos naturales y sintéticos, algunos de los cuales se extraen de plantas y otros se desarrollan en laboratorios.
+
+
+
+3. Mecanismo de acción: Los medicamentos pueden actuar de diferentes maneras, como matar células cancerosas directamente, impedir su crecimiento o inhibir su capacidad para reproducirse.
+
+
+
+4. Formas de administración: Pueden ser inyectadas en vena, tomadas por vía oral, aplicadas directamente a la piel o inhaladas.
+
+
+
+5. Efectos secundarios: Pueden incluir náuseas, vómitos, pérdida de apetito, fatiga, caída del cabello, infecciones y problemas de sangre.
+
+
+
+6. Duración del tratamiento: Puede durar desde unos pocos meses hasta varios años, dependiendo del tipo y gravedad del cáncer.
+
+
+
+7. Uso combinado: A menudo se utiliza junto con otros tratamientos como radioterapia o cirugía.
+
+
+
+8. Personalización: Los medicamentos y protocolos de tratamiento pueden variar según el tipo de cáncer y la situación del paciente.
+
+
+
+9. Investigación continua: Los científicos y médicos continúan desarrollando nuevos medicamentos y métodos para mejorar la eficacia y reducir los efectos secundarios.
+
+
+
+Es importante que cualquier persona que esté recibiendo quimioterapia o esté considerando este tratamiento lo haga bajo la supervisión de un profesional de la salud.
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Por qué es importante la comunicación entre el paciente y el médico?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 160
+
+mente y que, en consecuencia, las relaciones entre pacientes, profesionales e instituciones sanitarias
+
+sufren cambios significativos,
+
+Reconociendo que, simultáneamente, el paciente desea, no sólo ser un usuario más, sino también
+
+tener un papel activo en el trato con profesionales e instituciones sanitarias, para poder hacer valer
+
+sus derechos,
+
+Estando convencidos que la evolución de la tecnología médica y del entorno administrativo rela-
+
+tivo a las relaciones entre paciente, profesionales de la salud e instituciones sanitarias requieren un
+
+marco legal,
+
+Recordando que, aún cuando se han hecho intentos por legislar los derechos del paciente, fre-
+
+cuentemente se han incluido dentro de leyes de diferente índole y naturaleza, dificultando, por su
+
+
+
+--- RETRIEVED #2 ---
+
+Source: manual_pacientes.pdf | Page: 56
+
+frutaba. Los pacientes pueden tener dificultad para conciliar el sueño,
+
+pérdida de apetito, ansiedad y miedo ante la incertidumbre del futuro.
+
+Estos síntomas y miedos suelen disminuir a medida que la persona
+
+acepta el diagnóstico.
+
+¿POR QUÉ ES IMPORTANTE 
+
+TENER UNA BUENA COMUNICACIÓN 
+
+CON SU MÉDICO?
+
+Establecer una buena y efectiva comunicación con su médico es muy
+
+importante ya que ambos necesitan una información clara y concisa para
+
+planificar su cuidado y tratamiento.
+
+Este trabajo en equipo ayudará a obtener unos resultados óptimos con
+
+el tratamiento. 
+
+Recuerde que para obtener la mejor atención que el médico pueda
+
+darle, será necesario que se establezca un alto grado de comunicación
+
+entre usted y su médico. Cuanta más información tenga el médico sobre
+
+
+
+--- RETRIEVED #3 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 18
+
+en consulta con su equipo médico. Las grandes empresas pueden contar con políticas que contemplen 
+
+dichas situaciones, por lo que es aconsejable que consulte con su departamento de recursos humanos.
+
+Antes de proporcionarle beneficios de este tipo en su entorno de trabajo, el empleador puede solicitar la 
+
+documentación de sus limitaciones y comorbilidades . No obstante, no tiene derecho a acceder ni a solicitar 
+
+su historial médico. Es posible que pueda denegar algunas solicitudes de ajustes, con la excusa de que éstos 
+
+podrían ser perjudiciales desde el punto de vista económico. Sin embargo, en ese caso, el empleador también 
+
+deberá determinar si existe una solución más sencilla y menos costosa que pudiera satisfacer sus necesidades.
+
+
+
+--- RETRIEVED #4 ---
+
+Source: manual_pacientes.pdf | Page: 179
+
+mioterapia), instalan y vigilan equipos intravenosos proporcionan otros
+
+cuidados y realizan una labor didáctica tanto al paciente como a la
+
+familia.
+
+Farmacólogo: Profesional que entiende la propiedades y uso de los
+
+medicamentos.
+
+Fisioterapeuta: Profesional sanitario que mediante técnicas manuales
+
+y físicas, procura la readaptación funcional del paciente y mediante pautas
+
+de educación sanitaria, le instruye durante el proceso de la enfermedad
+
+para mejorar su calidad de vida.
+
+ANEXOS 179
+
+
+
+--- RETRIEVED #5 ---
+
+Source: manual_pacientes.pdf | Page: 57
+
+suele existir durante la visita con el médico, el paciente o su familia se sien-
+
+tan bloqueados y olviden plantear todas o algunas de las preguntas que
+
+tenían pensado hacer. 
+
+Una buena recomendación es apuntar en un papel todas las preguntas
+
+cuyas respuestas se desea conocer; el médico agradece tener un paciente
+
+interesado y colaborador. Si la terminología médica es difícil de compren-
+
+der hay que pedir al médico que se explique de una forma inteligible. 
+
+• Los médicos no suelen molestarse por las preguntas que
+
+les hagan sus pacientes. Es más, agradecen todas las pre-
+
+guntas, comentarios y planteamiento de dudas que ven-
+
+gan de sus pacientes o familiares, ya que reflejan el inte-
+
+rés y la participación activa de los pacientes en su propio
+
+proceso de curación.
+
+
+
+--- RETRIEVED #6 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 8
+
+9
+
+Serie de guías ESMO para pacientes 
+
+2. Grupos de apoyo al paciente
+
+A medida que pase por la experiencia de la 
+
+sobrevivencia, es extremadamente importante que 
+
+usted sepa que no está solo. Su familia, sus amigos 
+
+y los recursos comunitarios pueden ser útiles para 
+
+ayudarle a sobrellevar los problemas de carácter 
+
+físico, emocional y psicológico que pueden surgir 
+
+al intentar volver a la “vida normal”. Sin embargo, 
+
+muchos sobrevivientes encuentran ayuda y consuelo 
+
+en el hecho de compartir sus inquietudes y hablar 
+
+con personas que saben lo que están atravesando 
+
+a partir de una experiencia personal. Los grupos 
+
+de apoyo para pacientes con cáncer son reuniones 
+
+para las personas con cáncer y las personas afectadas por la enfermedad. Aunque muchas personas reciben
+
+
+
+RAG ANSWER:
+
+Es muy importante la comunicación entre el paciente y el médico ya que ambos necesitan información clara y concisa para planificar el cuidado y el tratamiento. Esta comunicación efectiva ayudará a obtener resultados óptimos con el tratamiento. Además, el paciente debe estar dispuesto a compartir toda la información relevante con su médico para que pueda proporcionar la mejor atención posible. Si el paciente tiene dificultades para recordar todas las preguntas que desea hacer durante la consulta, se recomienda que apunte en un papel todas las preguntas para no olvidar ninguna. También es importante que el paciente no tenga miedo de hacer preguntas, ya que los médicos agradecen todas las preguntas, comentarios y planteamientos de dudas, ya que reflejan el interés y la participación activa del paciente en su propio proceso de curación [Source: manual_pacientes.pdf, Page: 56; Source: manual_pacientes.pdf, Page: 57].
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+La comunicación entre el paciente y el médico es crucial porque permite una comprensión mutua y efectiva de la condición de salud del paciente. Permite que el médico recopile información precisa sobre los síntomas y el historial médico del paciente, lo que es esencial para hacer un diagnóstico correcto. Además, una comunicación efectiva ayuda al paciente a entender su condición y las opciones de tratamiento disponibles, lo que puede mejorar la adherencia al tratamiento. También es importante para construir una relación de confianza entre el paciente y el médico, lo cual es fundamental para el bienestar del paciente.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+La comunicación efectiva entre el paciente y el médico es crucial para el buen funcionamiento del sistema de salud y para mejorar la salud y el bienestar del paciente. Aquí te presento algunos de los motivos por los que es importante:
+
+
+
+1. **Diagnóstico preciso**: Una comunicación clara y abierta permite al médico obtener una historia clínica completa y detallada, lo que es esencial para hacer un diagnóstico preciso.
+
+
+
+2. **Plan de tratamiento adecuado**: La comprensión mutua entre el paciente y el médico es fundamental para establecer un plan de tratamiento que se adapte a las necesidades del paciente y sus circunstancias.
+
+
+
+3. **Adherencia al tratamiento**: Cuando el paciente entiende completamente su condición y el plan de tratamiento, es más probable que siga las indicaciones del médico, lo que puede mejorar los resultados del tratamiento.
+
+
+
+4. **Confianza y relación de confianza**: Una comunicación efectiva fomenta una relación de confianza entre el paciente y el médico, lo que es esencial para que el paciente se sienta cómodo compartiendo sus preocupaciones y dudas.
+
+
+
+5. **Prevención de errores**: La comunicación clara puede ayudar a prevenir errores médicos, ya que permite al médico entender completamente los síntomas y preocupaciones del paciente.
+
+
+
+6. **Mejora de la calidad de vida**: Al comprender mejor su condición y cómo manejarla, el paciente puede mejorar su calidad de vida y reducir el estrés asociado con la enfermedad.
+
+
+
+7. **Educación del paciente**: El médico puede proporcionar al paciente información sobre su condición, las opciones de tratamiento y cómo cuidarse, lo que es crucial para la toma de decisiones informadas.
+
+
+
+8. **Seguimiento efectivo**: Una comunicación regular permite al médico monitorear el progreso del paciente y ajustar el plan de tratamiento según sea necesario.
+
+
+
+En resumen, una comunicación efectiva entre el paciente y el médico es fundamental para garantizar un cuidado médico de alta calidad y mejorar la salud y el bienestar del paciente.
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Cómo actúan las terapias inmuno-oncológicas en el organismo?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: GUÍA_INMUNOONCOLOGÍA.pdf | Page: 1
+
+frente al cáncer. 
+
+Actúan 
+
+sobre el sistema 
+
+inmunológico del 
+
+cuerpo humano, 
+
+no sobre el tumor 
+
+en sí;
+
+¿Qué es la inmuno-oncología?
+
+El sistema inmunológico es el sistema de defensa natural del cuerpo. Consiste en un conjunto 
+
+de órganos, células y moléculas especiales que le ayudan a protegerse de las infecciones, el cáncer 
+
+y otras enfermedades. Cuando un organismo diferente (extraño), como puede ser una bacteria, 
+
+entra en el cuerpo, el sistema inmunológico lo reconoce y a continuación lo ataca, impidiendo que 
+
+cause daño. Este proceso se denomina respuesta inmunológica.
+
+Puesto que las células cancerígenas son muy diferentes de las células normales del organismo, 
+
+el sistema inmunológico las ataca cuando es capaz de reconocerlas. Sin embargo, las células
+
+
+
+--- RETRIEVED #2 ---
+
+Source: GUÍA_INMUNOONCOLOGÍA.pdf | Page: 3
+
+https://www.youtube.com/watch?v=_HUo7kVhRRU
+
+Sobre este folleto
+
+Este folleto se ha desarrollado para ayudar a los pacientes a conocer mejor las terapias inmuno-
+
+oncológicas, un nuevo tipo de tratamiento antineoplásico que usa el sistema inmunológico para 
+
+luchar contra el cáncer.
+
+Este documento ha sido realizado por el European Expert Group of Immuno-Oncology 
+
+[Grupo Europeo de Expertos en Inmuno-oncología], una red independiente compuesta por 
+
+organizaciones de pacientes, especialistas en cáncer, investigadores y responsables políticos de toda 
+
+Europa que trabajan conjuntamente para asegurarse de poner a disposición de los pacientes, lo antes 
+
+posible, el más eficaz de estos nuevos y prometedores tratamientos.
+
+
+
+--- RETRIEVED #3 ---
+
+Source: GUÍA_INMUNOONCOLOGÍA.pdf | Page: 0
+
+muchas formas de cáncer.
+
+5
+
+Este folleto pretende ayudar a los pacientes a entender qué son estas nuevas terapias, en qué 
+
+difieren de los tratamientos existentes y qué papel jugarán en los próximos años. 
+
+grupo español de 
+
+pacientes con cáncer
+
+¿Qué es la inmunooncología?
+
+Guía para los pacientes
+
+
+
+--- RETRIEVED #4 ---
+
+Source: ES-ESMO-Guía-para-Pacientes-los-Efectos-Secundarios-Relacionados-con-la-Inmunoterapia-y-su-Manejo.pdf | Page: 3
+
+de ese mecanismo „desactivando“ a las células T una vez que han reconocido el cáncer, evitando el 
+
+ataque y la destrucción de las células cancerosas. 
+
+ - Los inhibidores de puntos de control inmunitarios como los inhibidores  de CTLA-4  y los 
+
+inhibidores de la vía de PD-1 (dos tipos que ya estaban disponibles en ámbito clínico) o los inhibidores 
+
+de PD-L1 (un tipo disponible en ámbito clínico) evitan esta desactivación y aumentan la respuesta 
+
+inmunitaria anti-tumoral del cuerpo.
+
+
+
+--- RETRIEVED #5 ---
+
+Source: ES-ESMO-Guía-para-Pacientes-los-Efectos-Secundarios-Relacionados-con-la-Inmunoterapia-y-su-Manejo.pdf | Page: 1
+
+inhibidoras de puntos de control inmunitario ) y cómo su equipo oncológico abordará estos síntomas, 
+
+además de sobre algunas estrategias que usted mismo podrá adoptar para minimizar sus efectos.
+
+La información médica contenida en este documento se basa en la guía de práctica clínica de la ESMO sobre el 
+
+manejo de las toxicidades derivadas de la inmunoterapia , diseñada para ayudar a los médicos a llevar a cabo 
+
+el diagnóstico, el tratamiento y el seguimiento de estos casos. Todas las guías de práctica clínica de la ESMO 
+
+son elaboradas y revisadas por expertos destacados que se basan en las pruebas obtenidas en los ensayos 
+
+clínicos más recientes, en la investigación y en las opiniones de expertos en la materia.
+
+
+
+--- RETRIEVED #6 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 31
+
+Entonces, ¿cuándo sabré que he regresado a una situación de defensa inmunitaria 
+
+normal, y cómo lo sabré? 
+
+De hecho, puede que no encuentre la respuesta a esta pregunta ni en sus sensaciones físicas, ni en sus 
+
+análisis médicos regulares, ni en su sangre, ni en ningún otro sitio. 
+
+Algunos tratamientos contra el cáncer no comprometen considerablemente el sistema inmunológico (por 
+
+ejemplo, las terapias antihormonales  o algunas terapias dirigidas). 
+
+Para muchos regímenes de quimioterapia  (como, por ejemplo, para el tratamiento adyuvante del cáncer 
+
+colorrectal) se necesitarán sólo unas semanas hasta que el sistema inmunológico se recupere lo suficiente
+
+
+
+RAG ANSWER:
+
+Las terapias inmuno-oncológicas actúan sobre el sistema inmunológico del cuerpo humano, no sobre el tumor en sí [Source: GUÍA_INMUNOONCOLOGÍA.pdf, Page: 1]. Estas terapias utilizan el sistema inmunológico para luchar contra el cáncer, ayudando a que el sistema inmunológico reconozca y ataque las células cancerígenas [Source: GUÍA_INMUNOONCOLOGÍA.pdf, Page: 3].
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+Las terapias inmuno-oncológicas actúan en el organismo estimulando o restaurando la respuesta inmune del cuerpo para combatir el cáncer. Estas terapias pueden actuar de varias maneras:
+
+
+
+1. Inhibiendo inhibidores de la respuesta inmune: Algunas terapias bloquean proteínas que los tumores utilizan para inactivar las células T, permitiendo que estas células ataquen al tumor.
+
+
+
+2. Ampliando la respuesta inmune: Otros tratamientos pueden ayudar a aumentar la cantidad de células T que atacan el tumor.
+
+
+
+3. Modificando células T: Algunas terapias pueden modificar células T para que sean más efectivas en la detección y eliminación de células cancerosas.
+
+
+
+4. Utilizando anticuerpos monoclonales: Estos son anticuerpos diseñados para reconocer y atacar específicamente ciertas proteínas en el tumor.
+
+
+
+5. Inhibiendo la angiogénesis tumoral: Algunas terapias pueden impedir la formación de nuevos vasos sanguíneos que alimentan al tumor, limitando su crecimiento.
+
+
+
+Estas terapias pueden ser muy efectivas, pero también pueden tener efectos secundarios, como reacciones inmunológicas adversas. Es importante que los pacientes trabajen con su equipo médico para manejar estos efectos secundarios y maximizar los beneficios de estas terapias.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+Las terapias inmuno-oncológicas son un enfoque innovador en el tratamiento del cáncer que busca estimular o restaurar la respuesta inmunitaria del cuerpo para combatir las células cancerosas. Estas terapias pueden actuar de diferentes maneras, pero generalmente se basan en tres mecanismos principales:
+
+
+
+1. **Estimulación de la respuesta inmunitaria**:
+
+   - **Inhibidores de checkpoints**: Estos fármacos, como la ipilimumab (anti-CTLA-4) y los inhibidores de PD-1/PD-L1 (como nivolumab y pembrolizumab), desactivan mecanismos de inhibición que las células T cancerosas utilizan para evitar ser detectadas y destruidas por el sistema inmunitario. Al desactivar estos mecanismos, se permite que las células T ataquen y eliminen las células cancerosas.
+
+   - **Adjuvantes inmunológicos**: Estos son compuestos que se administran junto con vacunas o células T modificadas para aumentar la respuesta inmunitaria contra el cáncer.
+
+
+
+2. **Modificación de células T**:
+
+   - **Células T modificadas**: En este enfoque, se extraen células T del paciente, se modifican genéticamente para que sean más efectivas en la detección y eliminación de células cancerosas, y luego se inyectan de nuevo en el paciente. Un ejemplo de esto es el CAR-T cell therapy (terapia de células T modificadas con antígenos de recepción de células T), donde se introducen receptores artificiales en las células T para que reconozcan y ataquen específicamente las células cancerosas.
+
+
+
+3. **Modificación de células dendríticas**:
+
+   - **Vacunas dendríticas**: Estas vacunas se basan en células dendríticas, que son células inmunitarias especializadas en presentar antígenos a las células T. Se pueden preparar con antígenos específicos del cáncer para estimular una respuesta inmunitaria más fuerte contra las células cancerosas.
+
+
+
+4. **Modificación de células NK (Natural Killer)**:
+
+   - **Cél
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Qué diferencias hay entre una ileostomía y una colostomía en cuanto a las características de las heces y sus riesgos?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Page: 19
+
+los extremos sanos del intestino vuelven a conectarse durante la operación inicial (llamada anastomosis*). Cuando se realiza una escisión mesorrectal total para el cáncer de recto, se realiza una anastomosis coloanal*. Sin embargo, en determinados pacientes, el cirujano debe crear una conexión provisional entre el intestino grueso o delgado y la pared del abdomen, que se denomina ileoestoma o colostoma (estomas), respectivamente (el procedimiento se denomina, respectivamente, ileostomía y colostomía; véase a continuación). El estoma suele ser provisional, pero puede ser permanente en algunos pacientes, especialmente en los que se sometieron a una operación a causa de un cáncer en la parte baja del recto. Para el cáncer rectal, puede
+
+
+
+--- RETRIEVED #2 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 121
+
+soluciones cicatrizantes (es importante esperar a que sequen antes
+
+de aplicar el adhesivo, para que pegue bien sobre la piel).Además
+
+es importante mantener una buena higiene diaria y secar bien la
+
+zona de la irritación.
+
+Estenosis:
+
+Es normal que durante los primeros meses tras la
+
+intervención, el diámetro de la colostomía disminuya ligeramente
+
+y se haga necesario adaptar el adhesivo de la bolsa. En este caso,
+
+las heces pasan sin dificultad a través de la colostomía, pero si el
+
+estrechamiento prosigue, puede llegar a impedir la expulsión de las
+
+115
+
+109-126 septima parte  7/10/04  19:44  Página 115
+
+
+
+--- RETRIEVED #3 ---
+
+Source: manual_pacientes.pdf | Page: 70
+
+si el tratamiento está siendo eficaz, cómo se puede aliviar la angustia o el
+
+temor, etc. El paciente debe saber que no está solo y que existen personas
+
+en la misma situación que han superado problemas semejantes.
+
+LOS VÓMITOS Y LAS NÁUSEAS
+
+Vómito: Es la expulsión violenta del contenido del estómago a través
+
+de la boca, tanto si se acompaña de náuseas como si no.
+
+Náusea: Es una sensación desagradable, asociada con la parte superior
+
+del tracto intestinal que frecuentemente precede o acompaña a los impul-
+
+sos del vómito.
+
+Las náuseas y los vómitos suelen ser efectos secundarios de la quimio-
+
+terapia o radioterapia. Debido a que no todas las personas reaccionan igual
+
+ante estos tratamientos hay que decir que algunos pacientes no sufren
+
+
+
+--- RETRIEVED #4 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 94
+
+LA ALIMENTACIÓN
+
+A pesar de que el colon no es un segmento del tubo digestivo
+
+importante a la hora de la absorción de nutrientes, tiene un papel
+
+fundamental en el mantenimiento del equilibrio hidroelectrolito,
+
+por varios motivos:
+
+- Al menos se absorben en el colon  4-5 litros de agua.
+
+- Aunque el sodio y el potasio se absorben en su gran mayo-
+
+ría en el intestino delgado, el colon también juega un papel
+
+importante en la absorción de los mismos.
+
+Tu enfermedad no ha de ser el único tema de conversación,
+
+no todo ha de girar en torno al malestar. Pide a tu familia
+
+que te ayude a dejar de centrar la vida en la enfermedad y
+
+que te muestren su afecto cuando te encuentras bien, y no
+
+sólo cuando te quejas o te sientes mal.
+
+Practica técnicas de relajación.
+
+
+
+--- RETRIEVED #5 ---
+
+Source: Guía educativa para personas ostomizadas.pdf | Page: 5
+
+6
+
+Índice
+
+1. INTRODUCCIÓN  ............................................................................................................................................... 07
+
+2. QUÉ ES UNA OSTOMÍA; DEFINICIÓN Y CLASIFICACIÓN  .......................................... 09
+
+ 2.1 Colostomía  ................................................................................................................................................... 09
+
+ 2.2 Ileostomía  ..................................................................................................................................................... 10
+
+ 2.3 Urostomía ..................................................................................................................................................... 10
+
+
+
+--- RETRIEVED #6 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 63
+
+PREPARÁNDOTE PARA LA CIRUGÍA :
+
+La cirugía es el primer tratamiento que vas a recibir. En la mayo-
+
+ría de los casos no se necesita ingresar hasta el día antes de la inter-
+
+vención. Sin embargo, como en la colonoscopia, es necesario que
+
+realices una preparación con dieta y laxantes entre 2-3 días antes
+
+para evitar complicaciones durante la misma.
+
+Cuando llegues al hospital te asignarán una habitación y te darán
+
+ropa del hospital. Una vez instalado, una enfermera te tomará las
+
+constantes como la temperatura, tensión arterial y te colocará una
+
+vía en un brazo por donde pasará el suero que te mantendrá
+
+hidratado. Esa noche, no te darán de cenar y tampoco podrás inge-
+
+rir ningún líquido.
+
+El día de la intervención, te trasladarán hasta el quirófano, donde
+
+
+
+RAG ANSWER:
+
+No lo sé basándome en los documentos disponibles.
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+En cuanto a las características de las heces, una ileostomía y una colostomía tienen algunas diferencias importantes. En una ileostomía, las heces son generalmente más líquidas y menos formadas, ya que el intestino delgado (ileus) absorbe menos agua y sales minerales que el colon. Esto puede resultar en heces más frecuentes y con un olor más fuerte.
+
+
+
+En una colostomía, las heces son más sólidas y formadas, ya que el colon tiene más tiempo para absorber agua y sales minerales. Esto puede llevar a heces menos frecuentes y con un olor menos intenso.
+
+
+
+En cuanto a los riesgos, ambas cirugías tienen sus propios desafíos. Las ileostomías pueden estar más sujetas a infecciones y a la formación de fisuras en la piel alrededor de la stomedia, debido a la naturaleza más líquida de las heces. Las colostomías también pueden presentar riesgos de infección y fisuras, pero pueden ser menos propensas a la infección de orina debido a la ubicación del estoma.
+
+
+
+Además, ambas pueden presentar riesgos de obstrucción o perforación del estoma, aunque esto es menos común en las colostomías debido a la naturaleza más sólida de las heces.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+Una ileostomía y una colostomía son procedimientos quirúrgicos similares, pero se realizan en diferentes partes del tracto digestivo y pueden tener algunas diferencias en cuanto a las características de las heces y los riesgos asociados. Aquí te explico las principales diferencias:
+
+
+
+1. Ubicación del orificio de la stomatología:
+
+
+
+- Colostomía: Se realiza en el colon (también conocido como intestino grueso).
+
+- Ileostomía: Se realiza en el intestino delgado (ileum).
+
+
+
+2. Características de las heces:
+
+
+
+- Colostomía: Las heces son más sólidas y menos líquidas que en una ileostomía. Pueden ser más formadas y menos frecuentes.
+
+- Ileostomía: Las heces son más líquidas y menos formadas. Pueden ser más frecuentes y menos sólidas.
+
+
+
+3. Riesgos y complicaciones:
+
+
+
+- Colostomía: Puede haber un mayor riesgo de infección debido a la mayor concentración de bacterias en el colon. También puede haber un mayor riesgo de obstrucción del orificio de la stomatología.
+
+- Ileostomía: Puede haber un mayor riesgo de infección por el contenido más líquido y menos formado. También puede haber un mayor riesgo de deshidratación debido a la mayor pérdida de líquidos.
+
+
+
+4. Impacto en la vida diaria:
+
+
+
+- Colostomía: Puede ser menos impactante en términos de hidratación y nutrición, ya que el colon absorbe más agua.
+
+- Ileostomía: Puede requerir más atención en términos de hidratación y nutrición, ya que el intestino delgado absorbe menos agua.
+
+
+
+5. Dieta:
+
+
+
+- Colostomía: Puede tolerar mejor una dieta más rica en fibra.
+
+- Ileostomía: Puede requerir una dieta más baja en fibra y más líquida.
+
+
+
+6. Frecuencia de las evacuaciones:
+
+
+
+- Colostomía: Puede tener evacuaciones menos frecuentes.
+
+- Ileostomía: Puede tener evacuaciones más frecuentes.
+
+
+
+Es importante tener en cuenta que cada paciente es único y las experiencias pueden variar. La ele
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿De qué depende la consistencia, cantidad y acidez de las heces en una colostomía?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 94
+
+LA ALIMENTACIÓN
+
+A pesar de que el colon no es un segmento del tubo digestivo
+
+importante a la hora de la absorción de nutrientes, tiene un papel
+
+fundamental en el mantenimiento del equilibrio hidroelectrolito,
+
+por varios motivos:
+
+- Al menos se absorben en el colon  4-5 litros de agua.
+
+- Aunque el sodio y el potasio se absorben en su gran mayo-
+
+ría en el intestino delgado, el colon también juega un papel
+
+importante en la absorción de los mismos.
+
+Tu enfermedad no ha de ser el único tema de conversación,
+
+no todo ha de girar en torno al malestar. Pide a tu familia
+
+que te ayude a dejar de centrar la vida en la enfermedad y
+
+que te muestren su afecto cuando te encuentras bien, y no
+
+sólo cuando te quejas o te sientes mal.
+
+Practica técnicas de relajación.
+
+
+
+--- RETRIEVED #2 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 119
+
+cambiarlo 3 veces por semana, mientras que en invierno es
+
+suficiente con 2.
+
+Dado que las heces son muy irritantes para la piel, cuando
+
+se observe que hay una mínima cantidad entre ésta y el
+
+adhesivo, es obligatorio sustituirlo por uno nuevo.
+
+Otros materiales que pueden ser muy útiles en determinadas cir-
+
+cunstancias son los Sistemas continentes que permiten una
+
+cierta regulación en la evacuación de las heces.
+
+Sistema de irrigación: consiste en la introducción de agua, a
+
+temperatura corporal, a través del estoma para lavado intestinal,
+
+permitiendo que durante unas horas (aproximadamente 48) no se
+
+eliminen heces o bien solventar situaciones de estreñimiento.
+
+Es conveniente que tras la misma se coloque un obturador en la
+
+colostomía para evitar pequeños escapes de heces.
+
+
+
+--- RETRIEVED #3 ---
+
+Source: Guias_Nutricion_Ejercicio_Cancer_Mama.pdf | Page: 126
+
+En una olla colocamos un poco de aceite de oliva virgen 
+
+extra. Cuando esté caliente añadimos el pollo y rehogamos 
+
+a fuego medio hasta que esté dorado.
+
+Añadimos las verduras y removemos durante unos minutos. 
+
+Cubrimos con agua, añadimos la pastilla de caldo de pollo 
+
+(o directamente cubrimos con caldo de pollo) y una hoja de 
+
+laurel.
+
+Tapamos y dejamos cocinar durante unos 15-20 minutos a 
+
+fuego medio-alto, hasta que las verduras estén tiernas.
+
+Colocamos en el vaso de la batidora las verduras, el pollo y 
+
+un poco de caldo de cocción (reservamos el resto para co-
+
+rregir la textura), así como una cucharada sopera de queso 
+
+crema. Batimos bien hasta alcanzar la textura deseada.
+
+Dejamos enfriar unos minutos y consumimos a temperatura 
+
+media (tibia).
+
+Crema tibia de calabaza, 
+
+zanahoria y pollo
+
+
+
+--- RETRIEVED #4 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 121
+
+soluciones cicatrizantes (es importante esperar a que sequen antes
+
+de aplicar el adhesivo, para que pegue bien sobre la piel).Además
+
+es importante mantener una buena higiene diaria y secar bien la
+
+zona de la irritación.
+
+Estenosis:
+
+Es normal que durante los primeros meses tras la
+
+intervención, el diámetro de la colostomía disminuya ligeramente
+
+y se haga necesario adaptar el adhesivo de la bolsa. En este caso,
+
+las heces pasan sin dificultad a través de la colostomía, pero si el
+
+estrechamiento prosigue, puede llegar a impedir la expulsión de las
+
+115
+
+109-126 septima parte  7/10/04  19:44  Página 115
+
+
+
+--- RETRIEVED #5 ---
+
+Source: Guias_Nutricion_Ejercicio_Cancer_Mama.pdf | Page: 83
+
+• Consume de manera ocasional carnes grasas, y evita el consumo de pastelería, bollería 
+
+industrial, refrescos y azúcares.
+
+• Modera o limita el consumo de bebidas alcohólicas, optando en todo caso por bebidas 
+
+fermentadas de bajo contenido alcohólico (vino, cerveza, cava o sidra).
+
+• Complementa estos consejos nutricionales con ejercicio físico diario.
+
+Es necesario incluir todos los alimentos en cantidades adecuadas a lo largo de la semana; para 
+
+ello existen recomendaciones específicas que resumimos en la siguiente tabla:
+
+Grupo de alimentos Frecuencia recomendada
+
+Patatas, arroz, pan y pasta 
+
+(formas integrales) 4-6 raciones al día
+
+Verduras y hortalizas Al menos 2 raciones al día
+
+Frutas Al menos 3 raciones al día
+
+Aceite de oliva virgen extra 3-6 raciones al día
+
+
+
+--- RETRIEVED #6 ---
+
+Source: manual_pacientes.pdf | Page: 8
+
+CUARTA PARTE
+
+SUGERENCIAS PARA LOS CUIDADORES .................................... 85
+
+PIDA AYUDA............................................................................. 87
+
+INFÓRMESE SOBRE LA EVOLUCIÓN DE LA ENFERMEDAD ......... 88
+
+COMPARTA............................................................................... 88
+
+DUERMA Y DESCANSE LO SUFICIENTE ..................................... 88
+
+HAGA EJERCICIO FÍSICO CON REGULARIDAD........................... 88
+
+ORGANICE SU TIEMPO ............................................................. 89
+
+MANTÉNGASE MENTALMENTE ACTIVO Y BUSQUE SU ESPACIO... 90
+
+APRENDA A RELAJARSE ............................................................ 90
+
+LA IMPORTANCIA DE UNA BUENA COMUNICACIÓN................ 91
+
+
+
+RAG ANSWER:
+
+No lo sé basándome en los documentos disponibles.
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+La consistencia, cantidad y acidez de las heces en una colostomía dependen de varios factores, incluyendo el tipo de colostomía, la dieta del paciente, el uso de medicamentos y la presencia de cualquier condición médica subyacente. La heces provenientes de una colostomía pueden variar desde ser líquidas hasta casi sólidas, y su acidez también puede cambiar. Es importante que el paciente trabaje con su equipo médico para ajustar estos factores según sea necesario para lograr la mejor calidad de vida posible.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+La consistencia, cantidad y acidez de las heces en una colostomía pueden variar dependiendo de varios factores. Aquí te explico algunos de los más importantes:
+
+
+
+1. **Tipo de Colostomía**:
+
+   - **Colostomía alta**: Se realiza en el colon ascendente, lo que puede producir heces más sólidas y menos frecuentes.
+
+   - **Colostomía baja**: Se realiza en el recto o el colon descendente, lo que puede producir heces más líquidas y más frecuentes.
+
+
+
+2. **Dietas y Hábitos Alimenticios**:
+
+   - Una dieta rica en fibra puede producir heces más sólidas y voluminosas.
+
+   - Una dieta baja en fibra puede producir heces más líquidas y menos voluminosas.
+
+
+
+3. **Medicamentos**:
+
+   - Algunos medicamentos, como los laxantes, pueden alterar la consistencia y la cantidad de las heces.
+
+   - Otros medicamentos pueden afectar la absorción del agua en el intestino, lo que puede influir en la consistencia de las heces.
+
+
+
+4. **Estado de Salud**:
+
+   - Enfermedades intestinales como la enfermedad de Crohn o la colitis ulcerosa pueden alterar la consistencia y la cantidad de las heces.
+
+   - Infecciones intestinales también pueden afectar la consistencia y la cantidad de las heces.
+
+
+
+5. **Tratamientos**:
+
+   - Algunos tratamientos, como la quimioterapia o la radioterapia, pueden afectar la absorción del agua en el intestino, lo que puede alterar la consistencia de las heces.
+
+
+
+6. **Hidratación**:
+
+   - La cantidad de líquido que se ingiere puede afectar la consistencia de las heces. Una ingesta de líquido insuficiente puede producir heces más sólidas y menos voluminosas.
+
+
+
+7. **Actividad Física**:
+
+   - La actividad física regular puede ayudar a regular el tránsito intestinal, lo que puede influir en la consistencia y la cantidad de las heces.
+
+
+
+8. **Técnicas de Manejo de la Colostomía**:
+
+   - El uso de diferentes tipos de bolsas de colostomía y la técnica de
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Cuál es la función del colon ascendente y transverso frente al colon descendente y recto?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 8
+
+te en el ano que se abre al exterior por el esfínter anal, a través
+
+del cual se eliminan las heces.
+
+La función específica del colon ascendente y transverso consiste
+
+en absorber agua y electrolitos (sodio, potasio, etc.), mientras que
+
+la función del colon descendente y recto consiste en almacenar las
+
+materias fecales hasta su expulsión por el ano.
+
+¿¿¿¿QQQQUUUUÉÉÉÉ  EEEESSSS  EEEELLLL  CCCCÁÁÁÁNNNNCCCCEEEERRRR  
+
+CCCCOOOOLLLLOOOORRRRRRRREEEECCCCTTTTAAAALLLL????
+
+9
+
+005-015 primera parte  7/10/04  19:28  Página 9
+
+
+
+--- RETRIEVED #2 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 145
+
+por la inflamación prolongada de las paredes del colon,
+
+mientras que la enfermedad de Crohn afecta, típicamen-
+
+te, al intestino delgado, en ocasiones, el colon también se
+
+encuentra inflamado.
+
+141
+
+139-152 novena parte  7/10/04  19:45  Página 141
+
+
+
+--- RETRIEVED #3 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 48
+
+órgano o destino del tumor. Por ejemplo, si un sobreviviente tratado de cáncer de colon  tiene ahora una 
+
+recidiva en el hígado, los médicos lo llamarán metástasis hepática del cáncer de colon  (cáncer de colon que 
+
+se ha diseminado a otra parte del cuerpo) y no cáncer de hígado.
+
+
+
+--- RETRIEVED #4 ---
+
+Source: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Page: 42
+
+tratamiento o procedimiento dados al paciente. Las contraindicaciones pueden ser absolutas, lo que indica que el tratamiento nunca debe administrarse a los pacientes con este trastorno o síntoma, o relativas, lo que indica que el riesgo puede verse superado por los beneficios en algunos pacientes con este trastorno o síntoma. Colonografía por TAC Método para examinar el interior del colon tomando una serie de radiografías*, a partir de las cuales se toman imágenes bi- y tridimensionales del colon mediante el uso de un ordenador. Las imágenes pueden guardarse, cambiarse para obtener mejores ángulos de visión y revisarse después
+
+
+
+--- RETRIEVED #5 ---
+
+Source: guia-cancer-colorrectal.pdf | Page: 146
+
+El tiempo de evolución de la enfermedad, la extensión de la
+
+afectación a nivel del colon, la edad temprana de aparición
+
+y las complicaciones son factores que aumentan el riesgo de
+
+que la persona desarrolle cáncer de colon.
+
+- Historia familiar:
+
+Aproximadamente, un 80% de las personas que padecen
+
+cáncer colorrectal no poseen evidencia de alteraciones
+
+genéticas, en el 20% restante se puede apreciar una historia
+
+familiar que sugiere la posibilidad de alguna alteración
+
+genética y tan solo entre un 3 y un 5% se trata de síndro-
+
+mes familiares hereditarios conocidos.
+
+Cuando existe la sospecha de una alteración familiar, el pri-
+
+mer paso, es revisar cuidadosamente la historia de dicha
+
+familia para determinar con exactitud una serie de datos
+
+compatibles con una enfermedad hereditaria, como pueden
+
+
+
+--- RETRIEVED #6 ---
+
+Source: GUÍA_TOXICIDAD_QUIMIOTERAPIA.pdf | Page: 7
+
+Tratamiento de los trastornos cognitivos  ................................................ 44
+
+  Consejos para los pacientes  ................................................................... 45
+
+ 23. TRASTORNOS DEL SUEÑO  .................................................................. 45
+
+  Tratamiento de las alteraciones del sueño  .............................................. 46
+
+  Consejos para pacientes  ........................................................................ 46
+
+  Tratamiento farmacológico  .................................................................... 46
+
+ 24. TOXICIDAD TARDÍA  ............................................................................ 47
+
+ 25. SEGUNDAS NEOPLASIAS QUIMIOINDUCIDAS  ................................. 48
+
+
+
+RAG ANSWER:
+
+La función específica del colon ascendente y transverso consiste en absorber agua y electrolitos (sodio, potasio, etc.), mientras que la función del colon descendente y recto consiste en almacenar las materias fecales hasta su expulsión por el ano [Source: guia-cancer-colorrectal.pdf, Page: 8].
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+La función del colon ascendente y transverso es absorber agua y sales minerales de los residuos digeridos, preparándolos para su eliminación final. Estos segmentos del colon también ayudan en la formación de heces y en la absorción de vitaminas producidas por las bacterias que viven en el colon, como la vitamina K y algunas vitaminas del grupo B.
+
+
+
+En contraste, el colon descendente y el recto están más involucrados en la formación y almacenamiento de las heces hasta que se elimina el excremento del cuerpo. El colon descendente comienza en la parte inferior del abdomen y se extiende hacia la parte posterior del cuerpo, mientras que el recto es el segmento final del tráctico digestivo que conecta el colon descendente con el ano.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+El colon es una parte importante del tracto gastrointestinal y se divide en cuatro secciones principales: el colon ascendente, el colon transverso, el colon descendente y el recto. Cada sección tiene funciones específicas y desempeña un papel importante en el proceso de digestión y eliminación de residuos.
+
+
+
+1. **Colon Ascendente (Colon Ileo):**
+
+   - **Ubicación:** Comienza en el ciego y se extiende hacia arriba por la derecha del abdomen.
+
+   - **Función:** Principalmente se encarga de la absorción de agua y sales minerales. También es el lugar donde se forman las heces, que luego se mueven hacia el colon transverso.
+
+
+
+2. **Colon Transverso:**
+
+   - **Ubicación:** Se extiende horizontalmente desde el colon ascendente hasta el colon descendente.
+
+   - **Función:** Continúa la absorción de agua y sales minerales. Además, es un lugar donde pueden formarse pequeñas verrugas llamadas polipos, que pueden ser precursores de cáncer.
+
+
+
+3. **Colon Descendente (Colon Colónico):**
+
+   - **Ubicación:** Se extiende desde el colon transverso hacia abajo por la izquierda del abdomen.
+
+   - **Función:** Continúa la absorción de agua y sales minerales. También es el lugar donde se forman las heces antes de que se muevan hacia el recto.
+
+
+
+4. **Recto:**
+
+   - **Ubicación:** Es la última sección del colon, que se extiende desde el colon descendente hasta el ano.
+
+   - **Función:** Almacena las heces hasta que se elimina por el ano. También es el lugar donde se pueden formar polipos o tumores.
+
+
+
+En resumen, todas estas secciones del colon trabajan juntas para absorber agua y sales minerales, formar y almacenar las heces, y finalmente eliminarlas del cuerpo. Cada sección tiene un papel específico en este proceso, y su función es complementaria a las de las otras secciones.
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Qué es la sobrevivencia en el contexto del cáncer?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 42
+
+hable con su médico de familia o con su oncólogo  para que le deriven a un especialista para su tratamiento.
+
+El temor a la recidiva
+
+La preocupación de que el cáncer pueda volver 
+
+es normal y probablemente sea el más universal 
+
+de los efectos a largo plazo del cáncer. El miedo a 
+
+que se presente una recidiva puede elevarse de 
+
+forma drástica a medida que se efectúa la transición 
+
+del tratamiento activo a la recuperación. El temor 
+
+de que el cáncer vuelva una vez que se hayan 
+
+interrumpido los tratamientos y se haya dejado 
+
+el entorno de los cuidados sanitarios, así como
+
+
+
+--- RETRIEVED #2 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 1
+
+2
+
+La sobrevivencia
+
+La sobrevivencia 
+
+Una guía ESMO ECPC para pacientes en colaboración con la IPOS 
+
+Introducción
+
+La sobrevivencia es una experiencia única y continua, diferente para cada persona y para sus allegados. Una 
+
+de las claves de la sobrevivencia es recuperar, en la medida de lo posible, los aspectos más importantes de su 
+
+vida antes del cáncer y encontrar nuevos caminos para llevar una vida satisfactoria en el futuro. Este guía para 
+
+pacientes sobre la sobrevivencia ha sido preparada por la European Society for Medical Oncology (ESMO) y la 
+
+European Cancer Patient Coalition (ECPC) en colaboración con la International Psycho-Oncology Society (IPOS) 
+
+con el fin de ayudarle a usted y a las personas como usted en este importante momento de su vida.
+
+
+
+--- RETRIEVED #3 ---
+
+Source: GUÍA_TOXICIDAD_QUIMIOTERAPIA.pdf | Page: 54
+
+• Promover la constitución de registros de tumores a nivel estatal.
+
+• Hacer que el cáncer sea una prioridad en la agenda política sanitaria fo-
+
+mentando la representación de los pacientes con cáncer en los ámbitos de 
+
+decisión europeos, nacional, autonómico y local, tanto a nivel institucional 
+
+como en los planes de oncología.
+
+• Fomentar la formación multidisciplinar de los profesionales de la salud y el 
+
+trabajo en equipo.
+
+• Garantizar el respeto de los derechos de los pacientes con cáncer y sus fa-
+
+milias, promoviendo la Declaración de Barcelona de los derechos de los 
+
+pacientes del año 2003.
+
+• Fomentar legislaciones específi cas que adecúen la normativa laboral con el 
+
+hecho de padecer un cáncer o tener un familiar directo afectado por cáncer.
+
+
+
+--- RETRIEVED #4 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 19
+
+que intente hablar con los demás colegas, especialmente con aquellos con los que mantiene una relación 
+
+más estrecha. Puede que algunos empleadores y colegas no respondan bien. Sus reacciones pueden deberse 
+
+a su falta de familiaridad con el cáncer o a la competitividad presente en el ambiente laboral, pero debería 
+
+encontrar al menos cierta comprensión por parte de quienes le ofrezcan protección, apoyo y afecto.
+
+
+
+--- RETRIEVED #5 ---
+
+Source: guia-para-pacientes-sobrevivencia-2.pdf | Page: 3
+
+4
+
+La sobrevivencia
+
+Ahora saboreo cada 
+
+momento del día
+
+Es importante contar 
+
+con una buena fuente de 
+
+información sobre cómo 
+
+mejorar la salud
+
+Me preocupa que el 
+
+cáncer puede reaparecer 
+
+y quiero saber más
+
+Estoy disfrutando  
+
+la vida de nuevo
+
+Mi conocimiento,  
+
+mi poder
+
+Aprecio más a las 
+
+personas y las cosas que 
+
+son importantes para mí
+
+
+
+--- RETRIEVED #6 ---
+
+Source: ES___Dolor_Relacionado_con_el_Cáncer__Guía_para_Pacientes.pdf | Page: 3
+
+cáncer. Es importante que los pacientes informen a su médico o enfermero sobre su dolor, incluyendo 
+
+cualquier nuevo dolor que surja en zonas nuevas o desconocidas.
+
+• El dolor se evalúa rutinariamente como parte del cuidado del cáncer. Existen diferentes escalas de evaluación, 
+
+incluidas las escalas numéricas, que son ampliamente utilizadas. Es posible que se pida a los pacientes que 
+
+califiquen su dolor en una escala numérica (por ejemplo, de 0 a 10, con una puntuación de 0 para la ausencia 
+
+de dolor y de 10 para el dolor más intenso imaginable), después de lo cual se iniciará una estrategia adecuada 
+
+de alivio del dolor. Los pacientes deberán pedirles explicaciones a su médico o enfermero sobre la escala de
+
+
+
+RAG ANSWER:
+
+La sobrevivencia es una experiencia única y continua, diferente para cada persona y para sus allegados. Una de las claves de la sobrevivencia es recuperar, en la medida de lo posible, los aspectos más importantes de su vida antes del cáncer y encontrar nuevos caminos para llevar una vida satisfactoria en el futuro [Source: guia-para-pacientes-sobrevivencia-2.pdf, Page: 1].
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+La sobrevivencia en el contexto del cáncer se refiere a la probabilidad de que un paciente con cáncer viva durante un período de tiempo específico después de ser diagnosticado. Esta medida es crucial para evaluar el pronóstico y la eficacia del tratamiento del cáncer. La sobrevivencia puede ser medida de diferentes maneras, incluyendo la supervivencia a corto plazo (1 año), a mediano plazo (5 años) y a largo plazo (10 años o más). Estas tasas de supervivencia se utilizan para proporcionar una idea general de cómo el cáncer y sus tratamientos afectan a los pacientes.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+La sobrevivencia en el contexto del cáncer se refiere a la probabilidad de que un paciente con cáncer viva durante un período de tiempo determinado después de ser diagnosticado. Es una medida importante para evaluar el pronóstico y la eficacia del tratamiento del cáncer. Existen diferentes tipos de medidas de sobrevivencia, pero las más comunes son:
+
+
+
+1. **Sobrevivencia a 5 años**: Esta es la medida más comúnmente utilizada y se refiere a la probabilidad de que un paciente sobreviva al menos 5 años después del diagnóstico. Es una medida a largo plazo y se utiliza para comparar diferentes tipos de cáncer y diferentes tratamientos.
+
+
+
+2. **Sobrevivencia a 10 años**: Similar a la sobrevivencia a 5 años, pero se extiende hasta 10 años después del diagnóstico. Es menos comúnmente utilizada que la sobrevivencia a 5 años, pero puede ser relevante para algunos tipos de cáncer.
+
+
+
+3. **Sobrevivencia libre de enfermedad**: Se refiere a la probabilidad de que un paciente no tenga recurrencia del cáncer durante un período de tiempo determinado después del tratamiento.
+
+
+
+4. **Sobrevivencia global**: Esta es la probabilidad de que un paciente sobreviva durante un período de tiempo determinado, independientemente de si el cáncer ha regresado o no.
+
+
+
+Es importante tener en cuenta que la sobrevivencia se puede influir por muchos factores, incluyendo el tipo y la localización del cáncer, la etapa del cáncer al momento del diagnóstico, la edad y el estado de salud general del paciente, y la eficacia del tratamiento recibido.
+
+
+
+============================================================
+
+
+
+============================================================
+
+USER: ¿Por qué es importante el seguimiento a largo plazo en pacientes con melanoma?
+
+============================================================
+
+
+
+CHUNKS RETRIEVED:
+
+
+
+--- RETRIEVED #1 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 3
+
+3.5. Estadificación del melanoma .....................................................................38
+
+3.5.1. Estadios del melanoma ...................................................................42
+
+3.6. Tratamiento del melanoma ....................................................................... 45
+
+3.6.1. Tipos de tratamiento estándar del melanoma ...........................45
+
+
+
+--- RETRIEVED #2 ---
+
+Source: GUÍA_MELANOMA.pdf | Page: 65
+
+65
+
+MELANOMA/  MELANOMA OCULAR
+
+llama estadificación. es importante saber el estadio para poder 
+
+planificar el tratamiento.
+
+se pueden usar las siguientes pruebas en el proceso de estadificación:
+
+· e studio químico de la sangre: procedimiento en el que se 
+
+analiza una muestra de sangre para medir las concentraciones 
+
+de ciertas sustancias que los órganos y tejidos liberan en el 
+
+cuerpo. Una cantidad inusual (mayor o menor de lo normal) de 
+
+una sustancia puede ser signo de enfermedad en el órgano o 
+
+tejido que la produce.
+
+· Prueba de la función hepática: procedimiento en el que se 
+
+analiza una muestra de sangre para medir la cantidad de 
+
+ciertas sustancias que el hígado libera a la sangre. Una 
+
+cantidad mayor de lo normal de una sustancia puede ser
+
+
+
+--- RETRIEVED #3 ---
+
+Source: Guía-melanoma-cutáneo_VF2.pdf | Page: 3
+
+enfermedad. Por tanto, su 
+
+pronóstico está en relación 
+
+directa con la precocidad 
+
+del diagnóstico y la eficacia 
+
+del tratamiento. La gran 
+
+mayoría se curan si se 
+
+detectan a tiempo. 
+
+Información Básica 
+
+¿Es un tumor frecuente 
+
+el melanoma?
+
+La incidencia del MC 
+
+está aumentando de 
+
+forma alarmante en los 
+
+individuos de raza blanca 
+
+en todos los Registros 
+
+de Cáncer. En Europa es 
+
+el noveno en frecuencia, 
+
+diagnosticándose unos 
+
+200.000 casos al año. 
+
+En España, se llega a 
+
+unos 5.000 casos casos 
+
+al año (una incidencia 
+
+de 9 casos/100.000 
+
+habitantes/ año). Aunque 
+
+solo representa el 1,5-7% 
+
+de los cánceres de piel (el 
+
+primero en frecuencia es 
+
+el carcinoma basocelular, 
+
+seguido del carcinoma 
+
+espinocelular) es el 
+
+responsable del 65% de 
+
+las muertes por cáncer 
+
+cutáneo y supone el 2%
+
+
+
+--- RETRIEVED #4 ---
+
+Source: Guía-melanoma-cutáneo_VF2.pdf | Page: 18
+
+19
+
+Guía para pacientes con melanoma cutáneo
+
+© Academia Española de Dermatología y Venereología
+
+complementar el tratamiento 
+
+con fármacos sistémicos. 
+
+Esto es el tratamiento 
+
+adyuvante cuya finalidad es 
+
+disminuir la probabilidad de 
+
+que aparezcan metástasis en 
+
+el futuro.
+
+Cuando hay metástasis en 
+
+otros órganos el tratamiento 
+
+se decide de forma 
+
+individual según la situación 
+
+específica de la enfermedad 
+
+y del paciente. Así, se 
+
+puede utilizar la cirugía, 
+
+la electroquimioterapia, 
+
+la radioterapia, fármacos 
+
+sistémicos o cualquier 
+
+combinación de los mismos. 
+
+En la actualidad existe una 
+
+amplia variedad de fármacos 
+
+que se pueden utilizar 
+
+para el tratamiento de la 
+
+enfermedad metastásica o 
+
+en situaciones de riesgo alto 
+
+de desarrollarla. 
+
+Existen fármacos que se han
+
+
+
+--- RETRIEVED #5 ---
+
+Source: Guía-melanoma-cutáneo_VF2.pdf | Page: 4
+
+padecerlo sea mayor. 
+
+En primer lugar, como 
+
+factor externo, el más 
+
+importante es la cantidad 
+
+y la forma en la que se 
+
+ha expuesto la persona a 
+
+la radiación ultravioleta, 
+
+sea natural (sol) o artificial 
+
+(cabinas de bronceado). 
+
+Así, tanto la acumulación 
+
+de una gran cantidad de 
+
+radiación a lo largo de la 
+
+vida, como la exposición 
+
+intensa intermitente y en 
+
+particular cuando produce 
+
+una quemadura solar grave 
+
+(enrojecimiento y formación 
+
+de ampollas) aumentan 
+
+considerablemente el 
+
+riesgo de padecer un 
+
+melanoma. Se debe 
+
+recordar que el melanoma 
+
+puede aparecer muchos 
+
+años o décadas después 
+
+de haber padecido las 
+
+quemaduras.
+
+En segundo lugar, hay 
+
+algunas características 
+
+de la persona que la 
+
+hacen más susceptible 
+
+a que la exposición a la 
+
+radiación ultravioleta sea
+
+
+
+RAG ANSWER:
+
+No lo sé basándome en los documentos disponibles.
+
+
+
+----------------------------------------
+
+LLM + PROMPT ANSWER:
+
+El seguimiento a largo plazo en pacientes con melanoma es importante por varias razones. Primero, el melanoma puede ser una enfermedad crónica que requiere vigilancia continua para detectar posibles recidivas o metástasis tempranas. Segundo, el tratamiento inicial puede no ser suficiente para erradicar todas las células cancerosas, por lo que el seguimiento permite monitorear el estado del paciente y ajustar el tratamiento si es necesario. Tercero, el melanoma puede presentar recidivas en áreas distantes del cuerpo, por lo que el seguimiento regular es crucial para identificar estos eventos y tratarlos de manera oportuna. Cuarto, el seguimiento a largo plazo también ayuda a identificar posibles efectos secundarios a largo plazo de los tratamientos utilizados.
+
+
+
+----------------------------------------
+
+LLM ONLY ANSWER:
+
+El seguimiento a largo plazo en pacientes con melanoma es crucial por varias razones:
+
+
+
+1. **Monitoreo de Recurrencia**: El melanoma es un tipo de cáncer que tiene una alta tasa de recurrencia, especialmente en los primeros cinco años después del diagnóstico. Un seguimiento regular permite detectar cualquier signo de regreso del tumor lo antes posible, lo que puede mejorar significativamente las posibilidades de tratamiento.
+
+
+
+2. **Detección de Metástasis**: El melanoma puede extenderse a otros órganos, lo que se conoce como metástasis. Un seguimiento regular puede ayudar a detectar estas metástasis tempranamente, lo que es esencial para el manejo del cáncer.
+
+
+
+3. **Evaluación de la Eficacia del Tratamiento**: El seguimiento permite evaluar la eficacia del tratamiento que se está recibiendo. Si el tratamiento no está funcionando, se pueden hacer ajustes o cambios en el plan de tratamiento.
+
+
+
+4. **Prevención de Complicaciones**: El seguimiento también puede ayudar a prevenir complicaciones relacionadas con el tratamiento, como infecciones o problemas de piel.
+
+
+
+5. **Seguimiento de la Salud General**: El melanoma puede afectar la salud general de un individuo. Un seguimiento regular puede ayudar a detectar y tratar cualquier problema de salud que pueda surgir.
+
+
+
+6. **Estudio de Factores de Riesgo**: El seguimiento a largo plazo puede ayudar a los médicos a entender mejor los factores de riesgo que contribuyen al desarrollo y la progresión del melanoma, lo que puede llevar a mejoras en la prevención y tratamiento.
+
+
+
+7. **Soporte Psicológico**: El seguimiento a largo plazo también proporciona un apoyo psicológico a los pacientes y sus familias, ayudándolos a manejar el estrés y la ansiedad asociados con el melanoma.
+
+
+
+En resumen, el seguimiento a largo plazo es una parte esencial del manejo del melanoma, ya que ayuda a mejorar la supervivencia y la calidad de vida de los pacientes.
+
+
+
+============================================================
+
+
+
+
+
