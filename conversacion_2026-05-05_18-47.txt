@@ -1,0 +1,70 @@
+
+============================================================
+USER: Hola, me acaban de diagnosticar cancer de mama y quería saber cuáles son los síntomas.
+============================================================
+
+CHUNKS RETRIEVED:
+
+--- RETRIEVED #1 ---
+Source: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Page: 8
+9 Una guía ESMO para pacientes ¿Cuáles son los síntomas del cáncer de mama? Los síntomas del cáncer de mama incluyen: • Un bulto en el seno • Cambio en el tamaño o en la forma del seno • Hoyuelos en la piel de la mama o engrosamiento del tejido mamario • Un pezón invertido • Erupción en el pezón • Secreción del pezón • Hinchazón o un bulto en la axila • Dolor o molestia en el seno que no desaparece • Enrojecimiento de la piel • Engrosamiento de la piel Si experimenta cualquiera de estos síntomas, deberá acudir al médico. Sin embargo, es importante recordar que estos síntomas también pueden ser causados por otras afecciones. Ciertos síntomas pueden indicar la presencia de metástasis: por ejemplo, un bulto o hinchazón debajo de la axila, en la zona del esternón o de la clavícula pueden ser
+
+--- RETRIEVED #2 ---
+Source: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Page: 13
+14 Cáncer de mama ¿Cómo se diagnostica el cáncer de mama? El cáncer de mama se diagnostica generalmente por medio de exámenes clínicos, imaginología y biopsias . Examen clínico Su médico examinará sus mamas y ganglios linfáticos. También le preguntará sobre cualquier historia familiar de cáncer de mama y si ha llegado a la menopausia o no. Asimismo, es posible que tome una muestra de sangre para realizar un análisis de sangre de rutina. Si existe la sospecha de que usted puede tener un tumor de mama, su médico dispondrá la realización de una exploración por imágenes. Imaginología Las técnicas de imaginología utilizadas para los/as pacientes en los/as que se sospecha la presencia de cáncer de mama incluyen la mamografía , la ecografía y/o la resonancia magnética: • Mamografía : La
+
+--- RETRIEVED #3 ---
+Source: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Page: 8
+por estos síntomas, ya que no significan necesariamente que se tenga metástasis; sin embargo, debe comentarle cualquier preocupación a su médico. Deberá indicar a su médico cualquier cambio que note en sus senos, ya que puede ser un síntoma de cáncer de mama
+
+RAG ANSWER:
+Los síntomas del cáncer de mama pueden variar, pero algunos de los más comunes incluyen:
+
+- Un bulto en el seno
+- Cambio en el tamaño o en la forma del seno
+- Hoyuelos en la piel de la mama o engrosamiento del tejido mamario
+- Un pezón invertido
+- Erupción en el pezón
+- Secreción del pezón
+- Hinchazón o un bulto en la axila
+- Dolor o molestia en el seno que no desaparece
+- Enrojecimiento de la piel
+- Engrosamiento de la piel
+
+Es importante señalar que estos síntomas también pueden ser causados por otras afecciones y no necesariamente indican cáncer de mama. Si experimenta cualquiera de estos síntomas, es recomendable acudir al médico para una evaluación adecuada. Además, ciertos síntomas pueden indicar la presencia de metástasis, como un bulto o hinchazón debajo de la axila, en la zona del esternón o de la clavícula, aunque estos síntomas no significan necesariamente que se tenga metástasis; sin embargo, debe comentarle cualquier preocupación a su médico.
+
+----------------------------------------
+LLM + PROMPT ANSWER:
+Hola, lamento escuchar sobre tu diagnóstico. El cáncer de mama puede presentar varios síntomas, aunque no todos los casos presentan signos iniciales. Algunos de los síntomas más comunes incluyen:
+
+- Una masa o nodulo en el pecho, axila o en el cuello.
+- Cambios en la apariencia o textura de la piel del pecho, como hundimientos, arrugas o cambios en la textura.
+- Cambios en el tamaño o forma del pecho.
+- Cambios en el pezón, como hundimiento, cambios en la forma o sangrado.
+- Dolor en el pecho, aunque este no es un síntoma común.
+
+Es importante recordar que estos síntomas pueden ocurrir en personas que no tienen cáncer de mama. Sin embargo, si experimentas alguno de estos síntomas, es crucial que lo discutas con tu médico para que pueda realizar las pruebas necesarias y proporcionarte asesoramiento adecuado.
+
+Recuerda que el diagnóstico temprano es crucial para el tratamiento y la recuperación. Te recomiendo que sigas las recomendaciones de tu equipo médico y que no dudes en hacer preguntas sobre tu diagnóstico y el plan de tratamiento.
+
+----------------------------------------
+LLM ONLY ANSWER:
+Lo siento mucho por la noticia que estás recibiendo. Es importante que te informes de manera precisa y confiable sobre tu condición. Los síntomas del cáncer de mama pueden variar, pero algunos de los más comunes incluyen:
+
+1. **Nódulos o tumores en el pecho**: Generalmente son duros y no duelen. Pueden aparecer en un solo pecho o en ambos.
+
+2. **Cambio en el tamaño o forma del pecho**: Un pecho puede parecer más grande o más pequeño que el otro, o puede haber cambios en la forma.
+
+3. **Cambio en la apariencia de la piel del pecho**: Puedes notar que la piel del pecho se ha vuelto textura de piel de naranja, se ha hundido o se ha vuelto asimétrica.
+
+4. **Cambio en la forma o la apariencia de los pezones**: Puedes notar que el pezón se ha vuelto hundido, se ha vuelto asimétrico o ha cambiado de dirección.
+
+5. **Dolor en el pecho**: Aunque el dolor no es un síntoma común del cáncer de mama, algunos pacientes lo experimentan.
+
+6. **Sangrado del pezón**: Si el pezón empieza a sangrar, especialmente si no hay herida visible, es importante que lo informes a tu médico.
+
+7. **Cambio en la piel del pezón**: Puedes notar que la piel del pezón se ha vuelto asimétrica, se ha hundido o se ha vuelto textura de piel de naranja.
+
+Es crucial que hables con tu médico sobre cualquier cambio que notes en tu cuerpo. Recuerda que estos síntomas no necesariamente significan cáncer, pero es importante que los evalúe un profesional de la salud. Además, es importante seguir el plan de tratamiento que tu equipo médico te haya recomendado.
+
+============================================================

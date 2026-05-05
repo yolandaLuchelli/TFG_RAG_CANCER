@@ -3,6 +3,7 @@ from dotenv import load_dotenv
 from pathlib import Path  
 from langchain_huggingface import HuggingFaceEndpoint, HuggingFaceEndpointEmbeddings, ChatHuggingFace
 from langchain_chroma import Chroma # Base de datos vectorial (persistente)
+from datetime import datetime
 
 load_dotenv()
 
@@ -15,7 +16,8 @@ PERSIST_DIR = str(BASE_DIR / "chroma_db")  # Ruta donde se guardará Chroma en d
 COLLECTION_NAME = "cancer_rag"  # Nombre de la colección dentro de Chroma
 RAG_PROMPT_PATH = BASE_DIR / "prompts" / "rag_prompt.txt" # Ruta al archivo de prompt que se usa para el RAG
 LLM_PROMPT_PATH = BASE_DIR / "prompts" / "no_rag_prompt.txt"
-LOG_PATH = BASE_DIR / "ragPruebaMejora3.txt"
+# Genera automáticamente un nombre de fichero único con la fecha y hora de inicio de la conversación
+LOG_PATH = BASE_DIR / f"conversacion_{datetime.now().strftime('%Y-%m-%d_%H-%M')}.txt"
 
 # Abre el archivo de prompt, lo lee (r->read) en formato UTF-8 y guarda el texto en PROMPT_TEMPLATE
 # f es el archivo abierto
@@ -93,8 +95,8 @@ def answer_with_rag(question: str, k: int = 8) -> str:
     # DEBUG: ver qué chunks se han recuperado
     
     for i, d in enumerate(retrieved_docs, 1):
-        print(f"\n--- RETRIEVED #{i} ---")
-        print("source:", Path(d.metadata.get("source","")).name, "page:", d.metadata.get("page"))
+        print(f"\n--- RECUPERADO #{i} ---")
+        print("Fuente:", Path(d.metadata.get("source","")).name, "Página:", d.metadata.get("page"))
         print(d.page_content)
 
     if not retrieved_docs:  # Si no recupera nada
@@ -144,16 +146,16 @@ def answer_with_llm_and_prompt(question: str) -> str:
 def chat_loop():
     """Bucle de chat por terminal: lee una pregunta, llama al RAG y muestra la respuesta."""
     
-    print("\n=== Cancer RAG Chat ===")  
-    print("Type 'exit' to quit.\n")  
+    print("=== Chat RAG sobre Cáncer ===")
+    print("Escribe 'salir' para terminar.") 
 
     while True:  
         
-        question = input("You: ").strip()  
+        question = input("Pregunta: ").strip()  
         # Lee la pregunta escrita por el usuario en la terminal
         # .strip() elimina espacios al inicio y final
 
-        if question.lower() in {"exit", "quit"}: # Si el usuario escribe "exit" o "quit"
+        if question.lower() in {"exit", "salir"}: # Si el usuario escribe "exit" o "quit"
             break  
 
         try:
@@ -166,47 +168,47 @@ def chat_loop():
             llm_prompt_answer = answer_with_llm_and_prompt(question)
             llm_answer = answer_with_llm(question)
             
-            print("\nRAG answer:")
+            print("\nRespuesta RAG:")
             print(rag_answer)
 
-            print("\nLLM + Prompt answer:")
+            print("\nRespuesta LLM + Prompt:")
             print(llm_prompt_answer)
 
-            print("\nLLM only answer:")
+            print("\nRespuesta LLM solo:")
             print(llm_answer)
 
             save_to_log("\n" + "=" * 60)
-            save_to_log(f"USER: {question}")
+            save_to_log(f"USUARIO: {question}")
             save_to_log("=" * 60)
 
-            save_to_log("\nCHUNKS RETRIEVED:")
+            save_to_log("\nCHUNKS RECUPERADOS:")
 
             for i, d in enumerate(retrieved_docs, 1):
                 source = Path(d.metadata.get("source", "")).name
                 page = d.metadata.get("page", "unknown")
 
-                save_to_log(f"\n--- RETRIEVED #{i} ---")
-                save_to_log(f"Source: {source} | Page: {page}")
+                save_to_log(f"\n--- RECUPERADO #{i} ---")
+                save_to_log(f"Fuente: {source} | Página: {page}")
                 save_to_log(d.page_content)
 
-            save_to_log("\nRAG ANSWER:")
+            save_to_log("\nRESPUESTA RAG:")
             save_to_log(rag_answer)
 
             save_to_log("\n" + "-" * 40)
 
-            save_to_log("LLM + PROMPT ANSWER:")
+            save_to_log("RESPUESTA LLM + PROMPT:")
             save_to_log(llm_prompt_answer)
 
             save_to_log("\n" + "-" * 40)
 
-            save_to_log("LLM ONLY ANSWER:")
+            save_to_log("RESPUESTA LLM SOLO:")
             save_to_log(llm_answer)
 
             save_to_log("\n" + "=" * 60)
 
         except Exception as e:
             # Si ocurre algún error (API caída, error de red, etc.)
-            print("[ERROR] Failed to answer:", repr(e))
+            print("[ERROR] No se pudo responder:", repr(e))
             # Se muestra el error pero el chat sigue funcionando
 
 
