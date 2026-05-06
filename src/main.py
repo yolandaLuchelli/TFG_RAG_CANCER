@@ -18,7 +18,11 @@ RAG_PROMPT_PATH = BASE_DIR / "prompts" / "rag_prompt.txt" # Ruta al archivo de p
 LLM_PROMPT_PATH = BASE_DIR / "prompts" / "no_rag_prompt.txt"
 # Genera automáticamente un nombre de fichero único con la fecha y hora de inicio de la conversación
 LOG_PATH = BASE_DIR / f"conversacion_{datetime.now().strftime('%Y-%m-%d_%H-%M')}.txt"
+EMOTIONAL_PROMPT_PATH = BASE_DIR / "prompts" / "emotional_detection_prompt.txt"
 
+with open(EMOTIONAL_PROMPT_PATH, "r", encoding="utf-8") as f:
+    EMOTIONAL_PROMPT_TEMPLATE = f.read()
+    
 # Abre el archivo de prompt, lo lee (r->read) en formato UTF-8 y guarda el texto en PROMPT_TEMPLATE
 # f es el archivo abierto
 with open(RAG_PROMPT_PATH, "r", encoding="utf-8") as f:
@@ -48,7 +52,24 @@ embeddings = HuggingFaceEndpointEmbeddings(
 def answer_with_rag(question: str, k: int = 8) -> str:
     """
     Responde una pregunta usando RAG clásico: retrieve top-k + prompt + LLM.
+    Si detecta riesgo emocional en la pregunta, devuelve un mensaje de apoyo
+    en lugar de buscar en los documentos.
     """
+    # Detección de riesgo emocional antes de ejecutar el RAG
+    prompt_deteccion = EMOTIONAL_PROMPT_TEMPLATE.format(question=question)
+    deteccion = chat_model.invoke(prompt_deteccion)
+    riesgo_emocional = "SI" in deteccion.content.upper()
+    
+    if riesgo_emocional:
+        # Si hay riesgo emocional, devolvemos un mensaje de apoyo y no ejecutamos el RAG
+        mensaje_apoyo = (
+            "Entiendo que no es fácil lo que estás viviendo. "
+            "Este asistente puede ayudarte con dudas médicas, pero para lo que "
+            "me estás contando, hablar con tu médico o un psicólogo especializado "
+            "en oncología será mucho más útil que cualquier cosa que yo pueda decirte."
+        )
+        return mensaje_apoyo, []
+
     vector_store = Chroma(  # Abre la base Chroma ya persistida
         persist_directory=PERSIST_DIR,  # Misma carpeta donde se guardó el índice
         embedding_function=embeddings,  # Misma función de embeddings (para la query)
@@ -57,6 +78,7 @@ def answer_with_rag(question: str, k: int = 8) -> str:
 
     #retrieved_docs = vector_store.similarity_search(question, k=k)  # Busca los k chunks más similares a la pregunta
     #retrieved_docs = vector_store.max_marginal_relevance_search(question, k=k, fetch_k=40) # Recupera k chunks relevantes usando MMR; primero busca fetch_k candidatos y luego elige los mejores k
+    # Busca los 12 chunks más similares a la pregunta, devolviendo también su puntuación
     results_with_scores = vector_store.similarity_search_with_score(question, k=12)
 
     if results_with_scores:
@@ -73,30 +95,13 @@ def answer_with_rag(question: str, k: int = 8) -> str:
     else:
         retrieved_docs = []  # si no hay resultados, lista vacía
 
-
-    """
-    for d in retrieved_docs:
-        text = d.page_content.strip()  # quitar espacios al inicio y final
-
-        if len(text) < 50:  # si el chunk es muy corto
-            continue        # lo ignoramos
-
-        # eliminar texto con muy pocas palabras únicas (portadas repetitivas)
-        words = text.split() # dividir el texto en palabras
-        if len(set(words)) < 10: # contar palabras únicas (set elimina repetidas)
-            continue # si hay muy pocas, probablemente es una portada → ignorar
-
-        filtered_docs.append(d)  # guardar chunk válido
-
-    retrieved_docs = filtered_docs  # reemplazar lista original por la filtrada
-    """
     # Validación de seguridad: solo nos quedamos con fragmentos que tengan algo de texto real
     retrieved_docs = [d for d in retrieved_docs if len(d.page_content.strip()) > 10]
     # DEBUG: ver qué chunks se han recuperado
     
     for i, d in enumerate(retrieved_docs, 1):
-        print(f"\n--- RECUPERADO #{i} ---")
-        print("Fuente:", Path(d.metadata.get("source","")).name, "Página:", d.metadata.get("page"))
+        print(f"\n--- RETRIEVED #{i} ---")
+        print("source:", Path(d.metadata.get("source","")).name, "page:", d.metadata.get("page"))
         print(d.page_content)
 
     if not retrieved_docs:  # Si no recupera nada

@@ -12,6 +12,7 @@ REGLAS ESTRICTAS:
 - Todas las respuestas DEBEN estar escritas íntegramente en español.
 - Si la respuesta no puede encontrarse en el contexto, responde exactamente:
 "No encuentro información específica sobre ese tema en mis guías actuales. Te recomiendo consultarlo con tu oncólogo o equipo médico de referencia."
+- Al final de tu respuesta, añade siempre una nota indicando que esta información no sustituye la consulta con el médico o equipo sanitario de referencia.
 
 Contexto:
 {context}
