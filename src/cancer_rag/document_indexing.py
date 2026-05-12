@@ -1,0 +1,94 @@
+import re
+import time
+from pathlib import Path
+from langchain_community.document_loaders import DirectoryLoader, PyPDFLoader
+from langchain_text_splitters import RecursiveCharacterTextSplitter
+from langchain_chroma import Chroma
+from cancer_rag.config import DATA_DIR, PERSIST_DIR, COLLECTION_NAME
+from cancer_rag.logging_utils import log_indexing
+
+def clean_text(text: str) -> str:
+    """Limpia el texto extraído de los PDFs."""
+    text = text.replace('-\n', '')                    # Une palabras cortadas al final de línea
+    text = re.sub(r'(?<!\n)\n(?!\n)', ' ', text)     # Une líneas del mismo párrafo
+    text = re.sub(r'\s+', ' ', text)                  # Elimina espacios extra
+    return text.strip()
+
+def load_pdf_documents() -> list:
+    """Carga todos los PDFs de la carpeta data/ y devuelve una lista de Documents."""
+    # Recorre todas las subcarpetas de data/ buscando PDFs
+    pdf_loader = DirectoryLoader(
+        str(DATA_DIR),
+        glob="**/*.pdf",      # ** significa que busca también en subcarpetas
+        loader_cls=PyPDFLoader
+    )
+    pdf_docs = pdf_loader.load()
+
+    # Limpia el texto y simplifica la ruta al nombre del archivo
+    for doc in pdf_docs:
+        doc.page_content = clean_text(doc.page_content)
+        full_path = doc.metadata.get("source", "")
+        doc.metadata["source"] = Path(full_path).name  # Guarda solo el nombre del PDF, no la ruta completa
+
+    msg = f"Se han cargado {len(pdf_docs)} documentos PDF desde: {DATA_DIR}"
+    print(f"[INFO] {msg}")
+    log_indexing(msg)  # Guarda el mensaje en indexing.log
+    return pdf_docs
+
+def split_into_chunks(docs: list) -> list:
+    """Divide los Documents en chunks más pequeños para el índice vectorial."""
+    splitter = RecursiveCharacterTextSplitter(
+        chunk_size=800,       # Tamaño máximo de cada chunk en caracteres
+        chunk_overlap=250,    # Solapamiento entre chunks para no perder contexto
+        add_start_index=True  # Guarda en metadata la posición del chunk en el texto original
+    )
+    chunks = splitter.split_documents(docs)
+
+    # Filtra chunks que son ruido (demasiado cortos, repetitivos o con puntos suspensivos)
+    def is_noise_chunk(text: str) -> bool:
+        text = text.strip()
+        if len(text) < 80:
+            return True
+        words = text.lower().split()
+        if len(set(words)) < 15:    # Muy pocas palabras únicas = contenido repetitivo
+            return True
+        if text.count('...') > 3 or text.count('....') > 2:  # Índices o tablas de contenido
+            return True
+        return False
+
+    chunks = [c for c in chunks if not is_noise_chunk(c.page_content)]
+
+    msg = f"Se han generado {len(chunks)} chunks."
+    print(f"[INFO] {msg}")
+    log_indexing(msg)  # Guarda el mensaje en indexing.log
+    return chunks
+
+def add_documents_to_chroma(chunks: list, embeddings):
+    """Añade chunks a ChromaDB en lotes de 20 para evitar errores de la API."""
+    vector_store = Chroma(
+        persist_directory=PERSIST_DIR,
+        embedding_function=embeddings,
+        collection_name=COLLECTION_NAME,
+    )
+
+    batch_size = 20
+    total_batches = (len(chunks) + batch_size - 1) // batch_size
+
+    for i in range(0, len(chunks), batch_size):
+        batch = chunks[i:i + batch_size]
+        batch_num = i // batch_size + 1
+        print(f"[INFO] Indexando lote {batch_num} / {total_batches}")
+
+        # Reintenta hasta 3 veces si falla la llamada a la API
+        for intento in range(3):
+            try:
+                vector_store.add_documents(batch)
+                log_indexing(f"Lote {batch_num}/{total_batches} completado correctamente.")
+                break
+            except Exception as e:
+                if intento < 2:
+                    print(f"[AVISO] Error en el lote, reintentando en 5s... ({e})")
+                    time.sleep(5)
+                else:
+                    log_indexing(f"Lote {batch_num}/{total_batches} fallido tras 3 intentos: {e}")
+                    raise
