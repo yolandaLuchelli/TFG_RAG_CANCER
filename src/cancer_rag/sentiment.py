@@ -1,8 +1,9 @@
 from cancer_rag.config import EMOTIONAL_PROMPT_PATH, ESCALATION_LOG
 from datetime import datetime
 
+#abre y lee el archivo
 with open(EMOTIONAL_PROMPT_PATH, "r", encoding="utf-8") as f:
-    EMOTIONAL_PROMPT_TEMPLATE = f.read()
+    EMOTIONAL_PROMPT_TEMPLATE = f.read() #lee todo el contenido del archivo de golpe y lo guarda como texto en EMOTIONAL_PROMPT_TEMPLATE.
 
 def detect_emotional_risk(question: str, chat_model) -> bool:
     """

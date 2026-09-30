@@ -1,7 +1,7 @@
 import sys
 from pathlib import Path
 
-# Añade la raíz del proyecto al path para poder importar cancer_rag
+# Añade la carpeta src/ a las rutas donde Python busca módulos, para poder importar cancer_rag
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from langchain_huggingface import HuggingFaceEndpointEmbeddings
@@ -9,7 +9,7 @@ from cancer_rag.config import HF_TOKEN, EMBEDDING_MODEL
 from cancer_rag.document_indexing import load_pdf_documents, split_into_chunks, add_documents_to_chroma
 from cancer_rag.logging_utils import log_indexing
 
-def build_or_update_chroma_index():
+def build_chroma_index():
     """Carga PDFs, los divide en chunks y los añade a ChromaDB."""
 
     # Inicializa el modelo de embeddings
@@ -18,7 +18,7 @@ def build_or_update_chroma_index():
         huggingfacehub_api_token=HF_TOKEN,
     )
 
-    docs = load_pdf_documents()
+    docs = load_pdf_documents() #Función de document_indexing.py para cargar los pdf
     if not docs:
         msg = "No se encontraron PDFs en /data. Añade PDFs y vuelve a ejecutar."
         print(f"[AVISO] {msg}")
@@ -33,4 +33,4 @@ def build_or_update_chroma_index():
     log_indexing(msg)
 
 if __name__ == "__main__":
-    build_or_update_chroma_index()
+    build_chroma_index()

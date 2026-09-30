@@ -1,0 +1,23 @@
+# Tema visual de Streamlit.
+# Streamlit lee este archivo solo al arrancar y aplica los colores y la
+# tipografía a toda la interfaz, sin necesidad de escribir CSS.
+
+[theme]
+# Color principal de la app: botones, bordes activos, enlaces, etc.
+# #0E7C86 = teal (azul aqua oscuro), el mismo color de fondo del logo.
+primaryColor = "#0E7C86"
+
+# Fondo de la página.
+# #F4FBFA = blanco con un toque aqua, más fresco que el blanco puro.
+backgroundColor = "#F4FBFA"
+
+# Fondo de la sidebar y de elementos secundarios (cajas, burbujas de chat...).
+# #D9F0EC = aqua muy claro, para distinguir la sidebar del fondo.
+secondaryBackgroundColor = "#D9F0EC"
+
+# Color del texto principal.
+# #16302E = verde azulado muy oscuro, más suave que el negro puro.
+textColor = "#16302E"
+
+# Tipografía. "sans serif" es más limpia y moderna, y se lee mejor en pantalla.
+font = "sans serif"

@@ -8,18 +8,18 @@ load_dotenv()
 BASE_DIR = Path(__file__).resolve().parents[2]  # Raíz del proyecto (TFG_RAG_CANCER/)
 
 DATA_DIR         = BASE_DIR / "data"
-PERSIST_DIR      = str(BASE_DIR / "chroma_db")
+PERSIST_DIR      = str(BASE_DIR / "chroma_db") #se convierte a str porque Chroma espera una cadena de texto, no un objeto Path
 PROMPTS_DIR      = BASE_DIR / "prompts"
 LOGS_DIR         = BASE_DIR / "logs"
 
 # ── ChromaDB ─────────────────────────────────────────────────
-COLLECTION_NAME  = "cancer_rag"
+COLLECTION_NAME  = "cancer_rag" #El nombre de la "tabla" dentro de la base de datos vectorial Chroma.
 
 # ── Modelos ──────────────────────────────────────────────────
 EMBEDDING_MODEL  = "sentence-transformers/paraphrase-multilingual-mpnet-base-v2"
 LLM_MODEL        = "Qwen/Qwen2.5-7B-Instruct"
-LLM_TEMPERATURE  = 0
-LLM_MAX_TOKENS   = 2048
+LLM_TEMPERATURE  = 0 #mas bajo = menos aleatorio el modelo
+LLM_MAX_TOKENS   = 2048 #longitud máxima de la respuesta generada.
 
 # ── Prompts ──────────────────────────────────────────────────
 RAG_PROMPT_PATH       = PROMPTS_DIR / "rag_prompt.txt"

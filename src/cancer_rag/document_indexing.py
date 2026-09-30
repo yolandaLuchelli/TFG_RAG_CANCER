@@ -3,7 +3,7 @@ import time
 from pathlib import Path
 from langchain_community.document_loaders import DirectoryLoader, PyPDFLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_chroma import Chroma
+from langchain_chroma import Chroma #base de datos vectorial donde se guardan los chunks convertidos en vectores.
 from cancer_rag.config import DATA_DIR, PERSIST_DIR, COLLECTION_NAME
 from cancer_rag.logging_utils import log_indexing
 
@@ -12,7 +12,7 @@ def clean_text(text: str) -> str:
     text = text.replace('-\n', '')                    # Une palabras cortadas al final de línea
     text = re.sub(r'(?<!\n)\n(?!\n)', ' ', text)     # Une líneas del mismo párrafo
     text = re.sub(r'\s+', ' ', text)                  # Elimina espacios extra
-    return text.strip()
+    return text.strip() #.strip(): quita espacios sobrantes al principio y al final.
 
 def load_pdf_documents() -> list:
     """Carga todos los PDFs de la carpeta data/ y devuelve una lista de Documents."""
@@ -22,7 +22,8 @@ def load_pdf_documents() -> list:
         glob="**/*.pdf",      # ** significa que busca también en subcarpetas
         loader_cls=PyPDFLoader
     )
-    pdf_docs = pdf_loader.load()
+    pdf_docs = pdf_loader.load() #.load(): ejecuta la búsqueda y devuelve una lista de objetos Document de LangChain. 
+    #Cada Document tiene dos partes: page_content (el texto) y metadata (diccionario con datos extra, como la ruta del archivo y el número de página).
 
     # Limpia el texto y simplifica la ruta al nombre del archivo
     for doc in pdf_docs:
@@ -56,7 +57,7 @@ def split_into_chunks(docs: list) -> list:
             return True
         return False
 
-    chunks = [c for c in chunks if not is_noise_chunk(c.page_content)]
+    chunks = [c for c in chunks if not is_noise_chunk(c.page_content)] # Crea una nueva lista quedándose solo con los chunks que no son ruido
 
     msg = f"Se han generado {len(chunks)} chunks."
     print(f"[INFO] {msg}")
@@ -69,20 +70,20 @@ def add_documents_to_chroma(chunks: list, embeddings):
         persist_directory=PERSIST_DIR,
         embedding_function=embeddings,
         collection_name=COLLECTION_NAME,
-    )
+    )# Abre (o crea si no existe) la base de datos vectorial en la carpeta chroma_db
 
-    batch_size = 20
-    total_batches = (len(chunks) + batch_size - 1) // batch_size
+    batch_size = 20 # Número de chunks por lote, para no mandar todo de golpe a la API
+    total_batches = (len(chunks) + batch_size - 1) // batch_size # Calcula cuántos lotes hacen falta en total, redondeando hacia arriba
 
-    for i in range(0, len(chunks), batch_size):
-        batch = chunks[i:i + batch_size]
+    for i in range(0, len(chunks), batch_size): # Recorre los chunks de 20 en 20
+        batch = chunks[i:i + batch_size] #coge el trozo desde la posición i hasta i+20 (sin incluir esta última)
         batch_num = i // batch_size + 1
         print(f"[INFO] Indexando lote {batch_num} / {total_batches}")
 
         # Reintenta hasta 3 veces si falla la llamada a la API
         for intento in range(3):
             try:
-                vector_store.add_documents(batch)
+                vector_store.add_documents(batch) # Convierte el lote en vectores y lo guarda en Chroma
                 log_indexing(f"Lote {batch_num}/{total_batches} completado correctamente.")
                 break
             except Exception as e:
@@ -90,5 +91,6 @@ def add_documents_to_chroma(chunks: list, embeddings):
                     print(f"[AVISO] Error en el lote, reintentando en 5s... ({e})")
                     time.sleep(5)
                 else:
+                    # registra el fallo y detiene el programa
                     log_indexing(f"Lote {batch_num}/{total_batches} fallido tras 3 intentos: {e}")
                     raise

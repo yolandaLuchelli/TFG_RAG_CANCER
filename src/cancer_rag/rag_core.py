@@ -20,7 +20,7 @@ def answer_with_rag(question: str, chat_model, embeddings, k: int = 8):
     # Primero comprueba si hay riesgo emocional antes de ejecutar el RAG
     if detect_emotional_risk(question, chat_model):
         log_escalation(question)  # Guarda el caso en escalation.log
-        return EMOTIONAL_SUPPORT_MESSAGE, []
+        return EMOTIONAL_SUPPORT_MESSAGE, [] # [] = no hay chunks recuperados, porque no se llegó a buscar en Chroma
 
     # Abre la base vectorial ya persistida en disco
     vector_store = Chroma(
