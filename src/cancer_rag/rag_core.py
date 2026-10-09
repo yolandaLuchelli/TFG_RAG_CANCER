@@ -54,7 +54,7 @@ def answer_with_rag(question: str, chat_model, embeddings, k: int = 8):
         print(d.page_content)
 
     if not retrieved_docs:
-        return "No lo sé basándome en los documentos disponibles.", []
+        return "No encuentro información específica sobre ese tema. Te recomiendo consultarlo con tu oncólogo o equipo médico de referencia.", []   
 
     # Construye el contexto uniendo todos los chunks con su fuente y página
     context_parts = []

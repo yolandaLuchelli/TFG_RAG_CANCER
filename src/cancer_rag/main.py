@@ -22,7 +22,7 @@ llm = HuggingFaceEndpoint(
 )
 
 # Crea un modelo de chat compatible con LangChain
-chat_model = ChatHuggingFace(llm=llm)
+chat_model = ChatHuggingFace(llm=llm, temperature=LLM_TEMPERATURE)
 
 # Inicializa el modelo de embeddings para buscar en ChromaDB
 embeddings = HuggingFaceEndpointEmbeddings(

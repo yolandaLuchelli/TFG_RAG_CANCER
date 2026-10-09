@@ -3383,3 +3383,60 @@ RESPUESTA LLM + PROMPT:
 RESPUESTA LLM SOLO:
 
 ============================================================
+
+============================================================
+[2026-10-09 10:24]
+USUARIO: cual es la prevalencia del cancer de colon en españa?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: Cancer de mama - SEOM_ Sociedad Española de Oncología Médica © 2019.pdf | Página: 1
+cáncer más frecuente en la mujer española. La estimación de nuevos casos de cáncer de mama en España para 2025 es de 37.682. Se calcula que 1 de cada 8 mujeres españolas tendrá un cáncer de mama en algún momento de su vida. Aunque la mortalidad por cáncer de mama ha descendido en los últimos años gracias a los programas de cribado y a la mejora de los tratamientos el cáncer de mama sigue siendo la primera causa de muerte por cáncer en España en las mujeres. En 2024 fallecieron 6518 personas por cáncer de mama en España.
+
+--- RECUPERADO #2 ---
+Fuente: guia-cancer-colorrectal.pdf | Página: 4
+IIIINNNNTTTTRRRROOOODDDDUUUUCCCCCCCCIIIIÓÓÓÓNNNN Porque sabemos que contar con información y recursos ayuda El cáncer colorrectal es el segundo tumor más frecuente en la población española. Los avances científicos y tecnológicos ofrecen a los pacientes tratamientos cada vez más efectivos y aunque las tasas de supervivencia son cada vez más elevadas, sólo en el año 2000 se han diagnosticado 19.000 casos nuevos, lo que supone un gran número de pacientes y familias afectadas por la enfermedad. Recibir un diagnóstico de cáncer conlleva un gran impacto emocional y supone una ruptura con la forma habitual de vida. De la noche a la mañana y en muchos casos sin previo aviso, nos vemos obligados a cambiar hábitos y costumbres, a renunciar a proyectos y a enfrentarnos a numerosas situaciones
+
+--- RECUPERADO #3 ---
+Fuente: guia-cancer-colorrectal.pdf | Página: 147
+5% de todos los tumores de colon y recto.A diferencia de la enfermedad anterior, en la mayoría de los pacientes no se observan pólipos. El Cáncer Colorrectal Hereditario no Polipósico es una enfermedad que se trasmite de forma autosómica dominante y está causada por la mutación o alteración de uno de los múltiples genes encargados de la reparación de los errores en los mismos. Existen otros síndromes familiares más raros, que suponen un pequeño porcentaje de cánceres colorrectales: Síndrome de Turcot.. Síndrome de Peutz-Jeghers. Poliposis Juvenil y síndrome de Cowden. 143 139-152 novena parte 7/10/04 19:45 Página 143
+
+--- RECUPERADO #4 ---
+Fuente: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Página: 6
+más común en Europa y el tercero del mundo. En 2012, se diagnosticó con cáncer colorrectal a unos 447 000 pacientes en Europa, aproximadamente el 13 % de todos los casos de cáncer de esta región. La mayoría de los cánceres colorrectales se sitúan en el colon, por lo tanto se denominan cáncer de colon, y constituyen el 9 % de todos los cánceres en Europa. Aproximadamente un tercio de los cánceres colorrectales se sitúa en el recto; estos se denominan cáncer de recto. El cáncer colorrectal es más frecuente en hombres que en mujeres. En Europa, alrededor de uno de cada 20 hombres y una de cada 35 mujeres presentará cáncer colorrectal en algún momento de su vida. En otras palabras: cada año, en Europa, unos 35 de cada cien mil hombres y unas 25 de cada cien mil mujeres reciben un diagnóstico
+
+--- RECUPERADO #5 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 3
+el 1,5-7% de los cánceres de piel (el primero en frecuencia es el carcinoma basocelular, seguido del carcinoma espinocelular) es el responsable del 65% de las muertes por cáncer cutáneo y supone el 2% de las muertes por cáncer. Melanoma cutáneo Guía elaborada por: Cristina Serrano Falcón Dermatóloga Granada
+
+--- RECUPERADO #6 ---
+Fuente: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Página: 6
+de uno de cada 20 hombres y una de cada 35 mujeres presentará cáncer colorrectal en algún momento de su vida. En otras palabras: cada año, en Europa, unos 35 de cada cien mil hombres y unas 25 de cada cien mil mujeres reciben un diagnóstico de cáncer colorrectal. En total, la frecuencia de cáncer colorrectal es mayor en las regiones más industrializadas y urbanizadas. La mayoría de los pacientes con cáncer colorrectal tiene más de 60 años en el momento del diagnóstico y es raro que aparezca en menores de 40 años.
+
+--- RECUPERADO #7 ---
+Fuente: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf | Página: 50
+presentan una probabilidad superior a la normal de aparición de cáncer colorrectal y otros tipos de cáncer, como el cáncer de endometrio*, con frecuencia antes de los 50 años de edad. También se denomina cáncer de colon hereditario sin poliposis y HNPCC. Síndrome de Peutz-Jeghers Trastorno genético en el que se forman pólipos* en el intestino y manchas oscuras en boca y dedos. Padecer este síndrome aumenta el riesgo de aparición de cáncer gastrointestinal y muchos otros tipos. También se denomina SPJ. Síndrome de Turcot Trastorno en el que las células del colon se convierten en anómalas y forman masas denominadas pólipos*. También se caracteriza por tumores del sistema nervioso. (Hierba de) San Juan Hypericum perforatum (Hierba de San Juan) es un conocido agente antidepresivo que también
+
+--- RECUPERADO #8 ---
+Fuente: manual_pacientes.pdf | Página: 14
+exploración, evitando su posterior degeneración y la necesidad de una cirugía abierta. La precisión y tolerancia de esta prueba junto a la frecuencia creciente del cáncer de colon ha conducido a su aprobación como método de cribado en la población sana mayor de 60 años. A pesar de que el tumor se hallaba situado a 7 cm. del ano, Josep no lleva un ano contranatura de por vida. La combinación de quimioterapia y radioterapia de la zona consigue excelentes resultados de curación salvaguardando el esfínter anal. Como en la mayoría de casos, el estudio cuidadoso de la pieza quirúrgica aporta una información que, junto a los datos ya conocidos previamente, sirven para elaborar un pronóstico que permite diseñar la estrategia terapéutica más adecuada para conseguir los mejores resultados posibles.
+
+RESPUESTA RAG:
+Según la información proporcionada en el contexto, la prevalencia del cáncer colorrectal en España es la siguiente:
+
+- Se estima que 1 de cada 20 hombres y 1 de cada 35 mujeres en España presentará cáncer colorrectal en algún momento de su vida [Fuente: guia-cancer-colorrectal.pdf, Página: 14].
+
+- En Europa, alrededor de uno de cada 20 hombres y una de cada 35 mujeres presentará cáncer colorrectal en algún momento de su vida [Fuente: ES _ Cáncer Colorrectal_ Guía para Pacientes.pdf, Página: 6].
+
+Estas cifras indican que el cáncer colorrectal es una enfermedad común en España, siendo más frecuente en hombres que en mujeres.
+
+----------------------------------------
+RESPUESTA LLM + PROMPT:
+
+
+----------------------------------------
+RESPUESTA LLM SOLO:
+
+============================================================

@@ -72,6 +72,18 @@ def add_documents_to_chroma(chunks: list, embeddings):
         collection_name=COLLECTION_NAME,
     )# Abre (o crea si no existe) la base de datos vectorial en la carpeta chroma_db
 
+    # Mira qué PDFs ya están en la base de datos
+    existing = vector_store.get(include=["metadatas"])
+    indexed_sources = {m.get("source") for m in existing["metadatas"]}
+
+    # Se queda solo con los chunks de los PDFs nuevos, para no duplicar
+    chunks = [c for c in chunks if c.metadata.get("source") not in indexed_sources]
+    if not chunks:
+        msg = "No hay PDFs nuevos. El índice ya estaba actualizado."
+        print(f"[INFO] {msg}")
+        log_indexing(msg)
+        return
+
     batch_size = 20 # Número de chunks por lote, para no mandar todo de golpe a la API
     total_batches = (len(chunks) + batch_size - 1) // batch_size # Calcula cuántos lotes hacen falta en total, redondeando hacia arriba
 

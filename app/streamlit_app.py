@@ -100,7 +100,7 @@ def load_models():
         max_new_tokens=LLM_MAX_TOKENS,
         huggingfacehub_api_token=HF_TOKEN,
     )
-    chat_model = ChatHuggingFace(llm=llm)
+    chat_model = ChatHuggingFace(llm=llm, temperature=LLM_TEMPERATURE)
 
     embeddings = HuggingFaceEndpointEmbeddings(
         repo_id=EMBEDDING_MODEL,
