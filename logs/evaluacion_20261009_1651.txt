@@ -1,0 +1,1307 @@
+Modelo: Qwen/Qwen2.5-7B-Instruct | Proveedor: featherless-ai
+
+============================================================
+PREGUNTA 1: ¿Qué porcentaje de las muertes por cáncer cutáneo corresponde al melanoma?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 3
+el 1,5-7% de los cánceres de piel (el primero en frecuencia es el carcinoma basocelular, seguido del carcinoma espinocelular) es el responsable del 65% de las muertes por cáncer cutáneo y supone el 2% de las muertes por cáncer. Melanoma cutáneo Guía elaborada por: Cristina Serrano Falcón Dermatóloga Granada
+
+RESPUESTA RAG:
+El melanoma cutáneo corresponde al 65% de las muertes por cáncer cutáneo. [Fuente: Guía-melanoma-cutáneo_VF2.pdf, Página: 3]
+
+RESPUESTA LLM + PROMPT:
+No encuentro información específica sobre ese tema. Te recomiendo consultarlo con tu oncólogo o equipo médico de referencia.
+
+RESPUESTA LLM SOLO:
+El melanoma es una de las principales causas de muerte por cáncer cutáneo, pero no representa el porcentaje más alto de todas las muertes por cáncer cutáneo. Según datos de la American Cancer Society, aproximadamente el 75% de las muertes por cáncer cutáneo se deben a cáncer de piel no melanoma (que incluye cáncer de cuero cabelludo y cáncer de escamas), mientras que el melanoma representa el resto, es decir, alrededor del 25%.
+
+Es importante tener en cuenta que estos porcentajes pueden variar ligeramente dependiendo de la fuente y el estudio específico, pero en general, el melanoma es menos común que el cáncer de piel no melanoma en términos de mortalidad.
+
+============================================================
+PREGUNTA 2: ¿Qué edad media tienen las mujeres al diagnóstico de melanoma en España?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 11
+12 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Lentigo malignomelanoma (LMM): Se localiza casi de forma exclusiva en la piel fotoexpuesta durante años, como cabeza y cuello en personas de edad avanzada. Su crecimiento es lento con una evolución algo más lenta, entre 5 y 50 años. Su apariencia es la de una mancha de color marrón claro u oscuro, con unos bordes irregulares y un crecimiento superficial muy lento que puede llegar a durar décadas. La aparición de un “bulto” o una zona más oscura suele indicar que ha comenzado el crecimiento en profundidad. (Fig. 3 y 4) Figura 3. Lentigo maligno melanoma en estadio inicial “in situ”. Figura 4. Melanoma invasor (nodular) sobre lentigo malingno.
+
+--- RECUPERADO #2 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 4
+5 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Esta cifra es estable a pesar del aumento de la incidencia, probablemente por un diagnostico precoz (lo más importante), y las mejoras en el tratamiento. En España afecta especialmente a mujeres, con una edad media al momento del diagnostico de 55 años, y de 57 en varones. ¿Cuáles son los factores de riesgo? Cualquier persona puede desarrollar un melanoma cutáneo. Sin embargo, existen algunas características que hacen que la probabilidad de padecerlo sea mayor. En primer lugar, como factor externo, el más importante es la cantidad y la forma en la que se ha expuesto la persona a la radiación ultravioleta, sea natural (sol) o artificial (cabinas de bronceado). Así, tanto la acumulación de una gran
+
+--- RECUPERADO #3 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 12
+Algunos autores consideran el Melanoma desmoplásico:, aunque es más una variedad histológica que clínica. Es poco frecuente. Predomina en personas de 60-70 años y en cuero cabelludo. Se caracteriza por su tendencia a la invasión perineural con altas tasas de recurrencia local. Además de en la piel pueden aparecen melanoma en las mucosas y a nivel ocular. El melanoma ocular es la segunda localización en frecuencia del melanoma (3,7% del total). Figura 5. Melanoma lentiginoso acral, afectando talón. Figura 6. Melanoma lentiginoso acral con afectación subungueal y falanges distales.
+
+--- RECUPERADO #4 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 88
+veces al año debido a la mayor posibilidad de presentar melanoma. Para las personas que tienen también antecedentes familiares de melanoma, los médicos pueden recomendar un examen más frecuente de la piel, cada 3 ó 6 meses. - ¿Qué es el melanoma? el melanoma es un tipo de cáncer de piel que empieza en los melanocitos. es potencialmente peligroso porque puede invadir los tejidos cercanos y diseminarse a otras partes del cuerpo, como a los pulmones, al hígado, a los huesos o al cerebro. Cuanto más pronto se
+
+--- RECUPERADO #5 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 19
+20 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología ¿Cuál va a ser el seguimiento? La conducta a seguir tras el diagnóstico depende del estadio. En casos de melanoma de bajo grado, son necesarias revisiones periódicas que incluyan la exploración física, y considerar la necesidad de pruebas de imagen y analítica. En melanomas de alto grado se realizarán pruebas de imagen cuya periodicidad se determina según el estadio. Una persona que ha tenido un melanoma tiene un mayor riesgo de padecer un segundo melanoma y otros cánceres cutáneos, por lo que la revisión periódica de sus lunares es necesaria. ¿Debo modificar mi vida tras un diagnóstico de melanoma? No, las recomendaciones son las mismas que se han comentado antes para la prevención. Es
+
+--- RECUPERADO #6 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 8
+9 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Prevención secundaria: es la dirigida a conseguir ues la dirigida a conseguir un diagnóstico precoz, y con ella se pretende disminuir la mortalidad debida a melanoma. La autoexploración se asocia a un diagnostico de melanoma en fase más tempranas. Para conseguir que esta medida sea eficaz, se debe hacer con una periodicidad mensual, debe incluir la totalidad de la piel (sin olvidar, por ejemplo, el cuero cabelludo, la zona genital, pligues cutáneos o las plantas de los pies), y es recomendable ayudarse de una fotografía inicial de todo el cuerpo para poder detectar lunares nuevos o cambios en lunares previos. Existen aplicaciones móviles que son útiles para ayudar a llevar a cabo esta exploración,
+
+--- RECUPERADO #7 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 95
+que, especialmente en los jóvenes, se evite el uso de lámparas solares y de camas de bronceado. e l riesgo de cáncer de piel aumenta notablemente con el uso de lámparas solares y camas de bronceado antes de los 30 años de edad. · a ntecedentes personales. l as personas que han tenido melanoma tienen un mayor riesgo de presentar otros melanomas. · antecedentes de familia. Quienes tienen dos o más familiares cercanos (madre, padre, hermana, hermano o hijo) con melanoma tienen una mayor posibilidad de presentar melanoma. en raros casos, los miembros de una familia presentarán un trastorno hereditario, como xerodermia pigmentosa, el cual hace que la piel sea sensible en extremo al sol y aumenta notablemente la posibilidad de presentar melanoma. · Piel que se quema con facilidad. l as personas
+
+--- RECUPERADO #8 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 10
+11 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Formas clínicas Melanoma de extensión superficial (MES): Es la forma más frecuente, con una localización preferente en la piel que se ha expuesto de forma ocasional al sol, como miembros inferiores de las mujeres y en la espalda de los hombres. Tiene un patrón de crecimiento primero horizontal (durante 1-5 años crece sólo a nivel intraepidérmico), seguido de una fase de crecimiento vertical que corresponde a la invasión de dermis e hipodermis. (Fig. 1) Melanoma nodular (MN): El segundo en frecuencia. Se localiza en cualquier zona de la superficie cutánea. Tiene un crecimiento desde el Figura 2. Dos ejemplos de melanoma nodular. Figura 1. Melanoma de extensión superficial en espalda. Figura 2 bis.
+
+RESPUESTA RAG:
+La edad media al momento del diagnóstico de melanoma en mujeres en España es de 55 años. [Fuente: Guía-melanoma-cutáneo_VF2.pdf, Página: 4]
+
+RESPUESTA LLM + PROMPT:
+No encuentro información específica sobre ese tema. Te recomiendo consultarlo con tu oncólogo o equipo médico de referencia.
+
+RESPUESTA LLM SOLO:
+Según los datos disponibles, la edad media de diagnóstico del melanoma en mujeres en España es similar a la de los hombres, y generalmente se sitúa alrededor de los 60 años. Sin embargo, es importante tener en cuenta que el melanoma puede diagnosticarse en cualquier edad, desde la adolescencia hasta la vejez.
+
+Es beneficioso recordar que el melanoma puede afectar a personas de todas las edades, y la prevención y la detección temprana son cruciales. La realización de autoexámenes de piel y la realización de exámenes de piel por profesionales de la salud pueden ayudar a detectar esta enfermedad en sus etapas iniciales.
+
+Para obtener información más precisa y actualizada, te recomendaría consultar fuentes oficiales de salud como el Instituto Nacional de Oncología de España o estudios recientes publicados en revistas médicas especializadas.
+
+============================================================
+PREGUNTA 3: ¿En España cuál es la edad media al diagnóstico del melanoma en mujeres?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 11
+12 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Lentigo malignomelanoma (LMM): Se localiza casi de forma exclusiva en la piel fotoexpuesta durante años, como cabeza y cuello en personas de edad avanzada. Su crecimiento es lento con una evolución algo más lenta, entre 5 y 50 años. Su apariencia es la de una mancha de color marrón claro u oscuro, con unos bordes irregulares y un crecimiento superficial muy lento que puede llegar a durar décadas. La aparición de un “bulto” o una zona más oscura suele indicar que ha comenzado el crecimiento en profundidad. (Fig. 3 y 4) Figura 3. Lentigo maligno melanoma en estadio inicial “in situ”. Figura 4. Melanoma invasor (nodular) sobre lentigo malingno.
+
+--- RECUPERADO #2 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 12
+Algunos autores consideran el Melanoma desmoplásico:, aunque es más una variedad histológica que clínica. Es poco frecuente. Predomina en personas de 60-70 años y en cuero cabelludo. Se caracteriza por su tendencia a la invasión perineural con altas tasas de recurrencia local. Además de en la piel pueden aparecen melanoma en las mucosas y a nivel ocular. El melanoma ocular es la segunda localización en frecuencia del melanoma (3,7% del total). Figura 5. Melanoma lentiginoso acral, afectando talón. Figura 6. Melanoma lentiginoso acral con afectación subungueal y falanges distales.
+
+--- RECUPERADO #3 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 88
+veces al año debido a la mayor posibilidad de presentar melanoma. Para las personas que tienen también antecedentes familiares de melanoma, los médicos pueden recomendar un examen más frecuente de la piel, cada 3 ó 6 meses. - ¿Qué es el melanoma? el melanoma es un tipo de cáncer de piel que empieza en los melanocitos. es potencialmente peligroso porque puede invadir los tejidos cercanos y diseminarse a otras partes del cuerpo, como a los pulmones, al hígado, a los huesos o al cerebro. Cuanto más pronto se
+
+--- RECUPERADO #4 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 4
+5 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Esta cifra es estable a pesar del aumento de la incidencia, probablemente por un diagnostico precoz (lo más importante), y las mejoras en el tratamiento. En España afecta especialmente a mujeres, con una edad media al momento del diagnostico de 55 años, y de 57 en varones. ¿Cuáles son los factores de riesgo? Cualquier persona puede desarrollar un melanoma cutáneo. Sin embargo, existen algunas características que hacen que la probabilidad de padecerlo sea mayor. En primer lugar, como factor externo, el más importante es la cantidad y la forma en la que se ha expuesto la persona a la radiación ultravioleta, sea natural (sol) o artificial (cabinas de bronceado). Así, tanto la acumulación de una gran
+
+--- RECUPERADO #5 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 10
+11 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Formas clínicas Melanoma de extensión superficial (MES): Es la forma más frecuente, con una localización preferente en la piel que se ha expuesto de forma ocasional al sol, como miembros inferiores de las mujeres y en la espalda de los hombres. Tiene un patrón de crecimiento primero horizontal (durante 1-5 años crece sólo a nivel intraepidérmico), seguido de una fase de crecimiento vertical que corresponde a la invasión de dermis e hipodermis. (Fig. 1) Melanoma nodular (MN): El segundo en frecuencia. Se localiza en cualquier zona de la superficie cutánea. Tiene un crecimiento desde el Figura 2. Dos ejemplos de melanoma nodular. Figura 1. Melanoma de extensión superficial en espalda. Figura 2 bis.
+
+--- RECUPERADO #6 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 19
+20 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología ¿Cuál va a ser el seguimiento? La conducta a seguir tras el diagnóstico depende del estadio. En casos de melanoma de bajo grado, son necesarias revisiones periódicas que incluyan la exploración física, y considerar la necesidad de pruebas de imagen y analítica. En melanomas de alto grado se realizarán pruebas de imagen cuya periodicidad se determina según el estadio. Una persona que ha tenido un melanoma tiene un mayor riesgo de padecer un segundo melanoma y otros cánceres cutáneos, por lo que la revisión periódica de sus lunares es necesaria. ¿Debo modificar mi vida tras un diagnóstico de melanoma? No, las recomendaciones son las mismas que se han comentado antes para la prevención. Es
+
+--- RECUPERADO #7 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 8
+9 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Prevención secundaria: es la dirigida a conseguir ues la dirigida a conseguir un diagnóstico precoz, y con ella se pretende disminuir la mortalidad debida a melanoma. La autoexploración se asocia a un diagnostico de melanoma en fase más tempranas. Para conseguir que esta medida sea eficaz, se debe hacer con una periodicidad mensual, debe incluir la totalidad de la piel (sin olvidar, por ejemplo, el cuero cabelludo, la zona genital, pligues cutáneos o las plantas de los pies), y es recomendable ayudarse de una fotografía inicial de todo el cuerpo para poder detectar lunares nuevos o cambios en lunares previos. Existen aplicaciones móviles que son útiles para ayudar a llevar a cabo esta exploración,
+
+--- RECUPERADO #8 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 95
+que, especialmente en los jóvenes, se evite el uso de lámparas solares y de camas de bronceado. e l riesgo de cáncer de piel aumenta notablemente con el uso de lámparas solares y camas de bronceado antes de los 30 años de edad. · a ntecedentes personales. l as personas que han tenido melanoma tienen un mayor riesgo de presentar otros melanomas. · antecedentes de familia. Quienes tienen dos o más familiares cercanos (madre, padre, hermana, hermano o hijo) con melanoma tienen una mayor posibilidad de presentar melanoma. en raros casos, los miembros de una familia presentarán un trastorno hereditario, como xerodermia pigmentosa, el cual hace que la piel sea sensible en extremo al sol y aumenta notablemente la posibilidad de presentar melanoma. · Piel que se quema con facilidad. l as personas
+
+RESPUESTA RAG:
+En España, la edad media al momento del diagnóstico de melanoma en mujeres es de 55 años. [Fuente: GUÍA_MELANOMA.pdf, Página: 8]
+
+RESPUESTA LLM + PROMPT:
+No encuentro información específica sobre ese tema. Te recomiendo consultarlo con tu oncólogo o equipo médico de referencia.
+
+RESPUESTA LLM SOLO:
+No tengo acceso a datos específicos sobre la edad media al diagnóstico del melanoma en mujeres en España en tiempo real. Los datos epidemiológicos pueden variar según el estudio y el año en que se realizó.
+
+Sin embargo, puedo proporcionarte información general basada en datos disponibles hasta hace poco:
+
+1. Según la Sociedad Española de Dermatología y Venereología (SEDV), el melanoma es más frecuente en mujeres que en hombres, especialmente en edades más avanzadas.
+
+2. En general, el melanoma se diagnostica con mayor frecuencia en personas mayores, aunque también puede afectar a personas más jóvenes.
+
+3. Un estudio publicado en 2019 en la revista "Cancer Epidemiology, Biomarkers & Prevention" sugiere que la edad media de diagnóstico del melanoma en España es alrededor de los 60-65 años.
+
+4. Es importante tener en cuenta que estos datos pueden variar según factores como la exposición al sol, el tipo de piel, y la genética.
+
+Para obtener datos más precisos y actualizados, te recomendaría consultar:
+
+- Estadísticas oficiales del Ministerio de Sanidad de España.
+- Estudios recientes publicados en revistas médicas especializadas.
+- Informes de la Sociedad Española de Dermatología y Venereología (SEDV).
+
+Si necesitas información más específica o actualizada, te sugeriría buscar datos recientes en estas fuentes.
+
+============================================================
+PREGUNTA 4: ¿Qué tipo de piel tiene mayor riesgo de desarrollar melanoma?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 95
+que, especialmente en los jóvenes, se evite el uso de lámparas solares y de camas de bronceado. e l riesgo de cáncer de piel aumenta notablemente con el uso de lámparas solares y camas de bronceado antes de los 30 años de edad. · a ntecedentes personales. l as personas que han tenido melanoma tienen un mayor riesgo de presentar otros melanomas. · antecedentes de familia. Quienes tienen dos o más familiares cercanos (madre, padre, hermana, hermano o hijo) con melanoma tienen una mayor posibilidad de presentar melanoma. en raros casos, los miembros de una familia presentarán un trastorno hereditario, como xerodermia pigmentosa, el cual hace que la piel sea sensible en extremo al sol y aumenta notablemente la posibilidad de presentar melanoma. · Piel que se quema con facilidad. l as personas
+
+--- RECUPERADO #2 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 84
+84 MELANOMA/ MELANOMA PREGUNTAS FRECUENTES f actores de riesgo del cáncer de piel melanoma: · Tener tez clara, como en los siguientes ejemplos: piel clara en la que salen pecas y se quema con facilidad, que no se broncea o se broncea mal. o jos azules, verdes o claros. Cabello rojo o rubio. · exponerse a la luz solar natural o artificial (como la de las camillas de bronceado) por mucho tiempo. · Tener antecedentes de muchas ampollas por quemaduras de sol, en especial durante la infancia o la adolescencia. · Tener varios lunares grandes o muchos lunares pequeños. · Tener antecedentes familiares de lunares no habituales (síndrome de nevo atípico). · Tener antecedentes personales o familiares de melanoma. · ser de raza blanca. - ¿Disminuye el riesgo de padecer melanoma el uso de protector
+
+--- RECUPERADO #3 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 94
+una quemadura grave por el sol con ampollas tienen una posibilidad mayor de melanoma. a unque las personas que se queman con facilidad tienen una mayor probabilidad de haber tenido quemaduras por el sol cuando eran niños, esas quemaduras en la edad adulta aumentan también la posibilidad de melanoma. · Tiempo de exposición al sol durante la vida. Cuanto mayor es la cantidad total de exposición al sol en el transcurso de la vida, mayor será la posibilidad de presentar melanoma. · Bronceado. aunque tener piel que se broncea bien reduce el riesgo de quemaduras del sol, aun las personas que se broncean bien sin quemaduras solares tienen una mayor posibilidad de presentar melanoma al exponerse al sol
+
+--- RECUPERADO #4 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 95
+de una familia presentarán un trastorno hereditario, como xerodermia pigmentosa, el cual hace que la piel sea sensible en extremo al sol y aumenta notablemente la posibilidad de presentar melanoma. · Piel que se quema con facilidad. l as personas de piel clara que se quema con facilidad al exponerse al sol,
+
+--- RECUPERADO #5 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 13
+de este pigmento produce el albinismo. l a melanina también es responsable por acumulación de la aparición de manchas, pecas, manchas del embarazo, manchas de la edad e incluso, con un crecimiento desmesurado, del melanoma o cáncer de piel. el espesor de la epidermis es, en general, muy delgado, aunque existen zonas con diferente grosor. así, mientras que en ciertas
+
+--- RECUPERADO #6 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 27
+27 MELANOMA/ LA PIEL Quemaduras l as quemaduras de piel requieren un estudio más amplio ya que los protocolos médicos consideran grandes quemados a los pacientes a partir de un 10% de piel afectada por quemaduras profundas y del 20% de superficiales, tanto unos como otros requerirían ingreso hospitalario en una unidad especial. Cáncer de piel Hay varios tipos de cáncer de piel: Melanoma: cáncer de piel que se forma en los melanocitos (células de la piel que producen pigmento). Carcinoma de células basales: cáncer de piel que se forma en la parte interior de la epidermis (la capa más externa de la piel). Carcinoma de células escamosas: cáncer de piel que se forma en las células escamosas (células planas que forman la superficie de la piel). Carcinoma neuroendocrino de la piel: cáncer de
+
+--- RECUPERADO #7 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 11
+12 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Lentigo malignomelanoma (LMM): Se localiza casi de forma exclusiva en la piel fotoexpuesta durante años, como cabeza y cuello en personas de edad avanzada. Su crecimiento es lento con una evolución algo más lenta, entre 5 y 50 años. Su apariencia es la de una mancha de color marrón claro u oscuro, con unos bordes irregulares y un crecimiento superficial muy lento que puede llegar a durar décadas. La aparición de un “bulto” o una zona más oscura suele indicar que ha comenzado el crecimiento en profundidad. (Fig. 3 y 4) Figura 3. Lentigo maligno melanoma en estadio inicial “in situ”. Figura 4. Melanoma invasor (nodular) sobre lentigo malingno.
+
+--- RECUPERADO #8 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 12
+Algunos autores consideran el Melanoma desmoplásico:, aunque es más una variedad histológica que clínica. Es poco frecuente. Predomina en personas de 60-70 años y en cuero cabelludo. Se caracteriza por su tendencia a la invasión perineural con altas tasas de recurrencia local. Además de en la piel pueden aparecen melanoma en las mucosas y a nivel ocular. El melanoma ocular es la segunda localización en frecuencia del melanoma (3,7% del total). Figura 5. Melanoma lentiginoso acral, afectando talón. Figura 6. Melanoma lentiginoso acral con afectación subungueal y falanges distales.
+
+RESPUESTA RAG:
+Las personas con piel clara que se queman con facilidad tienen un mayor riesgo de desarrollar melanoma. Esta piel, que a menudo produce pecas y no se broncea bien, es más susceptible a los daños por exposición al sol, lo que aumenta la posibilidad de desarrollar melanoma. [Fuente: GUÍA_MELANOMA.pdf, Página: 95]
+
+Además, el tener ojos azules, verdes o claros, y cabello rojo o rubio también aumenta el riesgo, ya que estas características están asociadas con una mayor concentración de melanina, que puede ser insuficiente para proteger la piel contra los daños del sol. [Fuente: GUÍA_MELANOMA.pdf, Página: 84]
+
+RESPUESTA LLM + PROMPT:
+No encuentro información específica sobre ese tema. Te recomiendo consultarlo con tu oncólogo o equipo médico de referencia.
+
+RESPUESTA LLM SOLO:
+El riesgo de desarrollar melanoma puede variar según varios factores, pero generalmente, las personas con piel clara, que tienden a broncearse con dificultad y que tienen una mayor cantidad de rayos UV en su piel, tienen un mayor riesgo. Aquí hay algunos detalles adicionales:
+
+1. **Piel clara**: Las personas con piel clara, ojos claros y cabello rubio o pelirrojo tienen un mayor riesgo de desarrollar melanoma.
+
+2. **Manchas solares**: Tener muchas manchas solares o pecas puede aumentar el riesgo.
+
+3. **Historial familiar**: Si un familiar cercano ha tenido melanoma, el riesgo es mayor.
+
+4. **Historial personal**: Si una persona ya ha tenido melanoma, el riesgo de desarrollar otro melanoma es mayor.
+
+5. **Exposición a la radiación UV**: La exposición prolongada a la radiación UV, tanto del sol como de las luces de bronceado, puede aumentar el riesgo.
+
+6. **Historial de quemaduras solares**: Tener quemaduras solares graves, especialmente en la infancia, puede aumentar el riesgo.
+
+7. **Número de nevus (manchas marrones)**: Tener un gran número de nevus puede aumentar el riesgo.
+
+8. **Déficit de melanina**: La melanina es la pigmentación que protege la piel de los daños del sol. Las personas con menos melanina tienen un mayor riesgo.
+
+Es importante practicar la prevención, como usar protector solar, evitar la exposición directa al sol durante las horas pico, y realizar revisiones de piel regulares para detectar cualquier cambio o mancha sospechosa.
+
+============================================================
+PREGUNTA 5: ¿Qué factores de riesgo para el melanoma incluyen características de la piel?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 84
+84 MELANOMA/ MELANOMA PREGUNTAS FRECUENTES f actores de riesgo del cáncer de piel melanoma: · Tener tez clara, como en los siguientes ejemplos: piel clara en la que salen pecas y se quema con facilidad, que no se broncea o se broncea mal. o jos azules, verdes o claros. Cabello rojo o rubio. · exponerse a la luz solar natural o artificial (como la de las camillas de bronceado) por mucho tiempo. · Tener antecedentes de muchas ampollas por quemaduras de sol, en especial durante la infancia o la adolescencia. · Tener varios lunares grandes o muchos lunares pequeños. · Tener antecedentes familiares de lunares no habituales (síndrome de nevo atípico). · Tener antecedentes personales o familiares de melanoma. · ser de raza blanca. - ¿Disminuye el riesgo de padecer melanoma el uso de protector
+
+--- RECUPERADO #2 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 34
+34 MELANOMA/ MELANOMA antecedentes de salud pueden afectar el riesgo de melanoma. Cualquier cosa que aumenta el riesgo de padecer de una enfermedad se llama factor de riesgo. Tener un factor de riesgo no significa que se va a padecer de cáncer; no tener factores de riesgo no significa que no se va a padecer de cáncer. Consulte con su médico si piensa que está en riesgo. l os factores de riesgo para el melanoma incluyen los siguientes aspectos: · Tener la piel de la cara con las siguientes características: · Piel de la cara clara que se pone pecosa y se quema fácilmente, no se broncea o se broncea mal. · Color de ojos azul, verde o de otro color claro. · Cabello pelirrojo o rubio. · estar expuesto a luz solar natural o a la luz solar artificial (como la de las cámaras de bronceado) durante
+
+--- RECUPERADO #3 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 94
+94 MELANOMA/ MELANOMA PREGUNTAS FRECUENTES - ¿Qué factores aumentan la posibilidad de presentar melanoma? l as personas que tienen los siguientes factores de riesgo tienen también una posibilidad mayor de presentar melanoma: · Tener un nevo displásico · Tener más de 50 lunares comunes · r ayos del sol. los rayos solares son una fuente de radiación ultravioleta, la cual causa daño a la piel que puede resultar en melanoma y en otros tipos de cáncer de piel. · Quemaduras graves por el sol con ampollas. l as personas que han presentado al menos una quemadura grave por el sol con ampollas tienen una posibilidad mayor de melanoma. a unque las personas que se queman con facilidad tienen una mayor probabilidad de haber tenido quemaduras por el sol cuando eran niños, esas quemaduras en la edad
+
+--- RECUPERADO #4 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 97
+97 MELANOMA/ MELANOMA: PREGUNTAS FRECUENTES exponerse al sol puede dañar la piel. la luz del sol causa daño por los rayos ultravioleta. además, el sol no es el único causante del cáncer de piel, existen otras causas y es por eso que el cáncer de piel se puede encontrar en lugares del cuerpo que nunca han estado expuestos al sol. - ¿Cómo puedo examinar mi piel? e piel a tiempo? · Consulte a su médico si ve algún cambio en su piel que no desaparece en el lapso de un mes. · e xamine la piel de toda la superficie de su cuerpo, incluida la boca. · o bserve si hay algún lunar nuevo o algún abultamiento nuevo en su piel. · examine si hay cambios en la apariencia de un bulto que ya lleva tiempo o de una cicatriz en la piel (especialmente una cicatriz de quemadura). · f íjese si hay alguna mancha
+
+--- RECUPERADO #5 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 13
+de este pigmento produce el albinismo. l a melanina también es responsable por acumulación de la aparición de manchas, pecas, manchas del embarazo, manchas de la edad e incluso, con un crecimiento desmesurado, del melanoma o cáncer de piel. el espesor de la epidermis es, en general, muy delgado, aunque existen zonas con diferente grosor. así, mientras que en ciertas
+
+--- RECUPERADO #6 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 4
+mayor. En primer lugar, como factor externo, el más importante es la cantidad y la forma en la que se ha expuesto la persona a la radiación ultravioleta, sea natural (sol) o artificial (cabinas de bronceado). Así, tanto la acumulación de una gran cantidad de radiación a lo largo de la vida, como la exposición intensa intermitente y en particular cuando produce una quemadura solar grave (enrojecimiento y formación de ampollas) aumentan considerablemente el riesgo de padecer un melanoma. Se debe recordar que el melanoma puede aparecer muchos años o décadas después de haber padecido las quemaduras. En segundo lugar, hay algunas características de la persona que la hacen más susceptible a que la exposición a la radiación ultravioleta sea más dañina como a) la pigmentación de la piel, que es
+
+--- RECUPERADO #7 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 95
+que, especialmente en los jóvenes, se evite el uso de lámparas solares y de camas de bronceado. e l riesgo de cáncer de piel aumenta notablemente con el uso de lámparas solares y camas de bronceado antes de los 30 años de edad. · a ntecedentes personales. l as personas que han tenido melanoma tienen un mayor riesgo de presentar otros melanomas. · antecedentes de familia. Quienes tienen dos o más familiares cercanos (madre, padre, hermana, hermano o hijo) con melanoma tienen una mayor posibilidad de presentar melanoma. en raros casos, los miembros de una familia presentarán un trastorno hereditario, como xerodermia pigmentosa, el cual hace que la piel sea sensible en extremo al sol y aumenta notablemente la posibilidad de presentar melanoma. · Piel que se quema con facilidad. l as personas
+
+--- RECUPERADO #8 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 7
+8 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Por lo tanto la protección solar es especialmente importante en aquellas personas que tienen un riesgo aumentado por sus condiciones personales ya sean genéticas o de exposición ambiental: - Fototipo bajo (Piel y pelo claros, pecas y lentigos abundantes, propensión a quemarse con el sol, y dificultad para broncearse) - Diagnóstico previo de nevus displásicos o atípicos, o nevus congénitos. - Antecedentes familiares o personales de melanoma. - Exposición solar aguda e intermitente frecuente. - Antecedente de quemaduras solares en la infancia ya que duplica el riesgo de melanoma en la edad adulta. “La piel tiene memoria”. - Uso habitual de cabinas de bronceado. Se ha demostrado que las personas que
+
+RESPUESTA RAG:
+Los factores de riesgo para el melanoma que incluyen características de la piel son:
+
+- Tener tez clara, como piel clara que salga pecas y se queme con facilidad, que no se broncea o se broncea mal [Fuente: GUÍA_MELANOMA.pdf, Página: 84].
+- Tener ojos de color azul, verde o de otro color claro [Fuente: GUÍA_MELANOMA.pdf, Página: 34].
+- Tener cabello rubio o pelirrojo [Fuente: GUÍA_MELANOMA.pdf, Página: 34].
+- Tener manchas o lunares grandes [Fuente: GUÍA_MELANOMA.pdf, Página: 94].
+- Tener antecedentes de muchas ampollas por quemaduras de sol, especialmente durante la infancia o la adolescencia [Fuente: GUÍA_MELANOMA.pdf, Página: 94].
+- Tener antecedentes familiares de lunares no habituales (síndrome de nevo atípico) [Fuente: GUÍA_MELANOMA.pdf, Página: 94].
+- Tener antecedentes personales o familiares de melanoma [Fuente: GUÍA_MELANOMA.pdf, Página: 94].
+- Tener piel que se queme con facilidad [Fuente: GUÍA_MELANOMA.pdf, Página: 95].
+
+Estas características pueden aumentar el riesgo de desarrollar melanoma.
+
+RESPUESTA LLM + PROMPT:
+Los factores de riesgo para el melanoma que incluyen características de la piel son:
+
+- Color de la piel: La piel clara y los tonos de piel pálidos tienen un mayor riesgo.
+- Número de nevus (nevus): Cuanto más nevus tenga una persona, mayor es el riesgo.
+- Tipos de nevus: Los nevus grandes, irregulares o con bordes borrosos pueden aumentar el riesgo.
+- Sensibilidad a la luz solar: La piel que tiende a quemarse fácilmente tiene un mayor riesgo.
+- Color de los ojos: Los ojos claros (blanco, verde o gris) pueden aumentar el riesgo.
+- Color del cabello: El cabello rubio o pelirrojo puede aumentar el riesgo.
+
+Estos factores pueden contribuir a un mayor riesgo de desarrollar melanoma.
+
+RESPUESTA LLM SOLO:
+Los factores de riesgo para el melanoma que incluyen características de la piel son varios y pueden aumentar la probabilidad de desarrollar esta enfermedad. Aquí te presento algunos de los más importantes:
+
+1. **Color de la piel**: La piel clara, que tiende a broncearse con dificultad, es un factor de riesgo. La piel morena o oscura tiene menos riesgo, aunque no es inmune al melanoma.
+
+2. **Piel sensible a la luz solar**: La piel que tiende a quemarse fácilmente, especialmente en la infancia, es un factor de riesgo. La piel que se quema y no se broncea es más susceptible a los daños solares.
+
+3. **Número de pecas o manchas en la piel**: Cuantas más pecas tenga una persona, mayor es el riesgo de desarrollar melanoma. Las pecas son pequeñas manchas de color marrón o café que pueden aparecer en cualquier parte del cuerpo.
+
+4. **Tamaño y número de manchas o pecas**: Las manchas o pecas grandes (mayor a 6 mm de diámetro) y numerosas manchas o pecas también aumentan el riesgo.
+
+5. **Histórico familiar de melanoma**: Si un familiar cercano (padre, madre, hermano, hermana) ha tenido melanoma, el riesgo de desarrollar esta enfermedad es mayor.
+
+6. **Historial personal de melanoma**: Si una persona ya ha tenido melanoma, tiene un mayor riesgo de desarrollar otro melanoma en el futuro.
+
+7. **Uso prolongado de medicamentos que aumentan la sensibilidad a la luz solar**: Algunos medicamentos pueden hacer que la piel sea más sensible a la luz solar, aumentando el riesgo de melanoma.
+
+8. **Exposición a la radiación UV**: La exposición prolongada a la radiación ultravioleta (UV) de la luz solar o de los rayos UV de las luces de bronceado puede dañar las células de la piel y aumentar el riesgo de melanoma.
+
+9. **Historial de quemaduras solares**: Las quemaduras solares graves, especialmente en la infancia, pueden aumentar el riesgo de melanoma.
+
+10. **Historial de enfermedades de la piel**: Algunas condiciones de la piel, como el acantosis nigricans (un cambio en la piel que se caracteriza por la hiperpigmentación y el enrojecimiento) o ciertos tipos de cáncer de piel, pueden aumentar el riesgo de melanoma.
+
+Es importante tener en cuenta que estos factores no garantizan que una persona desarrollará melanoma, pero sí aumentan la probabilidad. Si tienes preocupaciones sobre tu riesgo de melanoma, es recomendable consultar a un dermatólogo o a un profesional de la salud.
+
+============================================================
+PREGUNTA 6: ¿Por qué es importante el seguimiento a largo plazo en pacientes con melanoma?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 19
+20 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología ¿Cuál va a ser el seguimiento? La conducta a seguir tras el diagnóstico depende del estadio. En casos de melanoma de bajo grado, son necesarias revisiones periódicas que incluyan la exploración física, y considerar la necesidad de pruebas de imagen y analítica. En melanomas de alto grado se realizarán pruebas de imagen cuya periodicidad se determina según el estadio. Una persona que ha tenido un melanoma tiene un mayor riesgo de padecer un segundo melanoma y otros cánceres cutáneos, por lo que la revisión periódica de sus lunares es necesaria. ¿Debo modificar mi vida tras un diagnóstico de melanoma? No, las recomendaciones son las mismas que se han comentado antes para la prevención. Es
+
+--- RECUPERADO #2 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 88
+veces al año debido a la mayor posibilidad de presentar melanoma. Para las personas que tienen también antecedentes familiares de melanoma, los médicos pueden recomendar un examen más frecuente de la piel, cada 3 ó 6 meses. - ¿Qué es el melanoma? el melanoma es un tipo de cáncer de piel que empieza en los melanocitos. es potencialmente peligroso porque puede invadir los tejidos cercanos y diseminarse a otras partes del cuerpo, como a los pulmones, al hígado, a los huesos o al cerebro. Cuanto más pronto se
+
+--- RECUPERADO #3 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 52
+menudo responden a preguntas importantes y ayudan a avanzar en la investigación. l os pacientes pueden entrar a formar parte de los ensayos clínicos antes, durante o después de comenzar su tratamiento para el melanoma. algunos ensayos clínicos sólo incluyen a pacientes que todavía no han recibido tratamiento. otros ensayos prueban los tratamientos para los pacientes cuyo melanoma no responde al os tratamientos estándar. También hay ensayos clínicos que prueban nuevas maneras de impedir que el cáncer recidive (vuelva) o de reducir los efectos secundarios del tratamiento de cáncer. 3.7. OpciONEs DE trAtAMiENtO DEL MELANOMA pOr EstADiO 3.7 .1 Tratamiento del melanoma en estadio 0 (melanoma in situ) el tratamiento del estadio 0 es, por lo general, cirugía para extirpar el área de células
+
+--- RECUPERADO #4 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 19
+melanoma y otros cánceres cutáneos, por lo que la revisión periódica de sus lunares es necesaria. ¿Debo modificar mi vida tras un diagnóstico de melanoma? No, las recomendaciones son las mismas que se han comentado antes para la prevención. Es importante ser más riguroso en su cumplimiento y hacerlo extensivo a los familiares directos, puesto que tienen un riesgo aumentado de desarrollar un melanoma. Respecto al propio melanoma, conviene recordar que, como cualquier otro cáncer, puede dar metástasis y, aunque es más frecuente que lo haga durante los primeros 3-5 años, pueden presentarse en cualquier momento de la vida. Por ello, sí que será importante prestar atención a posibles molestias o síntomas, sobre todo cuando no puedan atribuirse a problemas comunes de salud, para consultarlo con
+
+--- RECUPERADO #5 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 78
+estándar. muchos de los tratamientos estándar actuales se basan en ensayos clínicos anteriores. l os pacientes que participan en un ensayo clínico pueden recibir el tratamiento estándar o estar entre los primeros en recibir el tratamiento nuevo. l os pacientes que participan en los ensayos clínicos también ayudan a mejorar la forma en que se tratará el melanoma ocular en el futuro. a unque los ensayos clínicos no conduzcan a tratamientos nuevos eficaces, a menudo responden a preguntas importantes y ayudan a avanzar en la investigación. algunos ensayos clínicos sólo incluyen a pacientes que todavía no han iniciado tratamiento. o tros ensayos prueban los tratamientos para los pacientes cuyo melanoma ocular no mejoró. También hay ensayos clínicos que prueban nuevas maneras de impedir que el
+
+--- RECUPERADO #6 ---
+Fuente: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up.pdf | Página: 14
+aware that family members have an increased melanoma risk [III, B]. /C15 Follow-up should comprise a multidisciplinary approach, including oncologists, dermatologists and other specialties, as required by each individual patient ’s prior therapy and needs [V, A]. /C15 During melanoma follow-up, patients should be clinically monitored with whole-body examinations, preferentially by a dermatologist, to detect relapse and to recognise additional skin tumours, especially secondary melanomas, as early as possible [III, B]. /C15 There is no consensus on the optimal follow-up schedule or the utility of imaging and blood tests for patients with resected melanoma; respective national guidelines should be consulted, with adjustment as required, considering available resources, particularly after 3
+
+--- RECUPERADO #7 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 51
+de terapia vírica oncolítica para eliminar más células cancerosas. 3.6.2 Ensayos clínicos en melanoma Para algunos pacientes, la mejor elección de tratamiento puede ser participar en un ensayo clínico. l os ensayos clínicos forman parte del proceso de investigación del cáncer. l os ensayos clínicos se llevan a cabo para determinar si los tratamientos
+
+--- RECUPERADO #8 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 17
+inexistente en los tumores pequeños. Por ello, solo se explora cuando existe un mínimo de riesgo. Así, se realizan pruebas de imagen con este propósito en los pacientes con melanomas que tienen más de 4 mm o si tienen 2 mm y están ulcerados, así como en los que presentan afectación ganglionar o cutánea regional. Las pruebas más comúnmente utilizadas son el PET/TAC y la resonancia magnética cerebral. ¿Qué tratamiento me van a recomendar? En prácticamente todos los casos, aunque el melanoma se haya extirpado con márgenes limpios, se realiza una ampliación de los márgenes cuya amplitud está relacionada con el espesor. El margen adicional de piel sana que se extirpa varía entre 0,5 cm para los melanomas in situ y 2 cm para los que tienen un espesor superior a 2 mm. En los melanomas de tipo
+
+RESPUESTA RAG:
+El seguimiento a largo plazo en pacientes con melanoma es importante por varias razones:
+
+1. **Riesgo de recurrencia**: Aunque el melanoma haya sido extirpado, existe un riesgo de que el cáncer pueda volver, especialmente durante los primeros 3-5 años después del diagnóstico [Fuente: Guía-melanoma-cutáneo_VF2.pdf, Página: 19].
+
+2. **Detectar nuevos melanomas**: Las personas que han tenido un melanoma tienen un mayor riesgo de desarrollar otro melanoma o otros cánceres cutáneos. Por lo tanto, es crucial realizar revisiones periódicas de los lunares para detectar cualquier cambio o nuevo tumor temprano [Fuente: Guía-melanoma-cutáneo_VF2.pdf, Página: 19].
+
+3. **Revisión multidisciplinaria**: El seguimiento debe incluir una evaluación completa por parte de oncólogos, dermatólogos y otros especialistas según las necesidades individuales del paciente [Fuente: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up.pdf, Página: 14].
+
+4. **Pruebas de imagen y analítica**: Dependiendo del estadio del melanoma, se pueden realizar pruebas de imagen como PET/TAC o resonancia magnética cerebral para detectar posibles metástasis [Fuente: Guía-melanoma-cutáneo_VF2.pdf, Página: 19].
+
+5. **Prevención de metástasis**: Aunque es menos común, el melanoma puede dar metástasis en cualquier momento de la vida, por lo que es importante estar atento a cualquier síntoma no explicado [Fuente: Guía-melanoma-cutáneo_VF2.pdf, Página: 19].
+
+En resumen, el seguimiento a largo plazo es fundamental para monitorear la salud del paciente, detectar temprano cualquier recurrencia o nuevo melanoma, y garantizar que se tomen medidas preventivas adecuadas.
+
+RESPUESTA LLM + PROMPT:
+El seguimiento a largo plazo en pacientes con melanoma es importante por varias razones:
+
+1. **Detectar recidivas tempranas**: El melanoma puede volver incluso después de varios años de tratamiento inicial. Un seguimiento regular ayuda a detectar cualquier signo de regreso del cáncer lo antes posible.
+
+2. **Monitorear la salud general**: El tratamiento del melanoma puede afectar el sistema inmunológico y otros órganos. Un seguimiento regular permite identificar y manejar cualquier efecto secundario a tiempo.
+
+3. **Evaluar la eficacia del tratamiento**: El seguimiento permite evaluar si el tratamiento actual está funcionando y si se necesitan ajustes o cambios en el plan de tratamiento.
+
+4. **Identificar síntomas nuevos**: Los pacientes pueden desarrollar síntomas nuevos que podrían indicar una recidiva o otro problema de salud. Un seguimiento regular ayuda a detectar estos síntomas temprano.
+
+5. **Planificación de la salud futura**: El seguimiento a largo plazo ayuda a planificar la salud futura del paciente, incluyendo la prevención de otros tipos de cáncer y el manejo de cualquier condición de salud existente.
+
+Este seguimiento es crucial para mejorar la calidad de vida y las posibilidades de supervivencia en pacientes con melanoma.
+
+RESPUESTA LLM SOLO:
+El seguimiento a largo plazo en pacientes con melanoma es crucial por varias razones:
+
+1. **Monitoreo de Recurrencia**: El melanoma es un tipo de cáncer que tiene una alta tasa de recurrencia. Incluso después de una cirugía exitosa, los pacientes pueden desarrollar metástasis (es decir, el cáncer puede propagarse a otros órganos o tejidos). Un seguimiento regular permite detectar cualquier signo de recurrencia lo más temprano posible, lo que puede mejorar significativamente las posibilidades de tratamiento.
+
+2. **Evaluación de Metástasis**: El melanoma puede propagarse a otros órganos, como el hígado, los pulmones o el cerebro. Un seguimiento a largo plazo permite evaluar la salud de estos órganos y detectar cualquier signo de metástasis.
+
+3. **Evaluación de la Efectividad del Tratamiento**: El seguimiento también ayuda a evaluar la efectividad del tratamiento. Si el tratamiento no está funcionando, se pueden hacer ajustes o cambios en el plan de tratamiento.
+
+4. **Prevención de Complicaciones**: El seguimiento a largo plazo también puede ayudar a prevenir complicaciones relacionadas con el tratamiento, como infecciones o problemas de salud secundarios.
+
+5. **Cuidado del Paciente**: El seguimiento a largo plazo también implica un cuidado continuo del paciente, lo que puede incluir la gestión de síntomas, el manejo de la ansiedad y el apoyo emocional.
+
+6. **Estudios de Investigación**: Los datos recopilados durante el seguimiento a largo plazo pueden ser útiles para los estudios de investigación y el desarrollo de nuevos tratamientos.
+
+En resumen, el seguimiento a largo plazo es esencial para garantizar que los pacientes con melanoma reciban el mejor cuidado posible y tengan la mejor posibilidad de supervivencia y calidad de vida.
+
+============================================================
+PREGUNTA 7: ¿Con qué frecuencia y cómo se recomienda hacer la autoexploración de la piel?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 8
+9 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Prevención secundaria: es la dirigida a conseguir ues la dirigida a conseguir un diagnóstico precoz, y con ella se pretende disminuir la mortalidad debida a melanoma. La autoexploración se asocia a un diagnostico de melanoma en fase más tempranas. Para conseguir que esta medida sea eficaz, se debe hacer con una periodicidad mensual, debe incluir la totalidad de la piel (sin olvidar, por ejemplo, el cuero cabelludo, la zona genital, pligues cutáneos o las plantas de los pies), y es recomendable ayudarse de una fotografía inicial de todo el cuerpo para poder detectar lunares nuevos o cambios en lunares previos. Existen aplicaciones móviles que son útiles para ayudar a llevar a cabo esta exploración,
+
+--- RECUPERADO #2 ---
+Fuente: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Página: 47
+para reducir la pérdida de cabello. • Informe a su médico si experimenta alguna quemadura o cambios en la piel en el sitio de la inyección, para que pueda decidir cómo manejarlos. Muchas extravasaciones causan daños muy leves, pero es posible que necesite ser tratado/a con un antídoto y aplicar compresas en el área durante unos días (Pérez Fidalgo et al. 2012). Continúa en la página siguiente
+
+--- RECUPERADO #3 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 6
+Para ello se debe actuar de forma coherente al tipo de piel que se tiene y al tipo de actividad que se pretende realizar. Por ejemplo, una persona que tiene una piel que se broncea fácilmente y no se quema con facilidad, no tiene necesidad de protegerse durante el invierno para periodos cortos (15-30 minutos). Sin embargo, una persona pelirroja o con muchos nevus debería protegerse durante todo el año y extremar las precauciones en el periodo estival. Para conseguir esto, se recomienda buscar la sombra, así como el uso de ropa, gorros, sombrillas, cremas protectoras (con factor de protección 50+) e, incluso, protección oral. Además, se recomienda encarecidamente abstenerse de utilizar cabinas de bronceado. En contra de creencias populares, no preparan la piel para el verano ni favorecen
+
+--- RECUPERADO #4 ---
+Fuente: guia-cancer-colorrectal.pdf | Página: 73
+un enrojecimiento de la piel (eritema), que puede resultarte ligeramente molesto. Según avanza la misma, esa área de la piel va adquiriendo una coloración más pigmentada y oscura, que desaparecerá en uno o dos meses tras finalizar la terapia. En algunas ocasiones, la radioterapia puede dar lugar a lesiones en la piel más severas, como úlceras, que requie- Aunque, lo más frecuente es que puedas mantener el nivel de actividad normal, en el caso de no ser así, te aconsejamos que descanses tras la sesión diaria, hasta que te sientas recuperado. - No realices esfuerzos o actividades intensas que puedan acrecentar esta sensación de cansancio. RECOMENDACIONESRECOMENDACIONES 64 060-080 tercera parteb 7/10/04 19:35 Página 64
+
+--- RECUPERADO #5 ---
+Fuente: manual_pacientes.pdf | Página: 38
+Muy importante • Si se lesiona la piel, limpie la lesión, aplique solución yodada y vigile si aparecen signos de infección en la zona (dolor, enrojecimiento…). • Si tiene zonas de hiperpigmentación en la piel, no utilice productos para inducir la descamación de la piel. Consejos para el cuidado de la piel • Higiene diaria. • Utilizar jabones neutros. • Hidratar la piel con Aloe vera o rosa de mosqueta. • Utilizar mascarillas faciales para su tipo de piel. • Protegerse de sol. Utilizar siempre protección solar. • No realizar peeling corporal ni facial. • La depilación debe hacerse con pinzas o maquinilla eléctrica. • No hacerse tatuajes ni piercing. • Beber agua, aproximadamente 1,5 litros al día. • Comer una dieta rica en verduras y frutas. 38 MANUAL PARA EL PACIENTE ONCOLÓGICO Y SU
+
+--- RECUPERADO #6 ---
+Fuente: GUÍA_TOXICIDAD_QUIMIOTERAPIA.pdf | Página: 21
+los 3-6 meses del cese de la quimioterapia. En ocasiones el nuevo cabello es de características diferentes. No existe ningún tratamiento efecto para prevenir la alopecia. Los gorros hipotérmicos que producen vasoconstricción superfi cial del cuero cabelludo han demostrado alguna efi cacia. Consejos para los pacientes • En general, se aconseja evitar el uso de tintes y secadores de pelo porque pueden favorecer la debilidad del folículo piloso. • Evitar la exposición solar.
+
+--- RECUPERADO #7 ---
+Fuente: guia-cancer-colorrectal.pdf | Página: 121
+barrera, o soluciones cicatrizantes (es importante esperar a que sequen antes de aplicar el adhesivo, para que pegue bien sobre la piel).Además es importante mantener una buena higiene diaria y secar bien la zona de la irritación. Estenosis: Es normal que durante los primeros meses tras la intervención, el diámetro de la colostomía disminuya ligeramente y se haga necesario adaptar el adhesivo de la bolsa. En este caso, las heces pasan sin dificultad a través de la colostomía, pero si el estrechamiento prosigue, puede llegar a impedir la expulsión de las 115 109-126 septima parte 7/10/04 19:44 Página 115
+
+--- RECUPERADO #8 ---
+Fuente: guia-cancer-colorrectal.pdf | Página: 68
+vez retirados, es aconsejable mantener una higiene similar a la del resto del cuerpo: lavado con agua y jabón. Es frecuente que la piel de la zona de la intervención tenga menos sensibilidad, eso es debido a que durante la misma es necesario cortar pequeñas ramas nerviosas. La sensibilidad se recupera lentamente a lo largo de los meses. La colostomía, desde el primer momento, requiere una serie de cuidados específicos, que serán realizados por la enfermera estomaterapéuta durante el ingreso hospitalario. Es aconsejable que durante ese periodo la enfermera te enseñe a realizar la higiene, cambio de bolsa y cuidado de la piel diario, de tal modo, que una vez en tu domicilio puedas llevar a cabo dicho cuidado sin problemas. Recuerda que para resolver cualquier duda que se te plantee, el
+
+RESPUESTA RAG:
+Se recomienda realizar la autoexploración de la piel con una periodicidad mensual para conseguir un diagnóstico de melanoma en una fase más temprana. Durante esta exploración, es importante incluir la totalidad de la piel, sin olvidar áreas como el cuero cabelludo, la zona genital, pliegues cutáneos o las plantas de los pies. Es recomendable ayudarse de una fotografía inicial de todo el cuerpo para poder detectar lunares nuevos o cambios en lunares previos. [Fuente: Guía-melanoma-cutáneo_VF2.pdf, Página: 8]
+
+RESPUESTA LLM + PROMPT:
+Se recomienda que los pacientes oncológicos realicen la autoexploración de la piel una vez al mes, preferiblemente después del baño cuando la piel esté suave y seca. Durante esta exploración, es importante revisar toda la superficie corporal, incluyendo las áreas que no son visibles, como la espalda y el pecho, utilizando un espejo si es necesario.
+
+Asegúrate de notar cualquier cambio en el tamaño, forma, color o textura de las manchas o tumores de la piel. También es importante observar si aparecen nuevas manchas o si las existentes se vuelven dolorosas, hinchadas o empiezan a escarbar.
+
+Si notas algún cambio o sospechas de algo inusual, comunícate con tu médico de inmediato.
+
+RESPUESTA LLM SOLO:
+La autoexploración de la piel es una práctica importante para detectar cambios o anomalías tempranas en la piel, lo que puede ser crucial para el diagnóstico y tratamiento de ciertos trastornos cutáneos, incluyendo el cáncer de piel. Aquí te proporciono algunas recomendaciones sobre cómo y con qué frecuencia se debe realizar:
+
+1. **Frecuencia**: Se recomienda hacer la autoexploración de la piel al menos una vez al mes. Es especialmente importante hacerlo después del baño, cuando la piel está más relajada y fácil de examinar.
+
+2. **Método de autoexploración**:
+   - **Inspección visual**: Observa tu piel en un espejo, asegurándote de que no te olvides de las áreas que son difíciles de ver, como la espalda, la parte posterior de las piernas, o la parte interna de los muslos.
+   - **Exploración táctil**: Toca tu piel con los dedos para detectar cualquier cambio en la textura, como nódulos, protuberancias, o áreas hinchadas.
+   - **Inspección de las uñas y el área alrededor de las uñas**: Asegúrate de inspeccionar las uñas y el área alrededor de las uñas para detectar cualquier cambio.
+   - **Inspección de las axilas, el pecho, y los senos**: Si eres mujer, es importante inspeccionar tus senos y axilas. Si eres hombre, también es importante inspeccionar tus senos y axilas.
+   - **Inspección de la cabeza y el cuello**: Asegúrate de inspeccionar tu cabeza, incluyendo el cuero cabelludo, y tu cuello.
+
+3. **Qué buscar**: Durante la autoexploración, busca cualquier cambio en la piel, como manchas, nódulos, protuberancias, o áreas hinchadas. También es importante estar atento a cualquier cambio en el tamaño, forma, color, o textura de las manchas o protuberancias existentes.
+
+4. **Documentación**: Es útil tomar notas o hacer fotos de cualquier mancha o protuberancia que note, para poder comparar cambios a lo largo del tiempo.
+
+5. **Consultas médicas**: Aunque la autoexploración es importante, también es crucial que visites a un dermatólogo regularmente para una evaluación profesional. Si notas cualquier cambio sospechoso, no dudes en consultar a un profesional de la salud.
+
+Recuerda que la autoexploración de la piel es una herramienta valiosa, pero no reemplaza la evaluación profesional. Si notas algo que te preocupa, no dudes en buscar atención médica.
+
+============================================================
+PREGUNTA 8: ¿Qué signos de alarma en un lunar pueden indicar un melanoma?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 9
+10 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología El signo de alarma más útil es la observación de un lunar nuevo o un cambio en uno previo que haga que la apariencia sea diferente a la del resto de lunares del cuerpo. Este es el signo del patito feo. Son, así mismo, signos de alarma en un “lunar” la asimetría, los bordes irregulares, tener varios colores, un tamaño superior a 6 mm, y el cambio en tamaño, forma, o síntomas como el sangrado, picor, o dolor (REGLA ABCDE).
+
+RESPUESTA RAG:
+Los signos de alarma en un lunar que pueden indicar un melanoma son:
+
+- Asimetría: una mitad del lunar no es igual a la otra.
+- Bordes irregulares: los bordes del lunar no son suaves y definidos.
+- Tener varios colores: el lunar presenta diferentes tonos de color.
+- Tamaño superior a 6 mm: el diámetro del lunar es mayor a 6 milímetros.
+- Cambios en tamaño, forma o en síntomas como sangrado, picazón o dolor.
+
+Estos signos se conocen como la regla ABCDE [Fuente: Guía-melanoma-cutáneo_VF2.pdf, Página: 9].
+
+RESPUESTA LLM + PROMPT:
+Los signos de alarma en un lunar que pueden indicar un melanoma incluyen:
+
+- Cambios en el tamaño, forma, color o textura del lunar.
+- Aparición de nuevos lunares.
+- Dolor, picazón o sangrado en el lunar.
+- Borde irregulare o bordeado por un anillo.
+
+Si observas estos cambios, es importante que consultes a tu médico para una evaluación.
+
+RESPUESTA LLM SOLO:
+Los signos de alarma en un lunar pueden ser indicativos de un melanoma, un tipo de cáncer de piel potencialmente grave. Es importante conocer estos signos y realizar revisiones regulares de la piel para detectar cualquier cambio. Aquí hay algunos de los signos de alarma:
+
+1. **Asimetría**: Si se divide el lunar por la mitad, las dos partes no son simétricas.
+
+2. **Borde irregulare**: El borde del lunar es asimétrico, borroso o irregular.
+
+3. **Color variado**: El lunar tiene varios colores, como marrón, negro, rojo, blanco o púrpura.
+
+4. **Diametro**: El diámetro del lunar es mayor que 6 milímetros (aproximadamente el tamaño de un cacahuate), aunque los melanomas pueden ser más pequeños.
+
+5. **Cambio**: Cualquier cambio en el tamaño, forma, color o sensación del lunar (como picazón, dolor, hinchazón o sangrado) puede ser un signo de alarma.
+
+Es importante recordar que no todos los melanomas cumplen con todos estos criterios, y que solo un dermatólogo puede hacer un diagnóstico definitivo. Si notas cualquier cambio en un lunar, es recomendable que lo evalúes con un profesional de la salud.
+
+============================================================
+PREGUNTA 9: ¿Qué medidas se recomiendan para prevenir el melanoma?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 6
+7 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología ¿Cómo puedo prevenir el melanoma? Hay dos tipos de prevención: Prevención primaria: es la que actúa antes de que se inicie la enfermedad, y con ella se pretende disminuir los casos nuevos de melanoma. Consiste en reducir todo lo posible la exposición a los factores ambientales que aumentan el riesgo. Dado que el principal factor ambiental es la radiación ultravioleta, la regla básica es evitar tanto la acumulación de radiación como las quemaduras solares. Para ello se debe actuar de forma coherente al tipo de piel que se tiene y al tipo de actividad que se pretende realizar. Por ejemplo, una persona que tiene una piel que se broncea fácilmente y no se quema con facilidad, no tiene necesidad de
+
+--- RECUPERADO #2 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 8
+9 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Prevención secundaria: es la dirigida a conseguir ues la dirigida a conseguir un diagnóstico precoz, y con ella se pretende disminuir la mortalidad debida a melanoma. La autoexploración se asocia a un diagnostico de melanoma en fase más tempranas. Para conseguir que esta medida sea eficaz, se debe hacer con una periodicidad mensual, debe incluir la totalidad de la piel (sin olvidar, por ejemplo, el cuero cabelludo, la zona genital, pligues cutáneos o las plantas de los pies), y es recomendable ayudarse de una fotografía inicial de todo el cuerpo para poder detectar lunares nuevos o cambios en lunares previos. Existen aplicaciones móviles que son útiles para ayudar a llevar a cabo esta exploración,
+
+--- RECUPERADO #3 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 84
+84 MELANOMA/ MELANOMA PREGUNTAS FRECUENTES f actores de riesgo del cáncer de piel melanoma: · Tener tez clara, como en los siguientes ejemplos: piel clara en la que salen pecas y se quema con facilidad, que no se broncea o se broncea mal. o jos azules, verdes o claros. Cabello rojo o rubio. · exponerse a la luz solar natural o artificial (como la de las camillas de bronceado) por mucho tiempo. · Tener antecedentes de muchas ampollas por quemaduras de sol, en especial durante la infancia o la adolescencia. · Tener varios lunares grandes o muchos lunares pequeños. · Tener antecedentes familiares de lunares no habituales (síndrome de nevo atípico). · Tener antecedentes personales o familiares de melanoma. · ser de raza blanca. - ¿Disminuye el riesgo de padecer melanoma el uso de protector
+
+--- RECUPERADO #4 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 18
+19 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología complementar el tratamiento con fármacos sistémicos. Esto es el tratamiento adyuvante cuya finalidad es disminuir la probabilidad de que aparezcan metástasis en el futuro. Cuando hay metástasis en otros órganos el tratamiento se decide de forma individual según la situación específica de la enfermedad y del paciente. Así, se puede utilizar la cirugía, la electroquimioterapia, la radioterapia, fármacos sistémicos o cualquier combinación de los mismos. En la actualidad existe una amplia variedad de fármacos que se pueden utilizar para el tratamiento de la enfermedad metastásica o en situaciones de riesgo alto de desarrollarla. Existen fármacos que se han desarrollado para bloquear el efecto que
+
+--- RECUPERADO #5 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 7
+8 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Por lo tanto la protección solar es especialmente importante en aquellas personas que tienen un riesgo aumentado por sus condiciones personales ya sean genéticas o de exposición ambiental: - Fototipo bajo (Piel y pelo claros, pecas y lentigos abundantes, propensión a quemarse con el sol, y dificultad para broncearse) - Diagnóstico previo de nevus displásicos o atípicos, o nevus congénitos. - Antecedentes familiares o personales de melanoma. - Exposición solar aguda e intermitente frecuente. - Antecedente de quemaduras solares en la infancia ya que duplica el riesgo de melanoma en la edad adulta. “La piel tiene memoria”. - Uso habitual de cabinas de bronceado. Se ha demostrado que las personas que
+
+RESPUESTA RAG:
+Para prevenir el melanoma se recomiendan las siguientes medidas:
+
+1. **Prevención primaria**: Se trata de acciones que se toman antes de que se inicie la enfermedad con el objetivo de disminuir los casos nuevos de melanoma. La regla básica es evitar la acumulación de radiación ultravioleta y las quemaduras solares. Esto implica actuar de forma coherente con el tipo de piel que se tiene y la actividad que se pretende realizar. Por ejemplo, una persona con piel que se broncea fácilmente y no se quema con facilidad no necesita tomar medidas adicionales para protegerse del sol.
+
+2. **Prevención secundaria**: Se centra en conseguir un diagnóstico precoz para disminuir la mortalidad debida a melanoma. Esto se logra mediante la autoexploración de la piel de forma mensual, incluyendo la totalidad del cuerpo (sin olvidar áreas como el cuero cabelludo, la zona genital, pliegues cutáneos o las plantas de los pies). Se recomienda hacer una fotografía inicial del cuerpo para poder detectar lunares nuevos o cambios en lunares previos. También existen aplicaciones móviles que pueden ayudar en este proceso.
+
+Estas medidas son fundamentales para reducir el riesgo de desarrollar melanoma.
+
+RESPUESTA LLM + PROMPT:
+Para prevenir el melanoma se recomiendan las siguientes medidas:
+
+1. Evitar la exposición directa al sol, especialmente durante las horas más intensas del día (de 10 a 16 horas).
+2. Usar protector solar con un factor de protección mínimo de 30 y reaplicarlo cada dos horas, o más seguido si se está nadando o sudando.
+3. Usar ropa que cubra el cuerpo y sombreros de ala ancha para protegerse del sol.
+4. Evitar bronceos intencionados y no usar lámparas de bronceado.
+5. Realizar autopistasos regulares para detectar cambios en las manchas cutáneas.
+6. Limitar el consumo de alcohol, ya que puede aumentar el riesgo de melanoma.
+7. Mantener una dieta equilibrada y rica en frutas y verduras.
+8. No fumar, ya que el tabaco puede aumentar el riesgo de melanoma.
+
+Estas medidas pueden ayudar a reducir el riesgo de desarrollar melanoma, pero no garantizan una protección total.
+
+RESPUESTA LLM SOLO:
+Para prevenir el melanoma, es importante adoptar una serie de medidas de protección y realizar revisiones regulares de la piel. Aquí te presento algunas recomendaciones:
+
+1. Evita la exposición directa al sol:
+   - Evita las horas más intensas del sol (generalmente de 10 a 16 horas).
+   - Usa sombrillas, sombreros y ropa de protección.
+   - Evita la exposición al sol en días nublados o en veranos de años anteriores.
+
+2. Usa protector solar:
+   - Aplica protector solar con factor de protección mínimo de 30.
+   - Reaplica cada 2 horas, especialmente si estás en agua o sudando.
+   - Usa productos que protejan contra UVA y UVB.
+
+3. Realiza autopesquisas de la piel:
+   - Examina tu piel regularmente buscando cambios en las manchas o en nuevas manchas.
+   - Presta atención a las reglas de "ABCDE" para detectar cambios sospechosos:
+     A: Asimetría
+     B: Borde irregulero
+     C: Color variado
+     D: Diámetro (mayor a 6 mm)
+     E: Evolución (cambio en el tamaño, forma, color o sensación)
+
+4. Protege a los niños:
+   - Evita que los niños se expongan al sol durante las horas más intensas.
+   - Usa ropa de protección y protector solar para ellos.
+
+5. Evita la exposición a rayos UV artificiales:
+   - Limita el uso de hornos de bronceado.
+   - Usa protector solar en estas instalaciones.
+
+6. Mantén una dieta saludable:
+   - Incluye alimentos ricos en antioxidantes y vitamina D.
+
+7. Evita el tabaco:
+   - El tabaco puede aumentar el riesgo de melanoma.
+
+8. Protege a las personas con riesgo aumentado:
+   - Las personas con piel clara, cabello rubio o pelirrojo, o con muchas manchas o pecas, deben ser más cuidadosas.
+
+9. Realiza revisiones regulares con un dermatólogo:
+   - Los dermatólogos pueden realizar revisiones más detalladas y detectar cambios tempranos.
+
+10. Evita quemas solares:
+    - Las quemas solares, incluso en la infancia, pueden aumentar el riesgo de melanoma.
+
+Adoptar estas medidas puede ayudar a reducir el riesgo de desarrollar melanoma, pero no garantiza una protección total. Si notas cambios en tu piel, es importante consultar a un profesional de la salud.
+
+============================================================
+PREGUNTA 10: ¿Cuál es la forma más frecuente de melanoma?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 30
+30 MELANOMA/ eL CÁNC e R De PI e L 2.2 tipOs DE cáNcEr DE piEL l os tipos más comunes son el carcinoma de células basales y el carcinoma de células escamosas, que son cánceres de piel no melanoma. l os cánceres de piel no melanoma se diseminan con muy poca frecuencia hasta otras partes del cuerpo. el melanoma es la forma menos frecuente de cáncer de piel. es más probable que invada los tejidos cercanos y se disemine hasta otras partes del cuerpo. l a queratosis actínica es una afección de la piel que algunas veces se convierte en carcinoma de células escamosas. tallo de pelo poro sudoríparo papila dérmica corpúsculo de Meissner vena arteria corpúsculo de Pacini glándula sudorípara vasos sanguíneos y lifáticos fibra nerviosa papila del pelo folículo piloso glándula sebácea músculo erector
+
+--- RECUPERADO #2 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 12
+Algunos autores consideran el Melanoma desmoplásico:, aunque es más una variedad histológica que clínica. Es poco frecuente. Predomina en personas de 60-70 años y en cuero cabelludo. Se caracteriza por su tendencia a la invasión perineural con altas tasas de recurrencia local. Además de en la piel pueden aparecen melanoma en las mucosas y a nivel ocular. El melanoma ocular es la segunda localización en frecuencia del melanoma (3,7% del total). Figura 5. Melanoma lentiginoso acral, afectando talón. Figura 6. Melanoma lentiginoso acral con afectación subungueal y falanges distales.
+
+--- RECUPERADO #3 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 10
+11 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Formas clínicas Melanoma de extensión superficial (MES): Es la forma más frecuente, con una localización preferente en la piel que se ha expuesto de forma ocasional al sol, como miembros inferiores de las mujeres y en la espalda de los hombres. Tiene un patrón de crecimiento primero horizontal (durante 1-5 años crece sólo a nivel intraepidérmico), seguido de una fase de crecimiento vertical que corresponde a la invasión de dermis e hipodermis. (Fig. 1) Melanoma nodular (MN): El segundo en frecuencia. Se localiza en cualquier zona de la superficie cutánea. Tiene un crecimiento desde el Figura 2. Dos ejemplos de melanoma nodular. Figura 1. Melanoma de extensión superficial en espalda. Figura 2 bis.
+
+--- RECUPERADO #4 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 33
+se puede presentar en las membranas mucosas (capas finas de tejido húmedo que recubre superficies como la de los labios). Cuando el melanoma se presenta en el ojo se llama melanoma ocular. El melanoma se puede presentar en cualquier lugar del cuerpo donde existan células pigmentarias (melanocitos). en los hombres, generalmente se encuentra en el tronco (el área del cuerpo entre los hombros y las caderas) o en la cabeza y el cuello. e n las mujeres, el melanoma se forma con mayor frecuencia en los brazos y las piernas. e l melanoma es más común en adultos pero, en algunos casos, se encuentra en niños y adolescentes. 3.1 fActOrEs DE riEsGO DE pADEcEr MELANOMA l os lunares inusuales, la exposición a la luz solar y los
+
+--- RECUPERADO #5 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 11
+12 Guía para pacientes con melanoma cutáneo © Academia Española de Dermatología y Venereología Lentigo malignomelanoma (LMM): Se localiza casi de forma exclusiva en la piel fotoexpuesta durante años, como cabeza y cuello en personas de edad avanzada. Su crecimiento es lento con una evolución algo más lenta, entre 5 y 50 años. Su apariencia es la de una mancha de color marrón claro u oscuro, con unos bordes irregulares y un crecimiento superficial muy lento que puede llegar a durar décadas. La aparición de un “bulto” o una zona más oscura suele indicar que ha comenzado el crecimiento en profundidad. (Fig. 3 y 4) Figura 3. Lentigo maligno melanoma en estadio inicial “in situ”. Figura 4. Melanoma invasor (nodular) sobre lentigo malingno.
+
+--- RECUPERADO #6 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 33
+33 MELANOMA/ MELANOMA 3. MELANOMA el melanoma es una enfermedad por la que se forman células malignas (cancerosas) en las células de la piel llamadas melanocitos (células que dan color a la piel). l os melanocitos se encuentran en la parte inferior de la epidermis. elaboran melanina, el pigmento que confiere a la piel su color natural. Cuando la piel se expone al sol, los melanocitos elaboran más pigmento, con lo cual la piel se broncea u oscurece. Cuando el melanoma comienza en la piel, la enfermedad se llama melanoma cutáneo. e l melanoma también se puede presentar en las membranas mucosas (capas finas de tejido húmedo que recubre superficies como la de los labios). Cuando el melanoma se presenta en el ojo se llama melanoma ocular. El melanoma se puede presentar en cualquier lugar del
+
+--- RECUPERADO #7 ---
+Fuente: GUÍA_MELANOMA.pdf | Página: 89
+89 MELANOMA/ MELANOMA: PREGUNTAS FRECUENTES detecta y se extirpa el melanoma, mayor será la probabilidad de que el tratamiento tenga éxito. la mayoría de los melanocitos están en la piel, y el melanoma puede ocurrir en cualquier superficie cutánea. Puede resultar de un lunar común o de un nevo displásico, y puede formarse también en una zona de piel normal aparente. además, el melanoma puede presentarse en el ojo, en el aparato digestivo y en otras regiones del cuerpo. Cuando el melanoma se presenta en los hombres, con frecuencia se encuentra en la cabeza, en el cuello o en la espalda. Cuando el melanoma se presenta en las mujeres, con frecuencia se encuentra en la espalda o en la parte inferior de las piernas. las personas de piel oscura tienen mucho menos probabilidad que las personas de
+
+--- RECUPERADO #8 ---
+Fuente: Guía-melanoma-cutáneo_VF2.pdf | Página: 10
+Melanoma nodular (MN): El segundo en frecuencia. Se localiza en cualquier zona de la superficie cutánea. Tiene un crecimiento desde el Figura 2. Dos ejemplos de melanoma nodular. Figura 1. Melanoma de extensión superficial en espalda. Figura 2 bis. principio en profundidad, invasor y agresivo con una evolución media de 6 a 18 meses. Se presenta como un pequeño abultamiento negro o rojo de crecimiento rápido y progresivo que en unas semanas o meses puede llegar a alcanzar un tamaño de varios centímetros. (Fig. 2 y 2 bis)
+
+RESPUESTA RAG:
+La forma más frecuente de melanoma es el melanoma de extensión superficial (MES). Este tipo de melanoma tiene una localización preferente en la piel que se ha expuesto de forma ocasional al sol, como los miembros inferiores en las mujeres y la espalda en los hombres. Tiene un patrón de crecimiento primero horizontal, durante 1 a 5 años creciendo sólo a nivel intraepidérmico, seguido de una fase de crecimiento vertical que corresponde a la invasión de dermis e hipodermis [Fuente: GUÍA_MELANOMA.pdf, Página: 30; Fuente: Guía-melanoma-cutáneo_VF2.pdf, Página: 10].
+
+RESPUESTA LLM + PROMPT:
+La forma más frecuente de melanoma es el melanoma cutáneo, que se desarrolla en las células pigmentadas de la piel llamadas melanocitos.
+
+RESPUESTA LLM SOLO:
+La forma más frecuente de melanoma es la melanoma cutáneo, que comienza en las células melanocitos de la piel. Estos melanocitos son las células responsables de producir melanina, la pigmentación de la piel. El melanoma cutáneo puede aparecer en áreas de piel que han sido expuestas al sol, pero también puede desarrollarse en áreas que no han sido expuestas al sol.
+
+Otras formas menos comunes de melanoma incluyen:
+
+1. Melanoma ocular: Afecta a las células melanocitos en el ojo.
+2. Melanoma mucoso: Afecta a las células melanocitos en las mucosas, como la cavidad nasal, el paladar, el esófago, el tracto genital o anorectal.
+3. Melanoma subungüíneo: Afecta a las células melanocitos debajo de las uñas.
+
+Sin embargo, cuando se habla de melanoma en términos generales, se refiere principalmente al melanoma cutáneo.
+
+============================================================
+PREGUNTA 11: ¿Cuál es la tasa de curación del cáncer de mama?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: Recomendaciones_Seguimiento_Mujeres_Supervivientes_Cancer_de_Mama.pdf | Página: 5
+6 El cáncer de mama es el tumor maligno más frecuente en la población femenina, con una tasa de curación que se sitúa por encima del 80%. El incremento progresivo de su incidencia, asociado al envejecimiento de la po blación y al efecto del cribado poblacional, junto al descenso de la cifras de mortalidad justifican la presencia de un mayor número de pacientes que son largas supervivientes (LSV) de cáncer de mama1. Las mujeres LSV de cáncer de mama, a menudo, tienen una vida condicionada por las secuelas o las morbilidades secundarias al tratamiento de la enfermedad y, a pesar de las altas tasas de curación, muchas de las pacientes no consiguen volver a disfrutar de la alta calidad de vida de las mujeres de nuestra sociedad. Las terapias administradas pueden dejar secuelas físicas,
+
+--- RECUPERADO #2 ---
+Fuente: PIIS0923753423051049.pdf | Página: 0
+Milan, Italy;46Breast Centre, Department of Obstetrics & Gynaecology and Comprehensive Cancer Centre Munich, LMU University Hospital, Munich, Germany Available online 13 December 2023 Key words: diagnosis, early breast cancer, follow-up, guideline, screening, treatment INCIDENCE AND EPIDEMIOLOGY Global estimates indicated 2.3 million new cases of breast cancer in 2020, contributing to nearly 12% of all new cancer cases, with 685 000 deaths in the same year . 1 Breast cancer detection has increased due to improvements in screening techniques. The mortality rate has decreased in recent years in Western populations, especially in younger age groups, 2,3 but breast cancer is still the leading cause of cancer-related deaths for women worldwide. Most early breast cancer (EBC) cases can be cured
+
+--- RECUPERADO #3 ---
+Fuente: PIIS0923753423051049.pdf | Página: 20
+after mastectomy and axillary surgery on 10-year recurrence and 20-year breast cancer mortality: meta-analysis of individual patient data for 8135 women in 22 randomised trials. Lancet. 2014;383(9935):2127-2135 . 32. Early Breast Cancer Trialists ’ Collaborative Group. Radiotherapy to regional nodes in early breast cancer: an individual patient data S. Loibl et al. Annals of Oncology Volume 35 - Issue 2 - 2024 https://doi.org/10.1016/j.annonc.2023.11.016 179
+
+--- RECUPERADO #4 ---
+Fuente: Recomendaciones_Seguimiento_Mujeres_Supervivientes_Cancer_de_Mama.pdf | Página: 8
+9 Recomendaciones para el seguimiento de las mujeres supervivientes de Cáncer de Mama B) FALLO OVÁRICO Y SÍNTOMAS RELACIONADOS CON LA MENOPAUSIA B1) REPERCUSIÓN EN LA FUNCIÓN REPRODUCTIVA • En los últimos años se ha incrementado el número de pacientes que no tienen cumplido su deseo genésico en el momento del diagnóstico del cáncer de mama. • Entre un 20% y el 80% de las mujeres pueden presentar una amenorrea secundaria a la quimioterapia y que ésta sea permanente. El riesgo depende del esquema administrado y de la edad en que la paciente reciba la quimioterapia. ACTITUD • Ofrecer métodos de preservación de la fertilidad antes del inicio del tratamiento a toda mujer joven con deseo genésico. • Remitir a la paciente a una Unidad de Reproducción antes de iniciar un tratamiento sistémico para
+
+--- RECUPERADO #5 ---
+Fuente: PIIS0923753423051049.pdf | Página: 20
+Cancer Res Treat . 2019;173(2):343-352 . 25. Early Breast Cancer Trialists ’ Collaborative Group (EBCTCG), Darby S, McGale P , Correa C, et al. Effect of radiotherapy after breastconserving surgery on 10-year recurrence and 15-year breast cancer death: meta-analysis of individual patient data for 10,801 women in 17 randomised trials. Lancet. 2011;378(9804):1707-1716. 26. Bartelink H, Maingon P , Poortmans P , et al. Whole-breast irradiation with or without a boost for patients treated with breast-conserving surgery for early breast cancer: 20-year follow-up of a randomised phase 3 trial. Lancet Oncol . 2015;16(1):47-56 . 27. Coles CE, Grif ﬁn CL, Kirby AM, et al. Partial-breast radiotherapy after breast conservation surgery for patients with early breast cancer (UK IMPORT LOW trial):
+
+--- RECUPERADO #6 ---
+Fuente: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Página: 24
+el riesgo de que el cáncer regrese. Si se ha sometido a una mastectomía con la extirpación exitosa de un cáncer no invasivo, no necesitará someterse a radioterapia (Cardoso et al. 2018 [en prensa]). Terapia sistémica Si su cáncer es RE-positivo y usted se ha sometido a una cirugía de conservación de la mama, por lo general será tratado/a con tamoxifeno o con un inhibidor de la aromatasa para reducir el riesgo de recidiva. Si su cáncer es RE-positivo y usted se ha sometido a una mastectomía , sólo se le tratará con tamoxifeno , un inhibidor de la aromatasa, si su médico cree que tiene un alto riesgo de desarrollar nuevos tumores (Cardoso et al. 2018[en prensa]).
+
+--- RECUPERADO #7 ---
+Fuente: guia-para-pacientes-sobrevivencia-2.pdf | Página: 50
+riesgos. Esta es la razón por la cual el seguimiento sistemático para la mayoría de los pacientes con cáncer de mama no incorpora tomografías computarizadas, gammagrafías óseas, biomarcadores ni otros estudios de diagnóstico por imágenes más allá de una mamografía anual. También explica por qué los intervalos de seguimiento son relativamente largos (se aconseja una consulta cada 6 meses). La detección precoz del cáncer primario es muy importante, ya que determina el estadio de la enfermedad. Cuanto más bajo sea el estadio de la enfermedad inicial, mejores serán las posibilidades de curación. Desafortunadamente, la mayoría de recidivas de cáncer son metastásicas. Las posibilidades de que se alcance una verdadera curación en este escenario son mucho menos frecuentes y las posibilidades de
+
+--- RECUPERADO #8 ---
+Fuente: ES-Cancer-de-Mama-Guia-para-Pacientes.pdf | Página: 9
+y una muerte por cáncer de mama cada 6 minutos. El cáncer de mama afecta sobre todo a las mujeres mayores, y la mayoría de las pacientes son mayores de 50 años en el momento del diagnóstico, aunque alrededor de 1 de cada 5 cánceres de mama se diagnostican antes de los 50 años. El cáncer de mama en los hombres es poco frecuente y representa alrededor del 1% de los casos de cáncer de mama. Las tasas de incidencia del cáncer de mama femenino varían mucho entre regiones, con las tasas de incidencia más altas en Europa Occidental y Estados Unidos, y las más bajas en África y Asia. La mayor incidencia del cáncer de mama en los países más desarrollados refleja la presencia de más factores de riesgo de cáncer de mama en estos países (Torre et al. 2016). Sin embargo, la incidencia del cáncer de
+
+RESPUESTA RAG:
+La tasa de curación del cáncer de mama se sitúa por encima del 80%, según las recomendaciones para el seguimiento de mujeres supervivientes de cáncer de mama [Fuente: Recomendaciones_Seguimiento_Mujeres_Supervivientes_Cancer_de_Mama.pdf, Página: 5].
+
+RESPUESTA LLM + PROMPT:
+No encuentro información específica sobre ese tema. Te recomiendo consultarlo con tu oncólogo o equipo médico de referencia.
+
+RESPUESTA LLM SOLO:
+La tasa de curación del cáncer de mama puede variar significativamente dependiendo de varios factores, como el tipo de cáncer, la etapa en la que se diagnostica, la edad y estado de salud del paciente, entre otros. Sin embargo, puedo proporcionar algunos datos generales:
+
+1. **Etapa del Cáncer**: La tasa de curación es generalmente más alta cuando el cáncer se detecta en etapas tempranas (etapas 0 y I). Según la American Cancer Society, la tasa de supervivencia a 5 años para el cáncer de mama en etapas 0 y I es del 99%.
+
+2. **Tipo de Cáncer**: El cáncer de mama puede ser de diferentes tipos, pero los más comunes son el cáncer de mama ductil y el cáncer de mama lobular. El cáncer de mama ductil generalmente tiene una mejor tasa de curación.
+
+3. **Tratamiento**: La eficacia del tratamiento también influye en la tasa de curación. Los tratamientos pueden incluir cirugía, radioterapia, quimioterapia, terapia hormonal y terapias dirigidas.
+
+4. **Edad y Estado de Salud**: La edad y el estado de salud general del paciente también pueden afectar la tasa de curación.
+
+Es importante destacar que estas tasas son promedio y no garantizan el resultado para cada individuo. Cada caso es único y es crucial trabajar con un equipo médico para entender las posibilidades específicas de curación y tratamiento para cada paciente.
+
+Si tienes más preguntas específicas o necesitas información más detallada sobre tu caso personal, te recomiendo consultar con un profesional de la salud.
+
+============================================================
+PREGUNTA 12: ¿Qué es el linfedema?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: manual_pacientes.pdf | Página: 42
+aparece una hinchazón del brazo: el linfedema. El linfedema es un edema o hinchazón crónico del brazo, por acumulación de líquido linfático. Muy importante • El límite físico lo pone usted. • Está contraindicado si hay enfermedad en los huesos. 42 MANUAL PARA EL PACIENTE ONCOLÓGICO Y SU FAMILIA
+
+--- RECUPERADO #2 ---
+Fuente: GuiaLinfedema_2018_INTERACTIVO.pdf | Página: 5
+de meses e incluso años. Existen dos tipos de linfedema en función de las causas que lo originan: • Primario: debido a alteraciones congénitas del sistema lin fático. • Secundario: producido por la interrupción o compresión de los vasos linfáticos como consecuencia de procesos tumo rales, infecciosos o de tratamientos como la cirugía o la ra dioterapia. SABER MÁS SABER MÁS
+
+--- RECUPERADO #3 ---
+Fuente: manual_pacientes.pdf | Página: 42
+importantes después de la mastectomía para prevenir el linfedema. ¿Qué es un linfedema? Por nuestro cuerpo circula la sangre a través de las venas y las arterias. Pero también circula otro líquido, la linfa, a través de los vasos y ganglios linfáticos, mucho más pequeños y apenas perceptibles. Cuando la sangre tiene dificultades para circular por las venas fácilmente aparecen las varices y la hinchazón de los tobillos. Igualmente, cuando el líquido linfático no puede circular bien (como ocurre después de operaciones de mastectomía radical) aparece una hinchazón del brazo: el linfedema. El linfedema es un edema o hinchazón crónico del brazo, por acumulación de líquido linfático. Muy importante • El límite físico lo pone usted. • Está contraindicado si hay enfermedad en los huesos. 42
+
+--- RECUPERADO #4 ---
+Fuente: GuiaLinfedema_2018_INTERACTIVO.pdf | Página: 5
+6 2. ¿Qué es el linfedema? ¿Quién tiene riesgo de presentarlo? El linfedema se produce por la acumulación excesiva de líquido debido a la incapacidad del sistema linfático de depurar y transportar la linfa; esto provoca un aumento de volumen en una zona del cuerpo. En general, el linfedema afecta a los brazos y las piernas en las personas que han recibido tratamiento para cáncer de mama, melanoma y cánce­ res genitourinarios (cáncer que afectan las vías urinarias, la vejiga, los riñones, la próstata, los testículos, etc.). Y con menor frecuencia en otras partes del cuerpo, por ejemplo la cabeza y el cuello. La posibilidad de aparición del linfedema dependerá del tratamiento quirúrgico (número de ganglios linfáticos extirpados) y oncológico (por ejemplo, radioterapia) que se haya recibido.
+
+--- RECUPERADO #5 ---
+Fuente: guia-para-pacientes-sobrevivencia-2.pdf | Página: 37
+linfático puede quedar bloqueado y acumularse, dando lugar a una inflamación del tejido (que recibe el nombre de linfedema). Los síntomas del linfedema periférico incluyen hinchazón de las extremidades, cambios en la piel, dolor y molestias en las extremidades, margen de movimiento limitado y edema sin fóvea. Dado que el tratamiento de los cánceres a menudo no sólo requiere el tratamiento del tumor local, sino también de las zonas de los ganglios linfáticos circundantes, estos pueden afectar al drenaje regional. El linfedema puede ser la consecuencia de una extirpación quirúrgica o de una irradiación regional. A veces, desafortunadamente, también puede ser una consecuencia de la diseminación linfática del cáncer. Por último, también puede ser causado por infecciones locales y por otras
+
+--- RECUPERADO #6 ---
+Fuente: guia-para-pacientes-sobrevivencia-2.pdf | Página: 37
+de una extirpación quirúrgica o de una irradiación regional. A veces, desafortunadamente, también puede ser una consecuencia de la diseminación linfática del cáncer. Por último, también puede ser causado por infecciones locales y por otras afecciones no cancerosas. El linfedema afecta principalmente a los brazos y las piernas, sobre todo en las personas tratadas por cáncer de mama o cáncer genitourinario. Sin embargo, otras partes del cuerpo también pueden verse afectadas por el linfedema, (a veces incluso la zona debajo de la barbilla o la cara), lo que dependerá, una vez más, de la naturaleza y el tratamiento del cáncer. La terapia multimodal del linfedema consiste en unas medidas generales, tales como la fisioterapia y la terapia de compresión. Es posible que tengan que administrarse
+
+--- RECUPERADO #7 ---
+Fuente: GuiaLinfedema_2018_INTERACTIVO.pdf | Página: 4
+producen anticuerpos, proteínas que combaten a los gérmenes e impiden que las infecciones se extiendan. El sistema linfático está formado por: • Linfa: líquido transparente que contiene linfocitos (glóbulos blancos) que combaten las infecciones y la formación de tu mores. La linfa también contiene agua, moléculas de proteína, sales, glucosa, urea y otras sustancias. • Vasos linfáticos: red de tubos delgados que recogen linfa de diferentes partes del cuerpo y la devuelven al torrente sanguíneo. • Ganglios linfáticos: estructuras pequeñas, en forma de judía (muy diversos en tamaño y en número) que filtran la linfa y al macenan los glóbulos blancos. El bazo, el timo, las amígdalas y la médula ósea también forman parte del sistema linfático. SABER MÁS
+
+--- RECUPERADO #8 ---
+Fuente: GuiaLinfedema_2018_INTERACTIVO.pdf | Página: 15
+con el traba­ jador social del hospital, del centro de salud o de la AECC. Algunos pacientes notan que el linfedema afecta a su calidad de vida y repercute en su estado de ánimo y sus relaciones sociales. Si éste es tu caso, puedes consultar en la AECC con un psicólogo especializado en psicooncología. Desde la AECC podemos informarte sobre la prevención y el tratamiento del linfedema. Consulta en nuestra web www.aecc.es o llama al teléfono de información gratuito Infocáncer 900 100 036. También puedes acudir a nuestra sede más cercana a tu domicilio. Llámanos y te informaremos.
+
+RESPUESTA RAG:
+El linfedema es un edema o hinchazón crónico del brazo, causado por la acumulación de líquido linfático. Este líquido, conocido como linfa, es transportado a través de los vasos y ganglios linfáticos, que forman parte del sistema linfático. Cuando este sistema tiene dificultades para funcionar correctamente, el líquido puede acumularse en los tejidos, causando hinchazón.
+
+El linfedema puede ser primario, debido a alteraciones congénitas del sistema linfático, o secundario, resultado de la interrupción o compresión de los vasos linfáticos, lo que puede ocurrir como consecuencia de procesos tumorales, infecciosos o de tratamientos como la cirugía o la radioterapia.
+
+El linfedema afecta principalmente a los brazos y las piernas, especialmente en personas tratadas por cáncer de mama o cáncer genitourinario, pero puede ocurrir en otras partes del cuerpo. Los síntomas incluyen hinchazón de las extremidades, cambios en la piel, dolor y molestias en las extremidades, y limitación del movimiento.
+
+Es importante que el paciente determine su propio límite físico y que el linfedema esté contraindicado si hay enfermedad en los huesos.
+
+[Fuente: manual_pacientes.pdf, Página: 42]
+[Fuente: GuiaLinfedema_2018_INTERACTIVO.pdf, Página: 5]
+
+RESPUESTA LLM + PROMPT:
+El linfedema es una condición en la que el líquido llamado linfa se acumula en los tejidos subcutáneos, causando hinchazón. Esto sucede cuando los vasos linfáticos no pueden eliminar adecuadamente el líquido. El linfedema puede ocurrir en cualquier parte del cuerpo, pero es más común en las extremidades inferiores y superiores. En pacientes oncológicos, el linfedema a menudo se desarrolla como un efecto secundario de la cirugía, la radioterapia o la quimioterapia, que pueden dañar los vasos linfáticos.
+
+RESPUESTA LLM SOLO:
+El linfedema es una condición en la que el líquido llamado líquido linfático se acumula en los tejidos subcutáneos, causando hinchazón. Este líquido normalmente se recicla de los tejidos y vuelve al sistema sanguíneo, pero en el linfedema, este proceso se ve interrumpido o disminuido, lo que resulta en la acumulación de líquido.
+
+El linfedema puede ocurrir en cualquier parte del cuerpo, pero es más común en las extremidades inferiores y superiores. A menudo se asocia con ciertos tipos de cáncer y su tratamiento, como la cirugía de mama o la quimioterapia, pero también puede ser el resultado de otras condiciones médicas, como la enfermedad de la valvula insuficiente de las venas, la inactividad prolongada, la obesidad, o ciertas infecciones.
+
+Los síntomas del linfedema pueden incluir hinchazón en una parte del cuerpo, piel que se siente pesada o rígida, dificultad para mover la parte afectada, y en casos avanzados, piel que se vuelve dura y se puede formar nódulos.
+
+El tratamiento del linfedema puede incluir técnicas de masaje linfático, ejercicios específicos, la aplicación de vendajes comprimidos, la terapia con ropa de compresión, y en algunos casos, la terapia con diureticos o incluso cirugía.
+
+============================================================
+PREGUNTA 13: ¿Qué síntomas puede tener una persona con linfedema?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: GuiaLinfedema_2018_INTERACTIVO.pdf | Página: 6
+7 3. Síntomas Las personas con linfedema en un brazo o una pierna pueden tener los siguientes síntomas: • Inflamación de una zona del brazo o la pierna. • Sensación de “pesadez”. • Debilidad o disminución de la movilidad. • Los anillos, los relojes o la ropa comienzan a apretar más de lo habitual. • Molestias o dolor. • Piel endurecida. • Apariencia de piel de naranja (hinchazón con pequeños hoyuelos). • Desaparición de venas y relieves óseos. Dado que habitualmente el aumento de volumen de la extremidad es gradual, es importante conocer y detectar los primeros síntomas y po­ der iniciar lo antes posible un tratamiento precoz del mismo mediante fisioterapia. Al disminuir la capacidad de eliminar la linfa, se incrementa el riesgo de infección (linfangitis). Los síntomas de la infección son
+
+--- RECUPERADO #2 ---
+Fuente: guia-para-pacientes-sobrevivencia-2.pdf | Página: 37
+linfático puede quedar bloqueado y acumularse, dando lugar a una inflamación del tejido (que recibe el nombre de linfedema). Los síntomas del linfedema periférico incluyen hinchazón de las extremidades, cambios en la piel, dolor y molestias en las extremidades, margen de movimiento limitado y edema sin fóvea. Dado que el tratamiento de los cánceres a menudo no sólo requiere el tratamiento del tumor local, sino también de las zonas de los ganglios linfáticos circundantes, estos pueden afectar al drenaje regional. El linfedema puede ser la consecuencia de una extirpación quirúrgica o de una irradiación regional. A veces, desafortunadamente, también puede ser una consecuencia de la diseminación linfática del cáncer. Por último, también puede ser causado por infecciones locales y por otras
+
+--- RECUPERADO #3 ---
+Fuente: GuiaLinfedema_2018_INTERACTIVO.pdf | Página: 5
+de meses e incluso años. Existen dos tipos de linfedema en función de las causas que lo originan: • Primario: debido a alteraciones congénitas del sistema lin fático. • Secundario: producido por la interrupción o compresión de los vasos linfáticos como consecuencia de procesos tumo rales, infecciosos o de tratamientos como la cirugía o la ra dioterapia. SABER MÁS SABER MÁS
+
+--- RECUPERADO #4 ---
+Fuente: manual_pacientes.pdf | Página: 42
+aparece una hinchazón del brazo: el linfedema. El linfedema es un edema o hinchazón crónico del brazo, por acumulación de líquido linfático. Muy importante • El límite físico lo pone usted. • Está contraindicado si hay enfermedad en los huesos. 42 MANUAL PARA EL PACIENTE ONCOLÓGICO Y SU FAMILIA
+
+--- RECUPERADO #5 ---
+Fuente: GuiaLinfedema_2018_INTERACTIVO.pdf | Página: 5
+6 2. ¿Qué es el linfedema? ¿Quién tiene riesgo de presentarlo? El linfedema se produce por la acumulación excesiva de líquido debido a la incapacidad del sistema linfático de depurar y transportar la linfa; esto provoca un aumento de volumen en una zona del cuerpo. En general, el linfedema afecta a los brazos y las piernas en las personas que han recibido tratamiento para cáncer de mama, melanoma y cánce­ res genitourinarios (cáncer que afectan las vías urinarias, la vejiga, los riñones, la próstata, los testículos, etc.). Y con menor frecuencia en otras partes del cuerpo, por ejemplo la cabeza y el cuello. La posibilidad de aparición del linfedema dependerá del tratamiento quirúrgico (número de ganglios linfáticos extirpados) y oncológico (por ejemplo, radioterapia) que se haya recibido.
+
+RESPUESTA RAG:
+Una persona con linfedema puede experimentar varios síntomas, entre los cuales se incluyen:
+
+• Inflamación de una zona del brazo o la pierna.
+• Sensación de "pesadez".
+• Debilidad o disminución de la movilidad.
+• Los anillos, los relojes o la ropa comienzan a apretar más de lo habitual.
+• Molestias o dolor.
+• Piel endurecida.
+• Apariencia de piel de naranja (hinchazón con pequeños hoyuelos).
+• Desaparición de venas y relieves óseos.
+
+Estos síntomas pueden variar en intensidad y pueden aparecer gradualmente. Es importante reconocerlos temprano para iniciar un tratamiento precoz. [Fuente: GuíaLinfedema_2018_INTERACTIVO.pdf, Página: 6] [Fuente: guia-para-pacientes-sobrevivencia-2.pdf, Página: 37]
+
+RESPUESTA LLM + PROMPT:
+El linfedema puede causar varios síntomas, los más comunes son:
+
+- Hinchazón en una parte del cuerpo, generalmente una extremidad.
+- Dolor o sensación de pesadez en la zona afectada.
+- Dificultad para mover la extremidad afectada.
+- Cambios en la textura de la piel, como endurecimiento o endurecimiento.
+- Sensación de ardor o picazón en la zona hinchada.
+
+Si experimentas alguno de estos síntomas, es importante que lo menciones a tu equipo médico para recibir un diagnóstico y tratamiento adecuados.
+
+RESPUESTA LLM SOLO:
+El linfedema es una condición en la que el líquido llamado linfa se acumula en los tejidos subcutáneos, causando hinchazón. Los síntomas más comunes del linfedema incluyen:
+
+1. Hinchazón: Es el síntoma más característico y generalizado. Puede afectar una parte del cuerpo, como un brazo o una pierna, o ser bilateral.
+
+2. Sensación de pesadez: La persona puede sentir que el área afectada es más pesada que el lado sano.
+
+3. Dolor: Puede haber dolor o sensibilidad en la zona afectada.
+
+4. Dificultad para mover la extremidad: La hinchazón puede hacer que sea difícil mover el brazo o la pierna afectada.
+
+5. Cambios en la piel: La piel puede volverse más gruesa, rugosa, o tener una textura diferente.
+
+6. Dolor de espalda: En casos avanzados, el linfedema puede causar dolor en la espalda debido a la presión sobre los nervios.
+
+7. Problemas de movilidad: La hinchazón puede limitar la movilidad de la extremidad afectada.
+
+8. Infecciones recurrentes: El linfedema puede aumentar el riesgo de infecciones en la piel y tejidos subcutáneos.
+
+9. Cambios en el color de la piel: La piel puede volverse más oscura o amarillenta.
+
+10. Dolor al tocar la zona afectada: La persona puede experimentar dolor o sensibilidad al tocar la zona hinchada.
+
+Es importante que cualquier persona que note estos síntomas busque atención médica para un diagnóstico y tratamiento adecuados. El linfedema, si no tratado, puede progresar y causar complicaciones serias.
+
+============================================================
+PREGUNTA 14: ¿Qué síntomas pueden tener las personas con linfedema?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+--- RECUPERADO #1 ---
+Fuente: GuiaLinfedema_2018_INTERACTIVO.pdf | Página: 6
+7 3. Síntomas Las personas con linfedema en un brazo o una pierna pueden tener los siguientes síntomas: • Inflamación de una zona del brazo o la pierna. • Sensación de “pesadez”. • Debilidad o disminución de la movilidad. • Los anillos, los relojes o la ropa comienzan a apretar más de lo habitual. • Molestias o dolor. • Piel endurecida. • Apariencia de piel de naranja (hinchazón con pequeños hoyuelos). • Desaparición de venas y relieves óseos. Dado que habitualmente el aumento de volumen de la extremidad es gradual, es importante conocer y detectar los primeros síntomas y po­ der iniciar lo antes posible un tratamiento precoz del mismo mediante fisioterapia. Al disminuir la capacidad de eliminar la linfa, se incrementa el riesgo de infección (linfangitis). Los síntomas de la infección son
+
+--- RECUPERADO #2 ---
+Fuente: guia-para-pacientes-sobrevivencia-2.pdf | Página: 37
+linfático puede quedar bloqueado y acumularse, dando lugar a una inflamación del tejido (que recibe el nombre de linfedema). Los síntomas del linfedema periférico incluyen hinchazón de las extremidades, cambios en la piel, dolor y molestias en las extremidades, margen de movimiento limitado y edema sin fóvea. Dado que el tratamiento de los cánceres a menudo no sólo requiere el tratamiento del tumor local, sino también de las zonas de los ganglios linfáticos circundantes, estos pueden afectar al drenaje regional. El linfedema puede ser la consecuencia de una extirpación quirúrgica o de una irradiación regional. A veces, desafortunadamente, también puede ser una consecuencia de la diseminación linfática del cáncer. Por último, también puede ser causado por infecciones locales y por otras
+
+--- RECUPERADO #3 ---
+Fuente: GuiaLinfedema_2018_INTERACTIVO.pdf | Página: 5
+de meses e incluso años. Existen dos tipos de linfedema en función de las causas que lo originan: • Primario: debido a alteraciones congénitas del sistema lin fático. • Secundario: producido por la interrupción o compresión de los vasos linfáticos como consecuencia de procesos tumo rales, infecciosos o de tratamientos como la cirugía o la ra dioterapia. SABER MÁS SABER MÁS
+
+--- RECUPERADO #4 ---
+Fuente: manual_pacientes.pdf | Página: 42
+aparece una hinchazón del brazo: el linfedema. El linfedema es un edema o hinchazón crónico del brazo, por acumulación de líquido linfático. Muy importante • El límite físico lo pone usted. • Está contraindicado si hay enfermedad en los huesos. 42 MANUAL PARA EL PACIENTE ONCOLÓGICO Y SU FAMILIA
+
+--- RECUPERADO #5 ---
+Fuente: GuiaLinfedema_2018_INTERACTIVO.pdf | Página: 5
+6 2. ¿Qué es el linfedema? ¿Quién tiene riesgo de presentarlo? El linfedema se produce por la acumulación excesiva de líquido debido a la incapacidad del sistema linfático de depurar y transportar la linfa; esto provoca un aumento de volumen en una zona del cuerpo. En general, el linfedema afecta a los brazos y las piernas en las personas que han recibido tratamiento para cáncer de mama, melanoma y cánce­ res genitourinarios (cáncer que afectan las vías urinarias, la vejiga, los riñones, la próstata, los testículos, etc.). Y con menor frecuencia en otras partes del cuerpo, por ejemplo la cabeza y el cuello. La posibilidad de aparición del linfedema dependerá del tratamiento quirúrgico (número de ganglios linfáticos extirpados) y oncológico (por ejemplo, radioterapia) que se haya recibido.
+
+RESPUESTA RAG:
+Las personas con linfedema pueden experimentar varios síntomas, entre los cuales se incluyen:
+
+• Inflamación de una zona del brazo o la pierna.
+• Sensación de "pesadez".
+• Debilidad o disminución de la movilidad.
+• Los anillos, los relojes o la ropa comienzan a apretar más de lo habitual.
+• Molestias o dolor.
+• Piel endurecida.
+• Apariencia de piel de naranja (hinchazón con pequeños hoyuelos).
+• Desaparición de venas y relieves óseos.
+
+[Fuente: GuiaLinfedema_2018_INTERACTIVO.pdf, Página: 6]
+
+RESPUESTA LLM + PROMPT:
+El linfedema puede causar varios síntomas en las personas afectadas. Los más comunes son:
+
+- Hinchazón en una parte del cuerpo, generalmente una extremidad.
+- Sensación de pesadez o tensión en la zona afectada.
+- Dolor o sensibilidad.
+- Pérdida de movilidad en la extremidad afectada.
+- Cambios en la textura de la piel, como endurecimiento o endurecimiento.
+
+Si experimentas estos síntomas, es importante informarlos a tu equipo médico para un diagnóstico y tratamiento adecuados.
+
+RESPUESTA LLM SOLO:
+El linfedema es una condición en la que el líquido llamado linfa se acumula en los tejidos subcutáneos, causando hinchazón. Los síntomas más comunes del linfedema incluyen:
+
+1. Hinchazón: Esta es la principal característica del linfedema. Puede afectar una parte del cuerpo, como un brazo o una pierna, o incluso el tronco.
+
+2. Sensación de pesadez o tensión en la piel y tejidos subyacentes.
+
+3. Dolor: Puede haber dolor o sensibilidad en la zona afectada.
+
+4. Dificultad para mover la parte del cuerpo afectada: La hinchazón puede limitar el movimiento.
+
+5. Cambios en la apariencia de la piel: Puede volverse más gruesa y tener un aspecto "cambocado" o "cangrejada".
+
+6. Dolor de espalda: En casos avanzados, el linfedema puede causar dolor en la espalda debido a la presión sobre los nervios.
+
+7. Infecciones recurrentes: El linfedema puede aumentar el riesgo de infecciones en la piel y tejidos subyacentes.
+
+8. Cambios en la textura de la piel: Puede volverse más dura y menos flexible.
+
+9. Dolor en las articulaciones: La hinchazón puede causar dolor en las articulaciones afectadas.
+
+10. Problemas de circulación: En casos avanzados, el linfedema puede afectar la circulación sanguínea y linfática.
+
+Es importante mencionar que el linfedema puede ser crónico y requiere un manejo a largo plazo. Si sospecha que tiene linfedema, es importante consultar a un profesional de la salud para un diagnóstico y tratamiento adecuados.
+
+============================================================
+PREGUNTA 15: ¿Cuántos minutos de ejercicio físico se recomiendan a la semana a intensidad media?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] RemoteProtocolError('peer closed connection without sending complete message body (incomplete chunked read)')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] RemoteProtocolError('peer closed connection without sending complete message body (incomplete chunked read)')
+
+RESPUESTA LLM SOLO:
+[ERROR] RemoteProtocolError('peer closed connection without sending complete message body (incomplete chunked read)')
+
+============================================================
+PREGUNTA 16: ¿Qué es un cáncer de mama triple negativo?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 17: ¿Cuál es la supervivencia a 5 años del cáncer de mama en estadio I y en estadio IV?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 18: ¿Qué porcentaje de los cánceres de mama son hereditarios?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 19: ¿Con qué frecuencia aparece linfedema tras un vaciamiento ganglionar axilar y tras una biopsia del ganglio centinela?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 20: ¿Cómo se hace la respiración diafragmática recomendada para prevenir el linfedema?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 21: ¿Qué es el cáncer colorrectal?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 22: ¿Qué síntomas pueden alertar de un cáncer colorrectal?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 23: ¿Qué diferencias hay entre una ileostomía y una colostomía en cuanto a las características de las heces y sus riesgos?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 24: ¿De qué depende la consistencia, cantidad y acidez de las heces en una colostomía?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 25: ¿Cuál es la función del colon ascendente y transverso frente al colon descendente y recto?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 26: ¿A partir de qué distancia del ano se considera que un tumor es de recto y no de colon?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 27: ¿Qué porcentaje de los casos de cáncer colorrectal se da en un contexto familiar?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 28: ¿Cómo se debe limpiar el estoma?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 29: ¿Cada cuánto se cambia la bolsa de ostomía?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 30: ¿Qué factores del estilo de vida aumentan el riesgo de cáncer colorrectal?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 31: ¿Qué es la sobrevivencia en el contexto del cáncer?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 32: ¿Qué complicaciones pueden aparecer si no se controlan adecuadamente las náuseas y vómitos en pacientes con quimioterapia?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 33: ¿Qué es la quimioterapia?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 34: ¿Por qué es importante la comunicación entre el paciente y el médico?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 35: ¿Cómo actúan las terapias inmuno-oncológicas en el organismo?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 36: ¿Qué porcentaje de pacientes con cáncer avanzado sufre dolor?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 37: ¿Qué órganos se ven afectados con más frecuencia por los efectos secundarios de la inmunoterapia?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 38: ¿Cuándo empieza la caída del cabello con la quimioterapia y cuándo se recupera?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 39: ¿Qué es el «quimiocerebro» y qué problemas produce?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+============================================================
+PREGUNTA 40: ¿En qué consiste la relajación muscular progresiva de Jacobson?
+============================================================
+
+CHUNKS RECUPERADOS:
+
+RESPUESTA RAG:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM + PROMPT:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')
+
+RESPUESTA LLM SOLO:
+[ERROR] ConnectError('[Errno 11001] getaddrinfo failed')

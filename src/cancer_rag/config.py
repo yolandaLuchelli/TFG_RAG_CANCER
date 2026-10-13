@@ -17,7 +17,8 @@ COLLECTION_NAME  = "cancer_rag" #El nombre de la "tabla" dentro de la base de da
 
 # ── Modelos ──────────────────────────────────────────────────
 EMBEDDING_MODEL  = "sentence-transformers/paraphrase-multilingual-mpnet-base-v2"
-LLM_MODEL        = "Qwen/Qwen2.5-7B-Instruct"
+#LLM_MODEL        = "Qwen/Qwen2.5-7B-Instruct"
+LLM_MODEL        = "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
 LLM_TEMPERATURE  = 0 #mas bajo = menos aleatorio el modelo
 LLM_MAX_TOKENS   = 2048 #longitud máxima de la respuesta generada.
 

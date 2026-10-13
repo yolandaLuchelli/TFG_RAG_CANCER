@@ -12,10 +12,10 @@ from datetime import datetime
 from argon2 import PasswordHasher
 from argon2.exceptions import VerifyMismatchError
 
-# Ruta del archivo de base de datos, siempre en la misma carpeta que este script para que funcione independientemente de desde dónde se ejecute.
+# Ruta del archivo de base de datos
 DB_PATH = Path(__file__).resolve().parent / "users.db"
 
-# Instancia única del hasher de Argon2id(algoritmo para convertir una contraseña en un "hash" (una cadena de caracteres irreversible) antes de guardarla)
+# Instancia única del hasher de Argon2id(algoritmo para convertir una contraseña en un "hash" antes de guardarla)
 ph = PasswordHasher()
 
 
