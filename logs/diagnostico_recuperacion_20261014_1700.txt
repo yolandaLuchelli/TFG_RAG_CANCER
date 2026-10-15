@@ -1,0 +1,28 @@
+======================================================================
+PREGUNTA 16: ¿Qué es un cáncer de mama triple negativo?
+  Indexado en 6 chunk(s), página(s) [7, 7, 22, 22, 26, 33]
+  Posición 9 | distancia 5.743 (mejor 4.519) | página 22 -> descartado por el máximo de 8 chunks
+======================================================================
+PREGUNTA 17: ¿Cuál es la supervivencia a 5 años del cáncer de mama en estadio I y en estadio IV?
+  Indexado en 1 chunk(s), página(s) [2]
+  No aparece en los 50 chunks más parecidos: el embedding no lo relaciona con la pregunta.
+======================================================================
+PREGUNTA 19: ¿Con qué frecuencia aparece linfedema tras un vaciamiento ganglionar axilar y tras una biopsia del ganglio centinela?
+  Indexado en 1 chunk(s), página(s) [7]
+  Posición 30 | distancia 4.186 (mejor 2.642) | página 7 -> queda fuera de los 12 primeros
+======================================================================
+PREGUNTA 20: ¿Cómo se hace la respiración diafragmática recomendada para prevenir el linfedema?
+  Indexado en 1 chunk(s), página(s) [7]
+  No aparece en los 50 chunks más parecidos: el embedding no lo relaciona con la pregunta.
+======================================================================
+PREGUNTA 23: ¿Qué diferencias hay entre una ileostomía y una colostomía en cuanto a las características de las heces y sus riesgos?
+  Indexado en 1 chunk(s), página(s) [9]
+  Posición 35 | distancia 4.305 (mejor 3.731) | página 9 -> queda fuera de los 12 primeros
+======================================================================
+PREGUNTA 32: ¿Qué complicaciones pueden aparecer si no se controlan adecuadamente las náuseas y vómitos en pacientes con quimioterapia?
+  Indexado en 1 chunk(s), página(s) [9]
+  No aparece en los 50 chunks más parecidos: el embedding no lo relaciona con la pregunta.
+======================================================================
+PREGUNTA 39: ¿Qué es el «quimiocerebro» y qué problemas produce?
+  Indexado en 5 chunk(s), página(s) [6, 6, 41, 41, 41]
+  Posición 13 | distancia 5.125 (mejor 4.122) | página 41 -> queda fuera de los 12 primeros

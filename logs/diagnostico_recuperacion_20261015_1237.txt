@@ -1,0 +1,91 @@
+======================================================================
+PREGUNTA 16: ¿Qué es un cáncer de mama triple negativo?
+  Indexado en 6 chunk(s), página(s) [7, 7, 22, 22, 26, 33]
+
+  --- Chunk indexado, página 7 ---
+hormonales y en la expresión de HER2 El crecimiento de algunos tumores es estimulado por las hormonas estrógeno y progesterona. Es importante saber si un tumor es positivo o negativo para el receptor de estrógeno ( RE) o para el receptor de progesterona (RP), ya que los tumores con un alto nivel de receptores hormonales se pueden tratar con medicamentos que reducen el suministro de hormonas al tumor . La proteína HER2 también es un receptor, producido por el gen HER2 , que está involucrado en el crecimiento de las células y está presente en aproximadamente el 20% de los cánceres de mama. Los tumores que tienen un alto nivel de HER2 pueden tratarse con medicamentos anti- HER2. Los tumores que no tienen RE , RP o niveles altos de HER2 se describen como tumores triple negativos. Los tumores
+
+  --- Chunk indexado, página 7 ---
+el 20% de los cánceres de mama. Los tumores que tienen un alto nivel de HER2 pueden tratarse con medicamentos anti- HER2. Los tumores que no tienen RE , RP o niveles altos de HER2 se describen como tumores triple negativos. Los tumores se pueden clasificar en subtipos según el estado hormonal y el estado del receptor HER2 de la siguiente manera: luminal A ( RE-positivos y RP-positivos, HER2-negativos), luminal B ( RE-positivos y/o RP-positivos, HER2-positivos o HER2 -negativos), con exceso de receptores HER2 (RE-negativos y RPnegativos, HER2-positivos) y de tipo basal ( tumores triple negativos). Más adelante en esta guía, en la sección: “Cómo se determinará mi tratamiento” , se proporcionará más información sobre los efectos que estos subtipos tienen en el tratamiento del cáncer de mama.
+
+  --- Chunk indexado, página 22 ---
+pulmones) a la radiación, lo que reduce el riesgo de efectos secundarios a largo plazo. Algunos pacientes también requieren radioterapia después de la mastectomía, debido a la presencia de factores que aumentan el riesgo de que el cáncer regrese. En este caso se administra de manera similar a la radioterapia después de la cirugía de conservación de la mama. Terapia sistémica Existen varios tipos de terapia sistémica con los que usted puede ser tratado/a, dependiendo del tipo y estadio de cáncer que tenga. Quimioterapia La quimioterapia destruye las células cancerosas y se utiliza para tratar la mayoría de los cánceres de mama triple negativos, HER2 -positivos y luminal B. Por lo general, la quimioterapia se administra cada 1-3 semanas en forma de infusiones intravenosas . A algunos
+
+  --- Chunk indexado, página 22 ---
+las células cancerosas y se utiliza para tratar la mayoría de los cánceres de mama triple negativos, HER2 -positivos y luminal B. Por lo general, la quimioterapia se administra cada 1-3 semanas en forma de infusiones intravenosas . A algunos pacientes también se les puede ofrecer quimioterapia oral adicional después de completar la quimioterapia intravenosa estándar. Terapias endocrinas Las terapias endocrinas tienen como objetivo reducir los efectos del estrógeno en los cánceres de mama RE-positivos. Son el tipo de tratamiento sistémico más importante para los tumores RE-positivos , también llamados tumores hormonodependientes. Hay varios tipos de terapia endocrina disponibles, que se toman por vía oral o se administran como una inyección: • Los moduladores selectivos de los receptores
+
+  --- Chunk indexado, página 26 ---
+de dosis densas (que se administran cada 2 semanas en lugar del programa estándar que se administra cada 3 semanas). Los regímenes no antraciclínicos (p. ej. docetaxel y ciclofosfamida) se pueden utilizar en aquellos/as pacientes para los que no sea adecuado el tratamiento con antraciclina , o en lugar de éste. La quimioterapia se recomienda en la gran mayoría de los tumores triple negativos, HER2 -positivos y HER2 negativos luminales de alto riesgo.
+
+  --- Chunk indexado, página 33 ---
+se tratan de manera similar a otros cánceres de mama, y deben administrarse terapias adyuvantes según la necesidad clínica (Paluch-Shimon et al. 2016). Al igual que sucede en el caso del cáncer de mama triple negativo sin mutación del gen BRCA, el carboplatino se recomienda para la enfermedad triple negativa avanzada asociada a mutaciones en el gen BRCA (Cardoso et al. 2018). En los tumores triple negativos o RE-positivos asociados a mutaciones en el gen BRCA resistentes a las terapias endocrinas, el olaparib o el talazoparib podrían ser una alternativa a la quimioterapia . Cáncer de mama y embarazo No existen contraindicaciones para quedar embarazada después de tener cáncer de mama. Sin embargo, hay varios puntos importantes a considerar, especialmente en el caso de cáncer de mama
+
+  Posición 9 | distancia 5.743 (mejor 4.519) | página 22 -> descartado por el máximo de 8 chunks
+  Texto del chunk encontrado:
+las células cancerosas y se utiliza para tratar la mayoría de los cánceres de mama triple negativos, HER2 -positivos y luminal B. Por lo general, la quimioterapia se administra cada 1-3 semanas en forma de infusiones intravenosas . A algunos pacientes también se les puede ofrecer quimioterapia oral adicional después de completar la quimioterapia intravenosa estándar. Terapias endocrinas Las terapias endocrinas tienen como objetivo reducir los efectos del estrógeno en los cánceres de mama RE-positivos. Son el tipo de tratamiento sistémico más importante para los tumores RE-positivos , también llamados tumores hormonodependientes. Hay varios tipos de terapia endocrina disponibles, que se toman por vía oral o se administran como una inyección: • Los moduladores selectivos de los receptores
+======================================================================
+PREGUNTA 17: ¿Cuál es la supervivencia a 5 años del cáncer de mama en estadio I y en estadio IV?
+  Indexado en 1 chunk(s), página(s) [2]
+
+  --- Chunk indexado, página 2 ---
+La edad de máxima incidencia está por encima de los 50 años, pero aproximadamente un 10% se diagnostica en mujeres menores de 40 años. La incidencia del cáncer de mama a edad joven se está incrementando, y, aunque no disponemos aún de datos oficiales en España, se ha documentado un incremento en su incidencia en otros países de nuestro entorno. El estadio en el que se ha diagnosticado el cáncer influye en la supervivencia. La supervivencia a 5 años en el estadio I es de más del 98% y en cambio en los estadios IV la supervivencia desciende al 24%. El cáncer de mama tiene un origen multifactorial, y, en la mayoría de los casos, no se puede identificar de forma clara la causa. Sí conocemos sin embargo muchos factores de riesgo asociados al cáncer de mama, que pueden dividirse en factores de
+
+  No aparece en los 50 chunks más parecidos: el embedding no lo relaciona con la pregunta.
+======================================================================
+PREGUNTA 19: ¿Con qué frecuencia aparece linfedema tras un vaciamiento ganglionar axilar y tras una biopsia del ganglio centinela?
+  Indexado en 1 chunk(s), página(s) [7]
+
+  --- Chunk indexado, página 7 ---
+reciben otros medicamentos o terapias alternativas que puedan interferir en la actividad de la terapia endocrina. Es el médico de AP quien puede detectar y controlar mejor estos efectos secundarios. Los efectos secundarios más frecuentes son: A) LINFEDEMA • Se presenta en el 10-30% de las pacientes que han sido sometidas a un vaciamiento ganglionar axilar y en el 3-10% de las pacientes tratadas mediante biopsia selectiva del ganglio centinela (BSGC) 10. El riesgo de su aparición es más alto en las pacientes tratadas con un vaciamiento ganglionar axilar por afectación axilar, en especial si han recibido radioterapia complementaria. • En los últimos años se está valorando la estrategia de sustituir la linfadenectomía axilar por la irradiación de la axila, sin perder efectividad y con una
+
+  Posición 30 | distancia 4.186 (mejor 2.642) | página 7 -> queda fuera de los 12 primeros
+  Texto del chunk encontrado:
+reciben otros medicamentos o terapias alternativas que puedan interferir en la actividad de la terapia endocrina. Es el médico de AP quien puede detectar y controlar mejor estos efectos secundarios. Los efectos secundarios más frecuentes son: A) LINFEDEMA • Se presenta en el 10-30% de las pacientes que han sido sometidas a un vaciamiento ganglionar axilar y en el 3-10% de las pacientes tratadas mediante biopsia selectiva del ganglio centinela (BSGC) 10. El riesgo de su aparición es más alto en las pacientes tratadas con un vaciamiento ganglionar axilar por afectación axilar, en especial si han recibido radioterapia complementaria. • En los últimos años se está valorando la estrategia de sustituir la linfadenectomía axilar por la irradiación de la axila, sin perder efectividad y con una
+======================================================================
+PREGUNTA 20: ¿Cómo se hace la respiración diafragmática recomendada para prevenir el linfedema?
+  Indexado en 1 chunk(s), página(s) [7]
+
+  --- Chunk indexado, página 7 ---
+idea ocupe tu mente, simplemente disfruta de unos momentos de tranquilidad. Si apare­ cen pensamientos, no les concedas importancia, poco a poco se irán desvaneciendo. Respiración diafragmática Respira de forma lenta, profunda y regu­ lar; toma aire por la nariz pausadamente e intenta hinchar el vientre mientras lo haces; mantenlo durante unos 4 segun­ dos y vuelve a expulsarlo por la boca muy lentamente. Repite estos pasos durante unos 8 o 10 minutos mientras te centras en las sensaciones placenteras que expe­ rimentas.
+
+  No aparece en los 50 chunks más parecidos: el embedding no lo relaciona con la pregunta.
+======================================================================
+PREGUNTA 23: ¿Qué diferencias hay entre una ileostomía y una colostomía en cuanto a las características de las heces y sus riesgos?
+  Indexado en 1 chunk(s), página(s) [9]
+
+  --- Chunk indexado, página 9 ---
+10 2.2 Ileostomía 2.3 Urostomía Se denomina ileostomía a la exteriorización del intestino delgado llamado íleon para crear una salida no natural de las heces. Las características de las heces es que éstas son continuas, irritantes y ácidas lo que aumenta el riesgo de lesiones en la piel. Así mismo hay una gran perdida de agua y sales minerales con el consiguiente riesgo de deshidratación. La urostomía o desviación urinaria es una abertura creada quirúrgicamente en el abdomen o en la zona lumbar que permite la salida de la orina desde la parte dañada o enferma del aparato urinario hasta el exterior. Se pueden realizar diferentes tipos de urostomías o desviaciones urinarias:  Urostomía cutánea (tipo Bricker).  Ureterostomía.  Nefrostomía GUÍA EDUCATIVA PARA PERSONAS OSTOMIZADAS
+
+  Posición 35 | distancia 4.305 (mejor 3.731) | página 9 -> queda fuera de los 12 primeros
+  Texto del chunk encontrado:
+10 2.2 Ileostomía 2.3 Urostomía Se denomina ileostomía a la exteriorización del intestino delgado llamado íleon para crear una salida no natural de las heces. Las características de las heces es que éstas son continuas, irritantes y ácidas lo que aumenta el riesgo de lesiones en la piel. Así mismo hay una gran perdida de agua y sales minerales con el consiguiente riesgo de deshidratación. La urostomía o desviación urinaria es una abertura creada quirúrgicamente en el abdomen o en la zona lumbar que permite la salida de la orina desde la parte dañada o enferma del aparato urinario hasta el exterior. Se pueden realizar diferentes tipos de urostomías o desviaciones urinarias:  Urostomía cutánea (tipo Bricker).  Ureterostomía.  Nefrostomía GUÍA EDUCATIVA PARA PERSONAS OSTOMIZADAS
+======================================================================
+PREGUNTA 32: ¿Qué complicaciones pueden aparecer si no se controlan adecuadamente las náuseas y vómitos en pacientes con quimioterapia?
+  Indexado en 1 chunk(s), página(s) [9]
+
+  --- Chunk indexado, página 9 ---
+van a presentarlos en distintos grados, lo que infl uye en la calidad de vida de los pacientes y obliga en ocasiones a posponer e incluso suspender el tratamiento. Su adecuado manejo es muy importante ya que de lo contrario pueden aparecer complicaciones como deshidratación, desequilibrios electrolíticos, desnutrición, etc... Existen distintos factores que van a infl uir en el riesgo emetógeno de un determinado protocolo de quimioterapia: A. Factores en relación con el paciente Como son la edad (más frecuente en personas más jóvenes), sexo (más en mujeres), el tomar además otros fármacos que también pueden producir náuseas y vómitos (como por ejemplo los opioides), alcoholismo (los pacientes con hábito enólico suelen tener más náuseas y vómitos), órgano al que afecta el tumor (estómago,
+
+  No aparece en los 50 chunks más parecidos: el embedding no lo relaciona con la pregunta.
+======================================================================
+PREGUNTA 39: ¿Qué es el «quimiocerebro» y qué problemas produce?
+  Indexado en 5 chunk(s), página(s) [6, 6, 41, 41, 41]
+
+  --- Chunk indexado, página 6 ---
+ESMO Patients Guide Capítulo D Cuidados de seguimiento: 35 1. Detección y manejo de los síntomas relacionados con el tratamiento o el tumor 35 • Náuseas y vómitos inducidos por la quimioterapia 35 • Dolor y neuropatía periférica 36 • Pérdida de masa ósea con la posibilidad de una consiguiente osteoporosis 37 • Problemas de los tejidos mucosos, dentales y blandos de la cabeza y el cuello 38 • Toxicidad de la piel 38 • Linfedema 38 • Problemas cardiovasculares 39 - Problemas cardiacos y toxicidad cardíaca inducida por medicamentos - Trombosis venosa profunda y embolia pulmonar • Fatiga 40 • Trastornos del sueño 41 • Función cognitiva – “Quimiocerebro” 42 • Depresión y ansiedad 43 • El temor a la recidiva 43 • Problemas oculares 44 • Problemas del sistema hormonal (endocrino) 44 -
+
+  --- Chunk indexado, página 6 ---
+venosa profunda y embolia pulmonar • Fatiga 40 • Trastornos del sueño 41 • Función cognitiva – “Quimiocerebro” 42 • Depresión y ansiedad 43 • El temor a la recidiva 43 • Problemas oculares 44 • Problemas del sistema hormonal (endocrino) 44 - Deficiencias hormonales (p. ej. disfunción tiroidea) - Infertilidad - Amenorrea, menopausia • Disfunción sexual 46 • Problemas urológicos 46 • Problemas gastrointestinales, digestión 47 • Problemas pulmonares 47 2. Prevención y detección de la recidiva del cáncer 49 3. Prevención y detección precoz de nuevos cánceres primarios para los pacientes y los miembros de su familia 52 4. Las comorbilidades y su manejo 58 5. Mantener un registro de salud personal o un plan de cuidados de sobrevivencia 58 Diccionario 62 Guía ESMO del paciente 7
+
+  --- Chunk indexado, página 41 ---
+42 La sobrevivencia Para lidiar con los trastornos del sueño, los inductores del sueño (“hipnóticos”) de diversos tipos también pueden ayudarle, al menos por un tiempo limitado, a pesar de que pueden conllevar el riesgo de adicción. El uso de estos medicamentos, por supuesto, siempre debe elegirse sobre la base de lo que sería mejor para usted, y lo que su médico le haya prescrito. Función cognitiva - “Quimiocerebro” Muchos sobrevivientes se quejan de pérdida de memoria, dificultades de concentración o problemas a la hora de tomar decisiones complejas o realizar varias tareas simultáneas, a lo que nos referiremos colectivamente como problemas de la función cognitiva. Quizás algunos de ustedes prefieran usar un término más profano, como “quimiocerebro”, para describir la dificultad que
+
+  --- Chunk indexado, página 41 ---
+complejas o realizar varias tareas simultáneas, a lo que nos referiremos colectivamente como problemas de la función cognitiva. Quizás algunos de ustedes prefieran usar un término más profano, como “quimiocerebro”, para describir la dificultad que experimentan al intentar pensar con claridad después del tratamiento contra el cáncer (aunque puede que algunos sobrevivientes no hayan recibido quimioterapia ). Los problemas cognitivos pueden aparecer en los sobrevivientes que se han sometido a quimioterapia , en aquellos que sólo se han sometido a una terapia hormonal o en aquellos que se han sometido a radioterapia en el cerebro o a cirugía craneal. Otros factores que pueden afectar a la función cognitiva podrían ser los trastornos del sueño, la ansiedad/depresión , la fatiga, el dolor, los
+
+  --- Chunk indexado, página 41 ---
+los temores y la depresión relacionados con la enfermedad, etc. Los problemas cognitivos declarados con más frecuencia en el período post-tratamiento son: • deterioro de la memoria (dificultad para recordar cosas); • incapacidad para concentrarse; • cambios en la función ejecutiva (menor capacidad para procesar información o tomar decisiones), problemas con la multitarea; • dificultad para aprender nuevo material/en la comprensión de lectura; • problemas al trabajar con números (cálculo). Desconocemos por qué algunas personas experimentan “quimiocerebro” y otras no lo hacen. Los investigadores están estudiando activamente esta área. Las siguientes estrategias pueden resultar útiles: • realizar tareas complicadas a la hora del día en que se sienta más fresco y descansado; • dividir las
+
+  Posición 13 | distancia 5.125 (mejor 4.122) | página 41 -> queda fuera de los 12 primeros
+  Texto del chunk encontrado:
+complejas o realizar varias tareas simultáneas, a lo que nos referiremos colectivamente como problemas de la función cognitiva. Quizás algunos de ustedes prefieran usar un término más profano, como “quimiocerebro”, para describir la dificultad que experimentan al intentar pensar con claridad después del tratamiento contra el cáncer (aunque puede que algunos sobrevivientes no hayan recibido quimioterapia ). Los problemas cognitivos pueden aparecer en los sobrevivientes que se han sometido a quimioterapia , en aquellos que sólo se han sometido a una terapia hormonal o en aquellos que se han sometido a radioterapia en el cerebro o a cirugía craneal. Otros factores que pueden afectar a la función cognitiva podrían ser los trastornos del sueño, la ansiedad/depresión , la fatiga, el dolor, los
