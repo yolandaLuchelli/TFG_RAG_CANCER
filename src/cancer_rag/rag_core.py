@@ -10,13 +10,42 @@ with open(RAG_PROMPT_PATH, "r", encoding="utf-8") as f:
 with open(NO_RAG_PROMPT_PATH, "r", encoding="utf-8") as f:
     NO_RAG_PROMPT_TEMPLATE = f.read()
 
-def answer_with_rag(question: str, chat_model, embeddings, k: int = 8):
+
+def _display_page(metadata: dict) -> str:
+    """Devuelve el número de página tal como debe mostrarse en una cita."""
+    # @YOLANDA: PyPDFLoader guarda ``page`` como un índice interno que empieza
+    # en 0. Al usarlo directamente, las citas mostraban una página menos de la
+    # real (e incluso "página 0"). ``page_label`` conserva la numeración que
+    # ve la persona en el PDF; si no existe, convertimos el índice a base 1.
+    page_label = metadata.get("page_label")
+    if page_label is not None and str(page_label).strip():
+        return str(page_label)
+
+    page_index = metadata.get("page")
+    if isinstance(page_index, int):
+        return str(page_index + 1)
+
+    return "unknown"
+
+
+def answer_with_rag(
+    question: str,
+    chat_model,
+    embeddings,
+    candidate_k: int = 12,
+    context_k: int = 8,
+):
     """
     Responde una pregunta usando RAG: recupera chunks relevantes de ChromaDB,
-    construye el contexto y genera una respuesta con el LLM.
+    construye un contexto de hasta ``context_k`` chunks y genera una respuesta
+    con el LLM. Primero recupera ``candidate_k`` candidatos para aplicar el
+    filtro de relevancia.
     Si detecta riesgo emocional, devuelve un mensaje de apoyo sin ejecutar el RAG.
     Devuelve la respuesta y la lista de chunks recuperados.
     """
+    if candidate_k < 1 or context_k < 1:
+        raise ValueError("candidate_k y context_k deben ser mayores que cero.")
+
     # Primero comprueba si hay riesgo emocional antes de ejecutar el RAG
     if detect_emotional_risk(question, chat_model):
         log_escalation(question)  # Guarda el caso en escalation.log
@@ -29,8 +58,14 @@ def answer_with_rag(question: str, chat_model, embeddings, k: int = 8):
         collection_name=COLLECTION_NAME,
     )
 
-    # Busca los 12 chunks más similares a la pregunta, devolviendo también su puntuación de distancia
-    results_with_scores = vector_store.similarity_search_with_score(question, k=12)
+    # @YOLANDA: antes la función aceptaba un parámetro ``k``, pero la búsqueda
+    # usaba siempre 12 candidatos y el contexto siempre se limitaba a 8. Esto
+    # hacía que cambiar ``k`` en una prueba no tuviera efecto. Separamos ambos
+    # límites para poder ajustar y evaluar recuperación y contexto por separado.
+    results_with_scores = vector_store.similarity_search_with_score(
+        question,
+        k=candidate_k,
+    )
 
     if results_with_scores:
         best_score = results_with_scores[0][1]  # Puntuación del chunk más similar
@@ -40,7 +75,7 @@ def answer_with_rag(question: str, chat_model, embeddings, k: int = 8):
         retrieved_docs = [
             doc for doc, score in results_with_scores
             if score <= best_score * 1.4
-        ][:8]  # Máximo 8 chunks
+        ][:context_k]
     else:
         retrieved_docs = []
 
@@ -50,7 +85,7 @@ def answer_with_rag(question: str, chat_model, embeddings, k: int = 8):
     # DEBUG: muestra en terminal los chunks recuperados
     for i, d in enumerate(retrieved_docs, 1):
         print(f"\n--- RECUPERADO #{i} ---")
-        print("fuente:", Path(d.metadata.get("source", "")).name, "página:", d.metadata.get("page"))
+        print("fuente:", Path(d.metadata.get("source", "")).name, "página:", _display_page(d.metadata))
         print(d.page_content)
 
     if not retrieved_docs:
@@ -60,7 +95,7 @@ def answer_with_rag(question: str, chat_model, embeddings, k: int = 8):
     context_parts = []
     for d in retrieved_docs:
         source = d.metadata.get("source", "unknown")
-        page = d.metadata.get("page", "unknown")
+        page = _display_page(d.metadata)
         context_parts.append(f"[Source: {source}, Page: {page}]\n{d.page_content}")
 
     context = "\n\n".join(context_parts)

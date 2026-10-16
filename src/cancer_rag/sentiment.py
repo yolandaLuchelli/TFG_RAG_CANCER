@@ -1,5 +1,6 @@
 from cancer_rag.config import EMOTIONAL_PROMPT_PATH, ESCALATION_LOG
 from datetime import datetime
+import unicodedata
 
 #abre y lee el archivo
 with open(EMOTIONAL_PROMPT_PATH, "r", encoding="utf-8") as f:
@@ -11,10 +12,14 @@ def detect_emotional_risk(question: str, chat_model) -> bool:
     """
     prompt = EMOTIONAL_PROMPT_TEMPLATE.format(question=question)
     response = chat_model.invoke(prompt)
-    if "SI" in response.content.upper():
-        return True
-    else:
-        return False
+
+    # @YOLANDA: antes se buscaba la subcadena "SI". Esto no reconocía "SÍ"
+    # por la tilde y marcaba como riesgo respuestas como "NO, sin riesgo",
+    # porque también contienen las letras "si". Normalizamos tildes y solo
+    # aceptamos la etiqueta completa que exige el prompt: "SI".
+    label = unicodedata.normalize("NFD", response.content.strip().upper())
+    label = "".join(char for char in label if unicodedata.category(char) != "Mn")
+    return label == "SI"
 
 def log_escalation(question: str):
     """
