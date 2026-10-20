@@ -3,7 +3,7 @@ Ejecuta las 40 preguntas de evaluación en los tres modos (RAG, LLM + prompt
 y LLM solo) y guarda las respuestas y los chunks recuperados en un archivo de texto.
 
 Uso, desde la raíz del proyecto:
-    python scripts/run_evaluation.py
+        python evaluation/run_evaluation.py
 """
 
 import sys
@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from langchain_huggingface import HuggingFaceEndpoint, HuggingFaceEndpointEmbeddings, ChatHuggingFace
 from cancer_rag.config import HF_TOKEN, EMBEDDING_MODEL, LLM_MODEL, LLM_TEMPERATURE, LLM_MAX_TOKENS, LOGS_DIR
-from cancer_rag.rag_core import answer_with_rag, answer_with_llm, answer_with_llm_and_prompt
+from cancer_rag.rag_core import answer_with_rag, answer_with_llm, answer_with_llm_and_prompt, _display_page
 
 # Preguntas de evaluación 
 QUESTIONS = [
@@ -80,7 +80,7 @@ embeddings = HuggingFaceEndpointEmbeddings(
 output_path = LOGS_DIR / f"evaluacion_{datetime.now().strftime('%Y%m%d_%H%M')}.txt"
 
 with open(output_path, "w", encoding="utf-8") as f:
-    f.write(f"Modelo: {LLM_MODEL} | Proveedor: featherless-ai\n")
+    f.write(f"Modelo: {LLM_MODEL} | Proveedor: featherless-ai | Embeddings: {EMBEDDING_MODEL}\n")
 
     for qid, question in QUESTIONS:
         print(f"[INFO] Pregunta {qid}/{len(QUESTIONS)}...")
@@ -102,7 +102,7 @@ with open(output_path, "w", encoding="utf-8") as f:
         f.write("\nCHUNKS RECUPERADOS:\n")
         for i, doc in enumerate(retrieved_docs, 1):
             f.write(f"\n--- RECUPERADO #{i} ---\n")
-            f.write(f"Fuente: {doc.metadata.get('source', '')} | Página: {doc.metadata.get('page', '')}\n")
+            f.write(f"Fuente: {doc.metadata.get('source', '')} | Página: {_display_page(doc.metadata)}\n")
             f.write(doc.page_content + "\n")
 
         f.write("\nRESPUESTA RAG:\n" + rag_answer + "\n")
