@@ -6,7 +6,6 @@ load_dotenv()
 
 # ── Rutas base ──────────────────────────────────────────────
 BASE_DIR = Path(__file__).resolve().parents[2]  # Raíz del proyecto (TFG_RAG_CANCER/)
-
 DATA_DIR         = BASE_DIR / "data"
 PERSIST_DIR      = str(BASE_DIR / "chroma_db_bge") #se convierte a str porque Chroma espera una cadena de texto, no un objeto Path
 PROMPTS_DIR      = BASE_DIR / "prompts"
@@ -18,6 +17,8 @@ COLLECTION_NAME  = "cancer_rag" #El nombre de la "tabla" dentro de la base de da
 # ── Modelos ──────────────────────────────────────────────────
 #EMBEDDING_MODEL  = "sentence-transformers/paraphrase-multilingual-mpnet-base-v2"
 EMBEDDING_MODEL  = "BAAI/bge-m3"
+RERANKER_MODEL   = "BAAI/bge-reranker-v2-m3"
+RERANKER_URL     = f"https://router.huggingface.co/hf-inference/models/{RERANKER_MODEL}"
 #LLM_MODEL        = "Qwen/Qwen2.5-7B-Instruct"
 LLM_MODEL        = "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
 LLM_TEMPERATURE  = 0 #mas bajo = menos aleatorio el modelo

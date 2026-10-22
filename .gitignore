@@ -5,3 +5,5 @@ __pycache__/
 *.pyc
 conversacion_*.txt
 app/users.db
+chroma_db_bge/
+logs/conversations.log

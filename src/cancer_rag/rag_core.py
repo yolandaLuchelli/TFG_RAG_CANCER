@@ -2,6 +2,7 @@ from pathlib import Path
 from langchain_chroma import Chroma
 from cancer_rag.config import PERSIST_DIR, COLLECTION_NAME, NO_RAG_PROMPT_PATH, RAG_PROMPT_PATH
 from cancer_rag.sentiment import detect_emotional_risk, log_escalation, EMOTIONAL_SUPPORT_MESSAGE
+from cancer_rag.reranker import rerank
 
 # Carga los templates de los prompts desde los archivos de texto
 with open(RAG_PROMPT_PATH, "r", encoding="utf-8") as f:
@@ -32,14 +33,13 @@ def answer_with_rag(
     question: str,
     chat_model,
     embeddings,
-    candidate_k: int = 12,
+    candidate_k: int = 50,
     context_k: int = 8,
 ):
     """
-    Responde una pregunta usando RAG: recupera chunks relevantes de ChromaDB,
-    construye un contexto de hasta ``context_k`` chunks y genera una respuesta
-    con el LLM. Primero recupera ``candidate_k`` candidatos para aplicar el
-    filtro de relevancia.
+    Responde una pregunta usando RAG: recupera ``candidate_k`` chunks de ChromaDB
+    por similitud de embeddings, los reordena con un reranker según su relevancia
+    para la pregunta y envía los ``context_k`` mejores al LLM.
     Si detecta riesgo emocional, devuelve un mensaje de apoyo sin ejecutar el RAG.
     Devuelve la respuesta y la lista de chunks recuperados.
     """
@@ -67,17 +67,12 @@ def answer_with_rag(
         k=candidate_k,
     )
 
-    if results_with_scores:
-        best_score = results_with_scores[0][1]  # Puntuación del chunk más similar
+    # Candidatos de la búsqueda por embeddings (sin la distancia, ya no se usa)
+    candidates = [doc for doc, score in results_with_scores]
 
-        # Filtra chunks cuya distancia no sea peor que un 40% más que el mejor
-        # En Chroma menor puntuación = más similar (es distancia, no similitud)
-        retrieved_docs = [
-            doc for doc, score in results_with_scores
-            if score <= best_score * 1.4
-        ][:context_k]
-    else:
-        retrieved_docs = []
+    # El reranker reordena los candidatos según si responden a la pregunta
+    # y se queda con los context_k mejores
+    retrieved_docs = rerank(question, candidates, top_k=context_k)
 
     # Descarta chunks con contenido vacío o insignificante
     retrieved_docs = [d for d in retrieved_docs if len(d.page_content.strip()) > 10]

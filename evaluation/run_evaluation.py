@@ -14,7 +14,7 @@ from datetime import datetime
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from langchain_huggingface import HuggingFaceEndpoint, HuggingFaceEndpointEmbeddings, ChatHuggingFace
-from cancer_rag.config import HF_TOKEN, EMBEDDING_MODEL, LLM_MODEL, LLM_TEMPERATURE, LLM_MAX_TOKENS, LOGS_DIR
+from cancer_rag.config import HF_TOKEN, EMBEDDING_MODEL, RERANKER_MODEL, LLM_MODEL, LLM_TEMPERATURE, LLM_MAX_TOKENS, LOGS_DIR
 from cancer_rag.rag_core import answer_with_rag, answer_with_llm, answer_with_llm_and_prompt, _display_page
 
 # Preguntas de evaluación 
@@ -80,7 +80,7 @@ embeddings = HuggingFaceEndpointEmbeddings(
 output_path = LOGS_DIR / f"evaluacion_{datetime.now().strftime('%Y%m%d_%H%M')}.txt"
 
 with open(output_path, "w", encoding="utf-8") as f:
-    f.write(f"Modelo: {LLM_MODEL} | Proveedor: featherless-ai | Embeddings: {EMBEDDING_MODEL}\n")
+    f.write(f"Modelo: {LLM_MODEL} | Proveedor: featherless-ai | Embeddings: {EMBEDDING_MODEL} | Reranker: {RERANKER_MODEL}\n")
 
     for qid, question in QUESTIONS:
         print(f"[INFO] Pregunta {qid}/{len(QUESTIONS)}...")
