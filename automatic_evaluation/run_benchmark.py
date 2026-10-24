@@ -73,13 +73,22 @@ def is_evidence(chunk, question):
 
 
 def rerank(question, candidates):
-    """Futuro contrato: devuelve los mismos diccionarios, reordenados.
+    """Reordena los candidatos con el reranker del proyecto y guarda su puntuación."""
+    import requests
+    from cancer_rag.config import HF_TOKEN, RERANKER_URL
 
-    Conservar fragmento_id y distancia_embedding; añadir puntuacion_reranker.
-    No modificar la lista original: necesitamos comparar los dos rankings.
-    Esta función solo se llama si se solicita --rerank.
-    """
-    raise NotImplementedError("Todavía no hay reranker. Ejecuta sin --rerank.")
+    pairs = [{"text": question, "text_pair": chunk["texto"]} for chunk in candidates]
+    response = requests.post(
+        RERANKER_URL,
+        headers={"Authorization": f"Bearer {HF_TOKEN}"},
+        json={"inputs": pairs},
+        timeout=60,
+    )
+    response.raise_for_status()
+    scores = [item["score"] for item in response.json()[0]]
+    for chunk, score in zip(candidates, scores):
+        chunk["puntuacion_reranker"] = score
+    return sorted(candidates, key=lambda chunk: chunk["puntuacion_reranker"], reverse=True)
 
 
 def make_prompt(template, question, context):
