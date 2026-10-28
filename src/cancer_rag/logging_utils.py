@@ -15,7 +15,14 @@ def log_conversation(question: str, rag_answer: str, retrieved_docs: list, llm_p
         f.write("\nCHUNKS RECUPERADOS:\n")
         for i, doc in enumerate(retrieved_docs, 1):
             source = Path(doc.metadata.get("source", "")).name
-            page = doc.metadata.get("page", "unknown")
+            # @YOLANDA: antes el registro usaba el índice interno ``page``, que
+            # empieza en 0, y podía mostrar una página distinta de la cita RAG.
+            # Usamos ``page_label`` y, si falta, sumamos 1 al índice interno,
+            # siguiendo el mismo criterio que las citas de las respuestas.
+            page = doc.metadata.get("page_label")
+            if page is None or not str(page).strip():
+                page_index = doc.metadata.get("page")
+                page = page_index + 1 if isinstance(page_index, int) else "unknown"
             f.write(f"\n--- RECUPERADO #{i} ---\n")
             f.write(f"Fuente: {source} | Página: {page}\n")
             f.write(doc.page_content + "\n")

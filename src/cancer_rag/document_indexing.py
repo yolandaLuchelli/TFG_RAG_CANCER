@@ -9,7 +9,10 @@ from cancer_rag.logging_utils import log_indexing
 
 def clean_text(text: str) -> str:
     """Limpia el texto extraído de los PDFs."""
-    text = text.replace('-\n', '')                    # Une palabras cortadas al final de línea
+    # @YOLANDA: antes se borraba cualquier guion al final de línea, convirtiendo
+    # intervalos como "15-\n20%" en "1520%". Ahora solo unimos cortes entre
+    # letras (incluidas las tildes), conservando los guiones de los números.
+    text = re.sub(r"([^\W\d_][ \t]*)-\r?\n(?=[ \t]*[^\W\d_])", r"\1", text)
     text = re.sub(r'(?<!\n)\n(?!\n)', ' ', text)     # Une líneas del mismo párrafo
     text = re.sub(r'\s+', ' ', text)                  # Elimina espacios extra
     return text.strip() #.strip(): quita espacios sobrantes al principio y al final.

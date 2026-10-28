@@ -51,12 +51,28 @@ def answer_with_rag(
         log_escalation(question)  # Guarda el caso en escalation.log
         return EMOTIONAL_SUPPORT_MESSAGE, [] # [] = no hay chunks recuperados, porque no se llegó a buscar en Chroma
 
-    # Abre la base vectorial ya persistida en disco
+    # @YOLANDA: antes Chroma podía crear un índice vacío si faltaba el original
+    # y el RAG respondía como si no encontrara información en los documentos.
+    # Exigimos que el índice y la colección existan y tengan fragmentos; si no,
+    # mostramos un error de preparación en vez de una respuesta engañosa.
+    if not Path(PERSIST_DIR).is_dir():
+        raise FileNotFoundError(
+            f"No existe el índice RAG en {PERSIST_DIR}. "
+            "Créalo ejecutando: python scripts/index_documents.py"
+        )
+
+    # Abre la base vectorial ya persistida en disco, sin crear una colección nueva
     vector_store = Chroma(
         persist_directory=PERSIST_DIR,
         embedding_function=embeddings,
         collection_name=COLLECTION_NAME,
+        create_collection_if_not_exists=False,
     )
+    if not vector_store.get(limit=1)["ids"]:
+        raise ValueError(
+            f"El índice RAG en {PERSIST_DIR} está vacío. "
+            "Añade los documentos ejecutando: python scripts/index_documents.py"
+        )
 
     # @YOLANDA: antes la función aceptaba un parámetro ``k``, pero la búsqueda
     # usaba siempre 12 candidatos y el contexto siempre se limitaba a 8. Esto
