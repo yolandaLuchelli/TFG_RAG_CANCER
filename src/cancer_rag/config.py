@@ -10,6 +10,7 @@ DATA_DIR         = BASE_DIR / "data"
 PERSIST_DIR      = str(BASE_DIR / "chroma_db_bge") #se convierte a str porque Chroma espera una cadena de texto, no un objeto Path
 PROMPTS_DIR      = BASE_DIR / "prompts"
 LOGS_DIR         = BASE_DIR / "logs"
+TELEGRAM_LOGS_DIR = LOGS_DIR / "telegram"
 
 # ── ChromaDB ─────────────────────────────────────────────────
 COLLECTION_NAME  = "cancer_rag" #El nombre de la "tabla" dentro de la base de datos vectorial Chroma.

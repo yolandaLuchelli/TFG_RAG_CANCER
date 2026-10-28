@@ -7,3 +7,5 @@ conversacion_*.txt
 app/users.db
 chroma_db_bge/
 logs/conversations.log
+logs/telegram/
+logs/escalation.log

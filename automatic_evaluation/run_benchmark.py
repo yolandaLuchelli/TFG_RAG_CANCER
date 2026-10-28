@@ -73,18 +73,30 @@ def is_evidence(chunk, question):
 
 
 def rerank(question, candidates):
-    """Reordena los candidatos con el reranker del proyecto y guarda su puntuación."""
+    """Reordena los candidatos con el reranker del proyecto y guarda su puntuación.
+
+    Reintenta hasta 3 veces si la API falla (timeouts o errores del servidor).
+    """
+    import time
     import requests
     from cancer_rag.config import HF_TOKEN, RERANKER_URL
 
     pairs = [{"text": question, "text_pair": chunk["texto"]} for chunk in candidates]
-    response = requests.post(
-        RERANKER_URL,
-        headers={"Authorization": f"Bearer {HF_TOKEN}"},
-        json={"inputs": pairs},
-        timeout=60,
-    )
-    response.raise_for_status()
+    for intento in range(3):
+        try:
+            response = requests.post(
+                RERANKER_URL,
+                headers={"Authorization": f"Bearer {HF_TOKEN}"},
+                json={"inputs": pairs},
+                timeout=120,
+            )
+            response.raise_for_status()
+            break
+        except Exception as error:
+            if intento == 2:
+                raise
+            print(f"  Reranker falló ({error}), reintentando en 10 s...", flush=True)
+            time.sleep(10)
     scores = [item["score"] for item in response.json()[0]]
     for chunk, score in zip(candidates, scores):
         chunk["puntuacion_reranker"] = score
@@ -203,10 +215,27 @@ def read_pdf_pages(data_dir):
         for path in Path(data_dir).rglob("*.pdf")
     }
 
+def split_grouped_citations(answer):
+    """Convierte corchetes con varias fuentes en un corchete por fuente.
+
+    [Fuente: a.pdf, Página: 5, 17] -> [Fuente: a.pdf, Página: 5] [Fuente: a.pdf, Página: 17]
+    [Fuente: a.pdf, Página: 3; b.pdf, Página: 9] -> [Fuente: a.pdf, Página: 3] [Fuente: b.pdf, Página: 9]
+    """
+    def expand(match):
+        inner = match.group(1)
+        pieces = []
+        for part in inner.split(";"):
+            m = re.fullmatch(r"\s*(?:Fuente:)?\s*(.+?\.pdf)\s*,\s*Página:\s*(.+?)\s*", part, re.IGNORECASE)
+            if not m:
+                return match.group(0)   # no se entiende: se deja como estaba
+            source, pages = m.groups()
+            pieces += [f"[Fuente: {source.strip()}, Página: {p.strip()}]" for p in pages.split(",") if p.strip()]
+        return " ".join(pieces)
+    return re.sub(r"\[([^\[\]\n]*\.pdf[^\[\]\n]*)\]", expand, answer)
 
 def evaluate_citations(answer, context, question, pdf_pages):
     citations = []
-    for bracket in re.findall(r"\[[^\[\]\n]*(?:\]|(?=\n|$))", answer):
+    for bracket in re.findall(r"\[[^\[\]\n]*(?:\]|(?=\n|$))", split_grouped_citations(answer)):
         # Ignora corchetes ajenos a referencias; conserva citas mal formadas.
         if "fuente" not in normalize(bracket) and ".pdf" not in normalize(bracket):
             continue
