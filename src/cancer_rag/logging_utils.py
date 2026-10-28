@@ -16,7 +16,9 @@ def log_conversation(question: str, rag_answer: str, retrieved_docs: list, llm_p
         f.write("\nCHUNKS RECUPERADOS:\n")
         for i, doc in enumerate(retrieved_docs, 1):
             source = Path(doc.metadata.get("source", "")).name
+
             page = _display_page(doc.metadata)
+
             f.write(f"\n--- RECUPERADO #{i} ---\n")
             f.write(f"Fuente: {source} | Página: {page}\n")
             f.write(doc.page_content + "\n")

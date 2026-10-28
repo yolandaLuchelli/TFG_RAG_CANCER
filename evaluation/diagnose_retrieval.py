@@ -43,7 +43,7 @@ CASES = [
 ]
 
 K_SEARCH = 50     # Cuántos chunks se miran en el diagnóstico
-K_RAG = 12        # Los mismos valores que usa rag_core.py
+K_RAG = 12        # @YOLANDA: este diagnóstico solo considera 12 candidatos para seleccionar el contexto; el RAG actual utiliza 50 y un reranker.
 FACTOR = 1.4
 MAX_CHUNKS = 8
 
