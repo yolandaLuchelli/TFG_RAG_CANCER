@@ -26,7 +26,7 @@ sys.path.insert(0, str(PROJECT_ROOT / "src"))
 import streamlit as st
 from langchain_huggingface import HuggingFaceEndpoint, HuggingFaceEndpointEmbeddings, ChatHuggingFace
 
-from cancer_rag.config import HF_TOKEN, EMBEDDING_MODEL, LLM_MODEL, LLM_TEMPERATURE, LLM_MAX_TOKENS
+from cancer_rag.config import HF_TOKEN, EMBEDDING_MODEL, LLM_MODEL, LLM_TEMPERATURE, LLM_MAX_TOKENS, SERVICE_UNAVAILABLE_MESSAGE
 from cancer_rag.rag_core import answer_with_rag
 from cancer_rag.sentiment import EMOTIONAL_SUPPORT_MESSAGE
 from cancer_rag.logging_utils import log_conversation
@@ -241,7 +241,8 @@ def render_chat_screen():
         with st.spinner("Preparando el asistente..."):
             chat_model, embeddings = load_models()
     except Exception as e:
-        st.error(f"No se han podido cargar los modelos: {e}")
+        print(f"[ERROR] {e!r}")  # el detalle técnico va a la terminal, no al paciente
+        st.error(SERVICE_UNAVAILABLE_MESSAGE)
         # st.stop corta la ejecución aquí. Sin esto la app seguiría con chat_model=None y daría un error más adelante.
         st.stop()
 
@@ -281,7 +282,8 @@ def render_chat_screen():
             try:
                 rag_answer, retrieved_docs = answer_with_rag(question, chat_model, embeddings)
             except Exception as e:
-                st.error(f"Ha ocurrido un error al generar la respuesta: {e}")
+                print(f"[ERROR] {e!r}")
+                st.error(SERVICE_UNAVAILABLE_MESSAGE)
                 # pop() quita el último elemento de la lista: la pregunta que acabo de añadir.
                 st.session_state.messages.pop()
                 st.stop()

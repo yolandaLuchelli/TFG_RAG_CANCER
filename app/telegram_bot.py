@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, ContextTypes, filters
 from langchain_huggingface import HuggingFaceEndpoint, HuggingFaceEndpointEmbeddings, ChatHuggingFace
-from cancer_rag.config import HF_TOKEN, EMBEDDING_MODEL, LLM_MODEL, LLM_TEMPERATURE, LLM_MAX_TOKENS
+from cancer_rag.config import HF_TOKEN, EMBEDDING_MODEL, LLM_MODEL, LLM_TEMPERATURE, LLM_MAX_TOKENS, SERVICE_UNAVAILABLE_MESSAGE
 from cancer_rag.rag_core import answer_with_rag
 from cancer_rag.logging_utils import log_telegram
 
@@ -50,7 +50,7 @@ async def responder(update: Update, context: ContextTypes.DEFAULT_TYPE):
     try:
         respuesta, docs = answer_with_rag(pregunta, chat_model, embeddings) #Llama al RAG, que devuelve la respuesta y los chunks usados.
     except Exception as e: #Si el RAG falla, en vez de que el bot se rompa: pone un mensaje de disculpa como respuesta, deja docs vacío y escribe el error en la terminal.
-        respuesta = "Ha habido un problema al procesar tu pregunta. Inténtalo de nuevo en un momento."
+        respuesta = SERVICE_UNAVAILABLE_MESSAGE
         docs = []
         print(f"[ERROR] {e!r}")
     log_telegram(update.effective_chat.id, pregunta, respuesta, docs) # Guarda la conversación en logs/telegram/<chat_id>.log, un archivo por usuario

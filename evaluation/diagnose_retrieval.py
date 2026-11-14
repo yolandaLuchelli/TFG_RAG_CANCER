@@ -1,11 +1,16 @@
 """
-Diagnóstico de la recuperación para las 6 preguntas en las que el RAG falla
-por recuperación (16, 17, 19, 20, 32 y 39) y la 23, que falla desde V1.
+Diagnóstico de la recuperación hecho en la fase 1 (modelo de embeddings
+paraphrase-multilingual-mpnet-base-v2 y después bge-m3, con la selección antigua:
+12 candidatos, umbral de distancia de 1,4 veces la mejor y máximo 8 chunks).
 
-Para cada pregunta busca los 50 chunks más parecidos y comprueba en qué
-posición aparece el chunk que contiene la respuesta, y por qué no llega al
-modelo (fuera de los 12 primeros, descartado por el umbral o por el máximo de 8).
-No llama al LLM, solo al modelo de embeddings.
+Para las 7 preguntas en las que el RAG fallaba por recuperación (16, 17, 19,
+20, 23, 32 y 39) busca los 50 chunks más parecidos, comprueba en qué posición
+aparece el chunk con la respuesta y por qué no llegaba al modelo. Sirvió para
+justificar el cambio de modelo de embeddings.
+
+NOTA: el RAG actual usa 50 candidatos y un reranker, así que este script ya
+no simula la selección real. Para evaluar la recuperación actual se usa
+automatic_evaluation/run_benchmark.py.
 
 Uso, desde la raíz del proyecto:
     python evaluation/diagnose_retrieval.py

@@ -39,3 +39,10 @@ INDEXING_LOG      = LOGS_DIR / "indexing.log"
 HF_TOKEN = os.getenv("HUGGINGFACEHUB_API_TOKEN")
 if not HF_TOKEN:
     raise ValueError("No se encontró HUGGINGFACEHUB_API_TOKEN en el archivo .env")
+
+# Mensaje que ven los usuarios cuando no se puede contactar con la API
+SERVICE_UNAVAILABLE_MESSAGE = (
+    "En este momento no puedo conectar con el servicio que genera las respuestas. "
+    "Inténtalo de nuevo en unos minutos. Si tu duda es urgente, contacta con tu "
+    "equipo médico."
+)
