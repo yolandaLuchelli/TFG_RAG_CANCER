@@ -3,6 +3,7 @@ from langchain_chroma import Chroma
 from cancer_rag.config import PERSIST_DIR, COLLECTION_NAME, NO_RAG_PROMPT_PATH, RAG_PROMPT_PATH
 from cancer_rag.sentiment import detect_emotional_risk, log_escalation, EMOTIONAL_SUPPORT_MESSAGE
 from cancer_rag.reranker import rerank
+from cancer_rag.bm25_search import bm25_search, merge_candidates
 
 # Carga los templates de los prompts desde los archivos de texto
 with open(RAG_PROMPT_PATH, "r", encoding="utf-8") as f:
@@ -28,18 +29,46 @@ def _display_page(metadata: dict) -> str:
 
     return "unknown"
 
+_VECTOR_STORE = None  # Base vectorial abierta; se guarda aquí para abrirla una sola vez
+
+
+def get_vector_store(embeddings):
+    """Abre la base vectorial la primera vez y la reutiliza en las siguientes preguntas."""
+    global _VECTOR_STORE
+    if _VECTOR_STORE is None:
+        if not Path(PERSIST_DIR).is_dir():  # La carpeta del índice tiene que existir
+            raise FileNotFoundError(
+                f"No existe el índice RAG en {PERSIST_DIR}. "
+                "Créalo ejecutando: python scripts/index_documents.py"
+            )
+        store = Chroma(
+            persist_directory=PERSIST_DIR,
+            embedding_function=embeddings,
+            collection_name=COLLECTION_NAME,
+            create_collection_if_not_exists=False,  # No crea una colección vacía si falta la original
+        )
+        if not store.get(limit=1)["ids"]:  # Comprueba que la colección tiene al menos un chunk
+            raise ValueError(
+                f"El índice RAG en {PERSIST_DIR} está vacío. "
+                "Añade los documentos ejecutando: python scripts/index_documents.py"
+            )
+        _VECTOR_STORE = store
+    return _VECTOR_STORE
+
 
 def answer_with_rag(
     question: str,
     chat_model,
     embeddings,
     candidate_k: int = 50,
+    bm25_k: int = 20,      # Candidatos extra por palabras clave
     context_k: int = 8,
 ):
     """
     Responde una pregunta usando RAG: recupera ``candidate_k`` chunks de ChromaDB
-    por similitud de embeddings, los reordena con un reranker según su relevancia
-    para la pregunta y envía los ``context_k`` mejores al LLM.
+    por similitud de embeddings, añade hasta ``bm25_k`` chunks más por coincidencia
+    de palabras (BM25), los reordena con un reranker según su relevancia para la
+    pregunta y envía los ``context_k`` mejores al LLM.
     Si detecta riesgo emocional, devuelve un mensaje de apoyo sin ejecutar el RAG.
     Devuelve la respuesta y la lista de chunks recuperados.
     """
@@ -51,28 +80,7 @@ def answer_with_rag(
         log_escalation(question)  # Guarda el caso en escalation.log
         return EMOTIONAL_SUPPORT_MESSAGE, [] # [] = no hay chunks recuperados, porque no se llegó a buscar en Chroma
 
-    # @YOLANDA: antes Chroma podía crear un índice vacío si faltaba el original
-    # y el RAG respondía como si no encontrara información en los documentos.
-    # Exigimos que el índice y la colección existan y tengan fragmentos; si no,
-    # mostramos un error de preparación en vez de una respuesta engañosa.
-    if not Path(PERSIST_DIR).is_dir():
-        raise FileNotFoundError(
-            f"No existe el índice RAG en {PERSIST_DIR}. "
-            "Créalo ejecutando: python scripts/index_documents.py"
-        )
-
-    # Abre la base vectorial ya persistida en disco, sin crear una colección nueva
-    vector_store = Chroma(
-        persist_directory=PERSIST_DIR,
-        embedding_function=embeddings,
-        collection_name=COLLECTION_NAME,
-        create_collection_if_not_exists=False,
-    )
-    if not vector_store.get(limit=1)["ids"]:
-        raise ValueError(
-            f"El índice RAG en {PERSIST_DIR} está vacío. "
-            "Añade los documentos ejecutando: python scripts/index_documents.py"
-        )
+    vector_store = get_vector_store(embeddings)  # Abre Chroma (solo la primera vez)
 
     # @YOLANDA: antes la función aceptaba un parámetro ``k``, pero la búsqueda
     # usaba siempre 12 candidatos y el contexto siempre se limitaba a 8. Esto
@@ -85,6 +93,10 @@ def answer_with_rag(
 
     # Candidatos de la búsqueda por embeddings (sin la distancia, ya no se usa)
     candidates = [doc for doc, score in results_with_scores]
+
+    # Búsqueda por palabras clave (BM25) y unión con los candidatos de embeddings
+    if bm25_k > 0:
+        candidates = merge_candidates(candidates, bm25_search(question, vector_store, k=bm25_k))
 
     # El reranker reordena los candidatos según si responden a la pregunta
     # y se queda con los context_k mejores

@@ -44,6 +44,8 @@ def split_into_chunks(docs: list) -> list:
     splitter = RecursiveCharacterTextSplitter(
         chunk_size=800,       # Tamaño máximo de cada chunk en caracteres
         chunk_overlap=250,    # Solapamiento entre chunks para no perder contexto
+        #separators=["\n\n", "\n", ". ", "; ", ", ", " ", ""],  #Dónde cortar, por orden de preferencia: antes se cortaba por espacios, ahora por fin de frase
+        #keep_separator="end",  # El punto se queda al final del chunk, no al principio del siguiente
         add_start_index=True  # Guarda en metadata la posición del chunk en el texto original
     )
     chunks = splitter.split_documents(docs)
@@ -60,9 +62,18 @@ def split_into_chunks(docs: list) -> list:
             return True
         return False
 
-    chunks = [c for c in chunks if not is_noise_chunk(c.page_content)] # Crea una nueva lista quedándose solo con los chunks que no son ruido
+    citation_pattern = re.compile(r"(19|20)\d{2}\s*;\s*\d+\s*(\(\d+\))?\s*:\s*\d+")  # Formato de cita de revista: año;volumen(número):página, p. ej. "2011;378(9804):1707"
 
-    msg = f"Se han generado {len(chunks)} chunks."
+    def is_reference_chunk(text: str) -> bool:
+        return len(citation_pattern.findall(text)) >= 2  # findall cuenta las citas que hay en el chunk; con 2 o más es bibliografía
+
+    n_total = len(chunks)
+    chunks = [c for c in chunks if not is_noise_chunk(c.page_content)]  # Quita los chunks de ruido
+    n_noise = n_total - len(chunks)
+    chunks = [c for c in chunks if not is_reference_chunk(c.page_content)]  # Quita los chunks de bibliografía
+    n_refs = n_total - n_noise - len(chunks)
+
+    msg = f"Se han generado {len(chunks)} chunks (descartados {n_noise} de ruido y {n_refs} de bibliografía)."
     print(f"[INFO] {msg}")
     log_indexing(msg)  # Guarda el mensaje en indexing.log
     return chunks

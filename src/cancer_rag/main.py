@@ -15,7 +15,8 @@ load_dotenv()
 # Inicializa el modelo LLM conectado a Hugging Face mediante la API
 llm = HuggingFaceEndpoint(
     repo_id=LLM_MODEL,
-    provider="featherless-ai",
+    #provider="featherless-ai",
+    provider="auto",
     temperature=LLM_TEMPERATURE,
     max_new_tokens=LLM_MAX_TOKENS,
     huggingfacehub_api_token=HF_TOKEN,

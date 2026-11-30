@@ -9,3 +9,6 @@ chroma_db_bge/
 logs/conversations.log
 logs/telegram/
 logs/escalation.log
+chroma_db_bge_v2/
+chroma_db_bge_v3/
+logs/indexing.log

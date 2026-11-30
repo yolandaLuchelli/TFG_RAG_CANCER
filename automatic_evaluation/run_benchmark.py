@@ -8,6 +8,7 @@ import argparse
 import json
 import re
 import sys
+import time
 import unicodedata
 from datetime import datetime
 from pathlib import Path
@@ -151,6 +152,7 @@ def load_runtime(args):
         "coleccion": config.COLLECTION_NAME,
         "candidate_k": args.candidate_k,
         "context_k": args.context_k,
+        "bm25_k": args.bm25_k,
         "reranker": "solicitado" if args.rerank else "no ejecutado",
         "solo_recuperacion": args.retrieval_only,
         "seleccion": "primeros context_k; sin umbral de distancia ni detector emocional",
@@ -160,6 +162,8 @@ def load_runtime(args):
 
 
 def run_questions(questions, store, chat, template, args):
+    from cancer_rag.bm25_search import bm25_search  # Búsqueda por palabras clave (src/ ya está en el path)
+
     # Se consulta una vez para distinguir evidencia no indexada de no recuperada.
     indexed = store.get(include=["documents", "metadatas"])
     indexed_chunks = [
@@ -178,30 +182,44 @@ def run_questions(questions, store, chat, template, args):
             "prompt": None, "respuesta": None, "estado": "ok",
             "etapa_error": None, "error": None,
         }
-        stage = "recuperacion"
-        try:
-            results = store.similarity_search_with_score(question["pregunta"], k=args.candidate_k)
-            case["candidatos"] = [
-                make_chunk(doc.page_content, doc.metadata, position, distance)
-                for position, (doc, distance) in enumerate(results, 1)
-            ]
-            ranking = case["candidatos"]
-            if args.rerank:
-                stage = "reranking"
-                # Copias para que el reranker no sobrescriba el ranking inicial.
-                ranking = rerank(question["pregunta"], [dict(chunk) for chunk in ranking])
-                case["reordenados"] = ranking
-            case["contexto"] = ranking[:args.context_k]
-            case["prompt"] = make_prompt(template, question["pregunta"], case["contexto"])
-            if chat is not None:
-                stage = "generacion"
-                case["respuesta"] = (
-                    chat.invoke(case["prompt"]).content if case["contexto"] else NO_INFORMATION
-                )
-        except Exception as error:
-            # Un fallo de API no impide evaluar el resto de preguntas.
-            case.update(estado="error", etapa_error=stage, error=str(error))
-            print(f"  Error en {stage}: {error}", flush=True)
+        for intento in range(10):      # Hasta 10 intentos por pregunta
+            stage = "recuperacion"
+            try:
+                results = store.similarity_search_with_score(question["pregunta"], k=args.candidate_k)
+                case["candidatos"] = [
+                    make_chunk(doc.page_content, doc.metadata, position, distance)
+                    for position, (doc, distance) in enumerate(results, 1)
+                ]
+                if args.bm25_k > 0:
+                    # Añade los chunks de BM25 que no estén ya, detrás de los de embeddings
+                    seen = {chunk["texto"] for chunk in case["candidatos"]}
+                    for doc in bm25_search(question["pregunta"], store, k=args.bm25_k):
+                        if doc.page_content not in seen:
+                            case["candidatos"].append(
+                                make_chunk(doc.page_content, doc.metadata, len(case["candidatos"]) + 1)
+                            )
+                            seen.add(doc.page_content)
+                ranking = case["candidatos"]
+                if args.rerank:
+                    stage = "reranking"
+                    # Copias para que el reranker no sobrescriba el ranking inicial.
+                    ranking = rerank(question["pregunta"], [dict(chunk) for chunk in ranking])
+                    case["reordenados"] = ranking
+                case["contexto"] = ranking[:args.context_k]
+                case["prompt"] = make_prompt(template, question["pregunta"], case["contexto"])
+                if chat is not None:
+                    stage = "generacion"
+                    case["respuesta"] = (
+                        chat.invoke(case["prompt"]).content if case["contexto"] else NO_INFORMATION
+                    )
+                case.update(estado="ok", etapa_error=None, error=None)   # La pregunta ha ido bien
+                break                                                    # Sale del bucle de intentos
+            except Exception as error:
+                # Un fallo de API no impide evaluar el resto de preguntas.
+                case.update(estado="error", etapa_error=stage, error=str(error))
+                print(f"  Error en {stage} (intento {intento + 1}/10): {error}", flush=True)
+                if intento < 9:
+                    time.sleep(60)      # Espera 1 min antes de repetir
         cases.append(case)
     return cases
 
@@ -369,6 +387,7 @@ def main():
     run.add_argument("--benchmark", type=Path, default=HERE / "benchmark.xlsx")
     run.add_argument("--candidate-k", type=int, default=50)
     run.add_argument("--context-k", type=int, default=8)
+    run.add_argument("--bm25-k", type=int, default=0, help="Candidatos extra por BM25 (0 = desactivado)")
     run.add_argument("--retrieval-only", action="store_true", help="No llamar al modelo final")
     run.add_argument("--rerank", action="store_true", help="Reservado para el futuro reranker")
     run.add_argument("--output-dir", type=Path, default=HERE / "results")
