@@ -25,7 +25,7 @@ from cancer_rag.logging_utils import log_telegram
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
 
 # Modelos, igual que en main.py
-llm = HuggingFaceEndpoint(repo_id=LLM_MODEL, provider="featherless-ai", temperature=LLM_TEMPERATURE,
+llm = HuggingFaceEndpoint(repo_id=LLM_MODEL, provider="auto", temperature=LLM_TEMPERATURE,
                           max_new_tokens=LLM_MAX_TOKENS, huggingfacehub_api_token=HF_TOKEN)
 chat_model = ChatHuggingFace(llm=llm, temperature=LLM_TEMPERATURE)
 embeddings = HuggingFaceEndpointEmbeddings(repo_id=EMBEDDING_MODEL, huggingfacehub_api_token=HF_TOKEN)

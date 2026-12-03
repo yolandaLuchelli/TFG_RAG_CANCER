@@ -136,7 +136,7 @@ def load_runtime(args):
     chat = None
     if not args.retrieval_only:
         llm = HuggingFaceEndpoint(
-            repo_id=config.LLM_MODEL, provider="featherless-ai",
+            repo_id=config.LLM_MODEL, provider="auto",
             temperature=config.LLM_TEMPERATURE, max_new_tokens=config.LLM_MAX_TOKENS,
             huggingfacehub_api_token=config.HF_TOKEN,
         )
@@ -145,7 +145,7 @@ def load_runtime(args):
         "fecha": datetime.now().isoformat(timespec="seconds"),
         "embeddings": config.EMBEDDING_MODEL,
         "modelo_final": config.LLM_MODEL,
-        "proveedor": "featherless-ai",
+        "proveedor": "auto",
         "temperatura": config.LLM_TEMPERATURE,
         "max_tokens": config.LLM_MAX_TOKENS,
         "indice": config.PERSIST_DIR,

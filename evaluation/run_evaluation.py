@@ -64,7 +64,7 @@ QUESTIONS = [
 # Inicializa los modelos (igual que en main.py)
 llm = HuggingFaceEndpoint(
     repo_id=LLM_MODEL,
-    provider="featherless-ai",
+    provider="auto",
     temperature=LLM_TEMPERATURE,
     max_new_tokens=LLM_MAX_TOKENS,
     huggingfacehub_api_token=HF_TOKEN,
@@ -80,7 +80,7 @@ embeddings = HuggingFaceEndpointEmbeddings(
 output_path = LOGS_DIR / f"evaluacion_{datetime.now().strftime('%Y%m%d_%H%M')}.txt"
 
 with open(output_path, "w", encoding="utf-8") as f:
-    f.write(f"Modelo: {LLM_MODEL} | Proveedor: featherless-ai | Embeddings: {EMBEDDING_MODEL} | Reranker: {RERANKER_MODEL}\n")
+    f.write(f"Modelo: {LLM_MODEL} | Proveedor: auto | Embeddings: {EMBEDDING_MODEL} | Reranker: {RERANKER_MODEL}\n")
 
     for qid, question in QUESTIONS:
         print(f"[INFO] Pregunta {qid}/{len(QUESTIONS)}...")
