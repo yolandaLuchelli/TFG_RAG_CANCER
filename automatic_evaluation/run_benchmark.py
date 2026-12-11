@@ -183,6 +183,10 @@ def run_questions(questions, store, chat, template, args):
             "etapa_error": None, "error": None,
         }
         for intento in range(10):      # Hasta 10 intentos por pregunta
+            # @YOLANDA: antes los reintentos conservaban resultados parciales
+            # de intentos anteriores, pudiendo mezclar búsquedas y métricas.
+            case.update(candidatos=None, reordenados=None, contexto=None,
+                        prompt=None, respuesta=None)
             stage = "recuperacion"
             try:
                 results = store.similarity_search_with_score(question["pregunta"], k=args.candidate_k)
